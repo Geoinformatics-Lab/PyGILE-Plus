@@ -83,21 +83,6 @@ For citation, record the image digest:
 docker inspect --format='{{index .RepoDigests 0}}' \
   dockagile/pygile-plus
 ```
-## Tool locations
-
-``` python
-conda_env_path = "/opt/conda/envs/pygile"
-saga_cmd = "/opt/saga/bin/saga_cmd"
-grass_command = "grass"
-otb_bin = "/opt/otb/bin"
-whitebox_tools = "/opt/conda/envs/pygile/bin/whitebox_tools"
-build_manifest = "/opt/manifest/build_manifest.txt"
-```
-## HPC and Apptainer
-
-``` bash
-apptainer pull docker://dockagile/pygile-plus
-apptainer run --nv pygile-plus_latest.sif
 ```
 ## Applications
 
