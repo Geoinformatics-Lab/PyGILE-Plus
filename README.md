@@ -12,13 +12,9 @@
   </tr>
 </table>
 
-
 https://github.com/user-attachments/assets/e7759b71-6145-4d54-b300-119e70dd026d
 
-[Watch installation tutorial video](https://www.youtube.com/watch?v=hnf8vN7IZdc)
-Watch the full YouTube video for step wise tutorial for installation via the following link:
-
-https://www.youtube.com/watch?v=hnf8vN7IZdc
+## [Watch installation tutorial video](https://www.youtube.com/watch?v=hnf8vN7IZdc)
 
 ## How PyGILE-Plus is organized
 
