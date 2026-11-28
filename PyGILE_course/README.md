@@ -113,4 +113,4 @@ Continue with a **thematic module** in this repository's [`thematic_modules/`](.
 
 ## Before you start
 
-Start the PyGILE-Plus Docker image with this repository mounted, as the main [README](../README.md#start-the-course) shows, open `PyGILE_course` in JupyterLab, and start with **A1**. In each notebook, use **Kernel → Restart Kernel and Run All Cells** if results ever look strange.
+Start the PyGILE-Plus Docker image with this repository mounted, as [Get started](../Get_Started.md#start-the-course) shows, open `PyGILE_course` in JupyterLab, and start with **A1**. In each notebook, use **Kernel → Restart Kernel and Run All Cells** if results ever look strange.
