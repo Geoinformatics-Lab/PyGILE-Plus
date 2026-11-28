@@ -47,7 +47,7 @@ Together: 39 lessons and 1,061 practice questions. The data are real: rainfall f
 - Every answer is **marked automatically** as you run it, offline and with no account, and an optional **free AI tutor** gives a personal hint and answers follow-up questions. See [the tutor guide](PyGILE_course/AI_TUTOR.md).
 - The last lesson of each part ends with a project on **your own country**, and [a guide](PyGILE_course/YOUR_OWN_DATA.md) shows how to run all 39 lessons on your own country's data.
 
-### Start the course
+### Read more details and get started
 
 See [Get started](Get_Started.md) for how to install Docker, start the image, open the first lesson, and run PyGILE-Plus on CPU or GPU.
 
