@@ -25,6 +25,23 @@
 4. **Open http://localhost:8888** in your browser, then `PyGILE-Plus` → `PyGILE_course` → `A_Python` → `A01_Python_as_your_calculator.ipynb`, and run the first cell.
 5. **Next time**, start the same container again with `docker start -ai pygile-plus` and open http://localhost:8888. Your notebooks are saved in your `PyGILE-Plus` folder, and the same container keeps your tutor setup. (If Docker says the name `pygile-plus` is already in use, that container exists: start it with this command, or remove it with `docker rm pygile-plus` and run step 3 again.)
 
+## Tool locations
+
+``` python
+conda_env_path = "/opt/conda/envs/pygile"
+saga_cmd = "/opt/saga/bin/saga_cmd"
+grass_command = "grass"
+otb_bin = "/opt/otb/bin"
+whitebox_tools = "/opt/conda/envs/pygile/bin/whitebox_tools"
+build_manifest = "/opt/manifest/build_manifest.txt"
+```
+## HPC and Apptainer
+
+``` bash
+apptainer pull docker://dockagile/pygile-plus
+apptainer run --nv pygile-plus_latest.sif
+```
+
 ## Thematic modules
 
 After the core curriculum, a thematic module applies the same tools to one field. See [`thematic_modules/`](thematic_modules/README.md).
