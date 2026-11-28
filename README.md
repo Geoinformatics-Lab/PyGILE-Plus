@@ -21,7 +21,7 @@ Watch the full YouTube video for step wise tutorial for installation via the fol
 
 https://www.youtube.com/watch?v=hnf8vN7IZdc
 
-## How PyGILE-Plus is organised
+## How PyGILE-Plus is organized
 
 PyGILE-Plus consists of three parts that build on each other:
 
@@ -83,21 +83,6 @@ For citation, record the image digest:
 docker inspect --format='{{index .RepoDigests 0}}' \
   dockagile/pygile-plus
 ```
-
-## Known limitations
-
--   OTB Python bindings (`otbApplication`) target Python 3.8 and are
-    unavailable in this Python 3.11 environment. The OTB CLI is fully
-    functional.
--   `saga_cmd` returns exit code 134 on teardown despite writing correct
-    output. When scripting SAGA, check for output files rather than
-    return codes.
--   SAGA links the system GDAL 3.0.4 while the Python stack uses GDAL
-    3.12.2. Raster read and write are bit-identical between the two, so
-    values are unaffected.
--   PyTorch is present as both a conda build and a CUDA wheel; the wheel
-    takes precedence in `site-packages`.
-
 ## Tool locations
 
 ``` python
@@ -108,7 +93,12 @@ otb_bin = "/opt/otb/bin"
 whitebox_tools = "/opt/conda/envs/pygile/bin/whitebox_tools"
 build_manifest = "/opt/manifest/build_manifest.txt"
 ```
+## HPC and Apptainer
 
+``` bash
+apptainer pull docker://dockagile/pygile-plus
+apptainer run --nv pygile-plus_latest.sif
+```
 ## Applications
 
 -   Remote sensing analysis and classification
@@ -131,12 +121,20 @@ build_manifest = "/opt/manifest/build_manifest.txt"
 -   For HPC: Apptainer or Singularity with `--nv` support when GPU
     passthrough is needed
 
-## HPC and Apptainer
+## Known limitations
 
-``` bash
-apptainer pull docker://dockagile/pygile-plus
-apptainer run --nv pygile-plus_latest.sif
-```
+-   OTB Python bindings (`otbApplication`) target Python 3.8 and are
+    unavailable in this Python 3.11 environment. The OTB CLI is fully
+    functional.
+-   `saga_cmd` returns exit code 134 on teardown despite writing correct
+    output. When scripting SAGA, check for output files rather than
+    return codes.
+-   SAGA links the system GDAL 3.0.4 while the Python stack uses GDAL
+    3.12.2. Raster read and write are bit-identical between the two, so
+    values are unaffected.
+-   PyTorch is present as both a conda build and a CUDA wheel; the wheel
+    takes precedence in `site-packages`.
+
 ## Support & Community
 
 - **Issues**: Report bugs and suggest features via GitHub Issues: [PyGILE-Issues](https://github.com/Geoinformatics-Lab/PyGILE-Plus/issues)
