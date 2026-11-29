@@ -122,7 +122,7 @@ docker inspect --format='{{index .RepoDigests 0}}' \
 
 ## License information
 
-PyGILE-Plus, including the PyGILE course, is released under the GNU GPL-2.0 (see [LICENSE](LICENSE)).
+PyGILE-Plus, including the PyGILE course, is released under the GNU GPL-2.0 (see [License](LICENSE)).
 The course's concept diagrams come from the pyGIS project and keep its GPL-3.0 licence, and the course data keep the terms of their sources: see [`PyGILE_course/images/README.md`](PyGILE_course/images/README.md) and [`PyGILE_course/data/README.md`](PyGILE_course/data/README.md).
 
 All included software remains under its respective upstream license.
