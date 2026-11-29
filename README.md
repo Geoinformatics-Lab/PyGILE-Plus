@@ -14,7 +14,17 @@
 
 https://github.com/user-attachments/assets/e7759b71-6145-4d54-b300-119e70dd026d
 
-## [Watch installation tutorial video](https://www.youtube.com/watch?v=hnf8vN7IZdc)
+## [Watch full installation tutorial video](https://www.youtube.com/watch?v=hnf8vN7IZdc)
+
+## System requirements
+
+-   Docker
+-   Recommended memory: 8 GB minimum, more for large workloads
+-   Recommended storage: about 25 GB or more for the image and data
+-   Network access for initial pull or build
+-   For GPU use: NVIDIA GPU and compatible host setup
+-   For HPC: Apptainer or Singularity with `--nv` support when GPU
+    passthrough is needed
 
 ## How PyGILE-Plus is organized
 
@@ -45,6 +55,18 @@ Together: 39 lessons and 1,061 practice questions. The data are real: rainfall f
 ### Read more details and get started
 
 See [Get started](Get_Started.md) for how to install Docker, start the image, open the first lesson, and run PyGILE-Plus on CPU or GPU.
+
+## Applications
+
+-   Remote sensing analysis and classification
+-   Raster and vector processing
+-   Terrain and hydrological analysis across multiple engines
+-   Spatial statistics and geostatistics
+-   Machine learning on geospatial data
+-   Educational and research workflows
+-   Web mapping and interactive visualization
+-   Cloud-based geospatial analysis
+-   HPC workflows through Apptainer
 
 ## Reproducibility
 
@@ -78,28 +100,6 @@ For citation, record the image digest:
 docker inspect --format='{{index .RepoDigests 0}}' \
   dockagile/pygile-plus
 ```
-
-## Applications
-
--   Remote sensing analysis and classification
--   Raster and vector processing
--   Terrain and hydrological analysis across multiple engines
--   Spatial statistics and geostatistics
--   Machine learning on geospatial data
--   Educational and research workflows
--   Web mapping and interactive visualization
--   Cloud-based geospatial analysis
--   HPC workflows through Apptainer
-
-## System requirements
-
--   Docker
--   Recommended memory: 8 GB minimum, more for large workloads
--   Recommended storage: about 25 GB or more for the image and data
--   Network access for initial pull or build
--   For GPU use: NVIDIA GPU and compatible host setup
--   For HPC: Apptainer or Singularity with `--nv` support when GPU
-    passthrough is needed
 
 ## Known limitations
 
