@@ -32,9 +32,9 @@ PyGILE-Plus consists of three parts that build on each other:
 
 | | Contents | Location |
 | --- | --- | --- |
-| **1. Computing environment** | One Docker image with a complete Python geospatial stack, SAGA GIS, GRASS GIS, WhiteboxTools and OTB | [`docker/`](docker/README.md) |
+| **1. Computing environment** | One Docker image with a complete Python geospatial stack, SAGA GIS, GRASS GIS, WhiteboxTools and OTB | [`docker`](docker/README.md) |
 | **2. Core curriculum** | The PyGILE course: Python and GIS from zero, in 39 lessons | [`PyGILE_course`](PyGILE_course/README.md) |
-| **3. Thematic modules** | Geospatial analysis applied to one field, built on the core curriculum | [`thematic_modules/`](thematic_modules/README.md) |
+| **3. Thematic modules** | Geospatial analysis applied to one field, built on the core curriculum | [`thematic_modules`](thematic_modules/README.md) |
 
 All three run in the same Docker image, so the environment a learner sets up for the first lesson serves every thematic module. **New in version 2.0:** the core curriculum, and the first thematic module, Landslide Susceptibility Mapping.
 
@@ -49,7 +49,7 @@ A step-by-step course for absolute beginners, in [`PyGILE_course`](PyGILE_course
 
 Together: 39 lessons and 1,061 practice questions. The data are real: rainfall from Nepal's Department of Hydrology and Meteorology, landslides from NASA and the USGS, boundaries from the Survey Department, Sentinel-2 and the Copernicus DEM.
 
-- Every answer is **marked automatically** as you run it, offline and with no account, and an optional **free AI tutor** gives a personal hint and answers follow-up questions. See [the tutor guide](PyGILE_course/AI_TUTOR.md).
+- Every answer is **marked automatically** as you run it, offline and with no account, and an optional **AI tutor** gives a personal hint and answers follow-up questions. See [the tutor guide](PyGILE_course/AI_TUTOR.md).
 - The last lesson of each part ends with a project on **your own data**, and [a guide](PyGILE_course/YOUR_OWN_DATA.md) shows how to run all 39 lessons on your own  data.
 
 ### Read more details and get started
