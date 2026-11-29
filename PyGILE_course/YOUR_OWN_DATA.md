@@ -1,4 +1,4 @@
-# Run PyGILE on your own country's data
+# Run PyGILE with your own data
 
 The course teaches with data from Nepal, but every method in it works anywhere. There are two ways to use it for your own country:
 
