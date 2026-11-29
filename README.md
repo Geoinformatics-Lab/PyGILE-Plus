@@ -33,14 +33,14 @@ PyGILE-Plus consists of three parts that build on each other:
 | | Contents | Location |
 | --- | --- | --- |
 | **1. Computing environment** | One Docker image with a complete Python geospatial stack, SAGA GIS, GRASS GIS, WhiteboxTools and OTB | [`docker/`](docker/README.md) |
-| **2. Core curriculum** | The PyGILE course: Python and GIS from zero, in 39 lessons | [`PyGILE_course/`](PyGILE_course/README.md) |
+| **2. Core curriculum** | The PyGILE course: Python and GIS from zero, in 39 lessons | [`PyGILE_course`](PyGILE_course/README.md) |
 | **3. Thematic modules** | Geospatial analysis applied to one field, built on the core curriculum | [`thematic_modules/`](thematic_modules/README.md) |
 
 All three run in the same Docker image, so the environment a learner sets up for the first lesson serves every thematic module. **New in version 2.0:** the core curriculum, and the first thematic module, Landslide Susceptibility Mapping.
 
 ## Core curriculum: the PyGILE course
 
-A step-by-step course for absolute beginners, in [`PyGILE_course/`](PyGILE_course/README.md). Every step has theory, a worked example on real data from Nepal, and practice questions with worked solutions; the lessons are linked in order like a book.
+A step-by-step course for absolute beginners, in [`PyGILE_course`](PyGILE_course/README.md). Every step has theory, a worked example on real data from Nepal, and practice questions with worked solutions; the lessons are linked in order like a book.
 
 - **Part A · Python (12 lessons)**: from Python as a calculator to tables, plots and good habits
 - **Part B · Vector GIS (12 lessons)**: the map of Nepal, from coordinates to interactive web maps
