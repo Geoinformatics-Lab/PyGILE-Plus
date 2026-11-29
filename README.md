@@ -50,7 +50,7 @@ A step-by-step course for absolute beginners, in [`PyGILE_course`](PyGILE_course
 Together: 39 lessons and 1,061 practice questions. The data are real: rainfall from Nepal's Department of Hydrology and Meteorology, landslides from NASA and the USGS, boundaries from the Survey Department, Sentinel-2 and the Copernicus DEM.
 
 - Every answer is **marked automatically** as you run it, offline and with no account, and an optional **free AI tutor** gives a personal hint and answers follow-up questions. See [the tutor guide](PyGILE_course/AI_TUTOR.md).
-- The last lesson of each part ends with a project on **your own country**, and [a guide](PyGILE_course/YOUR_OWN_DATA.md) shows how to run all 39 lessons on your own country's data.
+- The last lesson of each part ends with a project on **your own data**, and [a guide](PyGILE_course/YOUR_OWN_DATA.md) shows how to run all 39 lessons on your own  data.
 
 ### Read more details and get started
 
