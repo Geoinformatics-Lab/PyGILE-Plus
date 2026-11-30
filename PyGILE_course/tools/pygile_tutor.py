@@ -725,7 +725,8 @@ def service_name(svc):
 
 def call_service(svc, system, user, history=()):
     """One request to one service. Returns (text, problem): problem is None,
-    'limit', 'key', 'network' or 'other'. history holds earlier turns of a
+    'limit', 'key', 'blocked', 'network' or 'other'. 'blocked' means the service
+    refused this computer or network, not the key. history holds earlier turns of a
     conversation, as (role, text) pairs with role 'user' or 'assistant'."""
     prov = PROVIDERS.get(svc.get("provider"), {})
     url = svc.get("url") or prov.get("url")
@@ -738,7 +739,9 @@ def call_service(svc, system, user, history=()):
         "temperature": 0.4,
         "max_tokens": 1200,
     }).encode()
-    headers = {"Content-Type": "application/json"}
+    # Groq (and others behind Cloudflare) refuse Python's default "Python-urllib"
+    # User-Agent with 403 "error code: 1010", even when the key is good.
+    headers = {"Content-Type": "application/json", "User-Agent": "PyGILE-tutor/1.0"}
     if svc.get("key"):
         headers["Authorization"] = f"Bearer {svc['key']}"
     req = urllib.request.Request(url, data=body, headers=headers)
@@ -753,6 +756,10 @@ def call_service(svc, system, user, history=()):
             return None, "limit"
         if e.code in (400, 401, 403):
             detail = e.read().decode(errors="replace").lower()
+            if e.code == 403 and ("error code: 1010" in detail or "network settings" in detail
+                                  or "not available in your" in detail
+                                  or "organization_restricted" in detail):
+                return None, "blocked"
             if e.code != 400 or "key" in detail:
                 return None, "key"
         return None, "other"
@@ -822,6 +829,9 @@ def help_for(problems):
                                 .get("anchor", "")))
         elif p == "network":
             lines.append(f"<b>{name}</b> could not be reached. Check your internet connection.")
+        elif p == "blocked":
+            lines.append(f"<b>{name}</b> does not accept requests from your network or country. "
+                         "Your key is not the problem. Use another service instead.")
         else:
             lines.append(f"<b>{name}</b> had a problem answering. Try again in a minute.")
     if "limit" in kinds:
@@ -1215,6 +1225,13 @@ def setup(cfg):
     if problem == "key":
         show(f"🔴 <b>{prov['name']} did not accept that key.</b> Check that you copied all of it, "
              "with nothing extra. Then type <code>%tutor setup</code> and try again. "
+             + link("Step-by-step help", prov["anchor"]))
+        return
+    if problem == "blocked":
+        other = "gemini" if name != "gemini" else "groq"
+        show(f"🔴 <b>{prov['name']} does not accept requests from your network or country.</b> "
+             "Your key is probably fine, but it cannot work from here, so it was not saved. "
+             f"Type <code>%tutor setup</code> and choose {PROVIDERS[other]['name']} instead. "
              + link("Step-by-step help", prov["anchor"]))
         return
     cfg["services"] = [s for s in svcs if s.get("provider") != name] + [svc]
