@@ -6,7 +6,7 @@
     <td>
       <h3>Python GeoInformatics Lab Environment-Plus</h3>
       <p>
-        A step-by-step course in Python and GIS for absolute beginners, and a headless Docker environment combining SAGA GIS, GRASS GIS, WhiteboxTools, and OTB with a complete Python geospatial stack for spatial analysis, remote sensing, and machine learning — with GPU acceleration support.
+        A step-by-step course in Python and GIS for absolute beginners, and a headless Docker environment combining SAGA GIS, GRASS GIS, WhiteboxTools, and OTB with a comprehensive Python geospatial stack for spatial analysis, remote sensing, and machine learning — with GPU acceleration support.
       </p>
     </td>
   </tr>
@@ -32,7 +32,11 @@ PyGILE-Plus consists of three parts that build on each other:
 
 | | Contents | Location |
 | --- | --- | --- |
-| **1. Computing environment** | One Docker image with a comprehensive Python geospatial stack, SAGA GIS, GRASS GIS, WhiteboxTools and OTB | [`docker`](docker/README.md) |
+| **1. Computing environment** | One Docker image with a comprehensive Python geospatial stack, SAGA GIS, GRASS GIS, WhiteboxTools and OTB ### GIS platforms
+-   SAGA GIS 9.3.2
+-   GRASS GIS 8.4.2
+-   WhiteboxTools 2.4.0
+-   Orfeo ToolBox 9.1.1| [`docker`](docker/README.md) |
 | **2. Core curriculum** | The PyGILE course: Python and GIS from zero, in 39 lessons | [`PyGILE_course`](PyGILE_course/README.md) |
 | **3. Thematic modules** | Geospatial analysis applied to one field, built on the core curriculum | [`thematic_modules`](thematic_modules/README.md) |
 
