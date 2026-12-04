@@ -32,8 +32,9 @@ PyGILE-Plus consists of three parts that build on each other:
 
 | | Contents | Location |
 | --- | --- | --- |
-| **1. Computing environment** | One Docker image with a comprehensive Python geospatial stack, SAGA GIS, GRASS GIS, WhiteboxTools and OTB | [`docker`](docker/README.md) |
-| **2. Core curriculum** | The PyGILE course: Python and GIS from zero, in 39 lessons | [`PyGILE_course`](PyGILE_course/README.md) |
+| **1. Computing environment** | One Docker image with a comprehensive Python geospatial stack. <br>
+<b> A) GIS/RS platforms</b><ul><li>SAGA GIS 9.3.2 <li>GRASS GIS 8.4.2 <li> WhiteboxTools 2.4.0 <li> Orfeo ToolBox 9.1.1</ul> <b>B) Python Geospatial Stack </b><ul><li>Core geospatial libraries: GDAL 3.12.2, PROJ 9.7.1, GEOS 3.14.1, Shapely, Fiona, Rasterio, GeoPandas <li>Scientific computing: NumPy, SciPy, Pandas, Xarray <li>Terrain and hydrology: RichDEM, pysheds, Landlab, TopoToolbox, xarray-spatial <li>Machine learning: PyTorch, TensorFlow, scikit-learn, scikit-image <li>GPU computing: CuPy, CUDA-enabled PyTorch and TensorFlow <li>Visualization: Matplotlib, Plotly, Folium, Holoviews, Seaborn <li>Image processing: OpenCV, scikit-image <li>Web mapping: Leafmap, Geemap, ipyleaflet, localtileserver <li>Cloud and remote sensing tools: Earth Engine API, STAC tools, odc-stac, Planetary Computer <li>Point clouds: laspy, PDAL <li>Documentation tools: Sphinx, Jupyter Book <li>Jupyter Lab </ul>  | [`docker`](docker/README.md) |>
+| **2. Core curriculum** | The PyGILE course: Python and GIS from zero, in 39 less>ons | [`PyGILE_course`](PyGILE_course/README.md) |
 | **3. Thematic modules** | Geospatial analysis applied to one field, built on the core curriculum | [`thematic_modules`](thematic_modules/README.md) |
 
 All three run in the same Docker image, so the environment a learner sets up for the first lesson serves every thematic module. **New in version 2.0:** the core curriculum, and the first thematic module, Landslide Susceptibility Mapping.
