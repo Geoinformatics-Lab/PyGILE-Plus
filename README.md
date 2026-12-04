@@ -16,6 +16,18 @@ https://github.com/user-attachments/assets/e7759b71-6145-4d54-b300-119e70dd026d
 
 ## [Watch full installation tutorial video](https://www.youtube.com/watch?v=hnf8vN7IZdc)
 
+## Core characteristics
+
+-   Headless operation
+-   Preconfigured environment
+-   Version-pinned and reproducible: every package is fixed to an exact
+    version, and a build manifest is written into the image
+-   CLI and Python access to supported tools
+-   Docker and Apptainer workflows
+-   GPU-capable machine learning stack, subject to host driver
+    compatibility
+
+
 ## System requirements
 
 -   Docker
