@@ -8,7 +8,7 @@
 2. **Get this repository**: `git clone https://github.com/Geoinformatics-Lab/PyGILE-Plus.git`, or click **Code → Download ZIP** above and unzip it.
 3. **Open a terminal in the `PyGILE-Plus` folder** and start the image with that folder inside it. The first time, Docker downloads the image, which takes a while.
 
-   macOS and Linux:
+   #### macOS and Linux:
 
    ``` bash
    docker run -it --name pygile-plus -p 8888:8888 \
@@ -16,11 +16,19 @@
      dockagile/pygile-plus
    ```
 
-   Windows (PowerShell):
+   #### Windows (PowerShell):
 
    ``` powershell
    docker run -it --name pygile-plus -p 8888:8888 -v "${PWD}:/workspace/PyGILE-Plus" dockagile/pygile-plus
    ```
+   #### Multi-core CPU Execution (Optional)
+PyGILE-Plus can take advantage of multiple CPU cores for NumPy, SciPy, scikit-learn, GDAL, WhiteboxTools, and other libraries that support OpenMP and BLAS threading.<br> 
+   To use all available CPU cores on your system:
+
+    ``` bash
+    docker run -it OMP_NUM_THREADS=$(nproc) \ OPENBLAS_NUM_THREADS=$(nproc) MKL_NUM_THREADS=$ \ (nproc) -p 8888:8888 -v "$(pwd)":/workspace/ \ PyGILE-Plus dockagile/pygile-plus
+    ```
+The command nproc returns the number of processing cores available to the container.
 
 4. **Open http://localhost:8888** in your browser, then `PyGILE-Plus` → `PyGILE_course` → `A_Python` → `A01_Python_as_your_calculator.ipynb`, and run the first cell.
 5. **Next time**, start the same container again with `docker start -ai pygile-plus` and open http://localhost:8888. Your notebooks are saved in your `PyGILE-Plus` folder, and the same container keeps your tutor setup. (If Docker says the name `pygile-plus` is already in use, that container exists: start it with this command, or remove it with `docker rm pygile-plus` and run step 3 again.)
@@ -35,56 +43,30 @@ otb_bin = "/opt/otb/bin"
 whitebox_tools = "/opt/conda/envs/pygile/bin/whitebox_tools"
 build_manifest = "/opt/manifest/build_manifest.txt"
 ```
+
 ## HPC and Apptainer
 
 ``` bash
 apptainer pull docker://dockagile/pygile-plus
 apptainer run --nv pygile-plus_latest.sif
 ```
+### HPC and Apptainer Multi-core CPU (Optional)
+#### For Slurm-managed HPC systems:
+
+``` bash
+export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
+export OPENBLAS_NUM_THREADS=$SLURM_CPUS_PER_TASK
+export MKL_NUM_THREADS=$SLURM_CPUS_PER_TASK
+
+apptainer run pygile-plus_latest.sif
+``` 
+This automatically matches the thread count to the CPU allocation requested from the scheduler.
 
 ## Thematic modules
 
 After the core curriculum, a thematic module applies the same tools to one field. See [`thematic_modules/`](thematic_modules/README.md).
 
 - **[Landslide Susceptibility Mapping](thematic_modules/landslide_susceptibility/README.md)**: six notebooks from a DEM and the landslides of the 2015 Gorkha earthquake to a susceptibility map, with WhiteboxTools, SAGA and GRASS. Prerequisites: Parts A to C.
-
-## What is included
-
-### GIS platforms
-
--   SAGA GIS 9.3.2
--   GRASS GIS 8.4.2
--   WhiteboxTools 2.4.0
--   Orfeo ToolBox 9.1.1
-
-### Python stack
-
--   Core geospatial libraries: GDAL 3.12.2, PROJ 9.7.1, GEOS 3.14.1,
-    Shapely, Fiona, Rasterio, GeoPandas
--   Scientific computing: NumPy, SciPy, Pandas, Xarray
--   Terrain and hydrology: RichDEM, pysheds, Landlab, TopoToolbox,
-    xarray-spatial
--   Machine learning: PyTorch, TensorFlow, scikit-learn, scikit-image
--   GPU computing: CuPy, CUDA-enabled PyTorch and TensorFlow
--   Visualization: Matplotlib, Plotly, Folium, Holoviews, Seaborn
--   Image processing: OpenCV, scikit-image
--   Web mapping: Leafmap, Geemap, ipyleaflet, localtileserver
--   Cloud and remote sensing tools: Earth Engine API, STAC tools,
-    odc-stac, Planetary Computer
--   Point clouds: laspy, PDAL
--   Documentation tools: Sphinx, Jupyter Book
--   Jupyter Lab
-
-### Core characteristics
-
--   Headless operation
--   Preconfigured environment
--   Version-pinned and reproducible: every package is fixed to an exact
-    version, and a build manifest is written into the image
--   CLI and Python access to supported tools
--   Docker and Apptainer workflows
--   GPU-capable machine learning stack, subject to host driver
-    compatibility
 
 ## Getting started
 
