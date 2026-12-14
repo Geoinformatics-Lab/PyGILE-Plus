@@ -1,6 +1,6 @@
 # PyGILE-Plus Docker
 
-This folder holds the Dockerfile for the PyGILE-Plus image. The Dockerfile is self-contained and needs no other files.
+This folder holds the Dockerfile for the PyGILE-Plus image.
 
 - To pull, build or run the image, including GPU, multi-core and HPC use, see [Get started](../Get_Started.md).
 - For the included software, reproducibility and known limitations, see the [main README](../README.md).

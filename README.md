@@ -116,17 +116,15 @@ docker inspect --format='{{index .RepoDigests 0}}' \
 
 ## Known limitations
 
--   OTB Python bindings (`otbApplication`) target Python 3.8 and are
-    unavailable in this Python 3.11 environment. The OTB CLI is fully
-    functional.
--   `saga_cmd` returns exit code 134 on teardown despite writing correct
-    output. When scripting SAGA, check for output files rather than
-    return codes.
--   SAGA links the system GDAL 3.0.4 while the Python stack uses GDAL
-    3.12.2. Raster read and write are bit-identical between the two, so
-    values are unaffected.
--   PyTorch is present as both a conda build and a CUDA wheel; the wheel
-    takes precedence in `site-packages`.
+| Limitation | What to do | Technical details |
+| --- | --- | --- |
+| OTB can't be used as a Python library in this environment. | Use the OTB command-line tools instead. They work fully, and you can also run them from Python. | The OTB Python bindings (`otbApplication`) target Python 3.8, and this environment uses Python 3.11. Example: `subprocess.run(["otbcli_BandMath", "-il", "in.tif", "-out", "out.tif", "-exp", "im1b1*2"], check=True)` |
+| SAGA always reports an error code when it finishes, even when it worked. | Ignore the error code, and check that the output file was created. | `saga_cmd` exits with code 134 on teardown, which Python's `subprocess` reports as -6. Run it with `check=False`, then confirm that the output file exists and is not empty. |
+| SAGA uses an older GDAL than the Python tools. | Nothing to do. Results are identical. | SAGA links the system GDAL 3.0.4, and the Python stack uses GDAL 3.12.2. Raster read and write are bit-identical between the two. |
+| PyTorch is installed twice. | Nothing to do. The GPU version is the one used. | PyTorch is present as both a conda build and a CUDA wheel. The wheel takes precedence in `site-packages`. |
+| The image is large (see [System requirements](#system-requirements)). | If you don't need SAGA, GRASS, OTB, WhiteboxTools or the GPU libraries, use the lighter [PyGILE](https://github.com/Geoinformatics-Lab/PyGILE) image instead. | Base image: `docker pull dockagile/pygile` (linux/amd64). |
+| There is no desktop GIS such as QGIS inside the container. | View results in JupyterLab with leafmap, or open the files in QGIS on your computer. | The image is headless. Files saved in the mounted `PyGILE-Plus` folder (step 3 of [Get started](Get_Started.md)) appear in the same folder on your computer. |
+| Rasters added with leafmap don't appear on the map. | Add one setting line at the top of the notebook, before importing leafmap. | localtileserver serves tiles on a separate port inside the container. Route them through jupyter-server-proxy with `os.environ["LOCALTILESERVER_CLIENT_PREFIX"] = "proxy/{port}"`, set before `import leafmap`. |
 
 ## Support & Community
 

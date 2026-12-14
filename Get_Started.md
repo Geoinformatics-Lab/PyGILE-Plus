@@ -150,6 +150,8 @@ apptainer pull docker://dockagile/pygile-plus
 apptainer run --nv pygile-plus_latest.sif
 ```
 
+If compute nodes have no internet access, run `apptainer pull` once on a login node, then reuse the `.sif` file in every job.
+
 ### Multi-core CPU Execution on HPC Systems (Optional)
 
 For Slurm-managed HPC clusters:
