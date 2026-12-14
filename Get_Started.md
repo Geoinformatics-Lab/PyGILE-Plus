@@ -205,12 +205,7 @@ The Dockerfile is self-contained and requires no additional files.
 
 ### Run (CPU)
 
-```bash
-docker run -it --name pygile-plus \
-  -p 8888:8888 \
-  -v $(pwd)/data:/workspace/data \
-  dockagile/pygile-plus
-```
+Use the commands in step 3 of [Start the Course](#start-the-course).
 
 ### Run (GPU)
 
@@ -218,9 +213,11 @@ docker run -it --name pygile-plus \
 docker run -it --name pygile-plus \
   --gpus all \
   -p 8888:8888 \
-  -v $(pwd)/data:/workspace/data \
+  -v "$(pwd)":/workspace/PyGILE-Plus \
   dockagile/pygile-plus
 ```
+
+This is the step 3 command with `--gpus all` added. On Windows, add `--gpus all` to the PowerShell command in step 3, on its own line ending with a backtick.
 
 GPU execution requires:
 
@@ -228,19 +225,9 @@ GPU execution requires:
 - Compatible NVIDIA driver
 - NVIDIA Container Toolkit
 
-JupyterLab starts automatically at:
+Only the `PyGILE-Plus` folder is mounted. Files written elsewhere inside the container are lost when the container is removed.
 
-```text
-http://localhost:8888
-```
-
-Only `/workspace/data` is mounted in the examples above. Files written elsewhere inside the container will be lost when the container is removed. Mount the entire `/workspace` directory if you want notebooks and outputs to persist.
-
-For more advanced Docker usage, see:
-
-```text
-docker/README.md
-```
+For environment details and container management commands, see [docker/README.md](docker/README.md).
 
 ---
 
