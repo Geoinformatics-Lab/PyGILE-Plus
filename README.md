@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/e7759b71-6145-4d54-b300-119e70dd026d
 
 -   Docker
 -   Recommended memory: 8 GB minimum, more for large workloads
--   Recommended storage: about 25 GB or more for the image and data
+-   Recommended storage: about 31 GB for the image (an 8.5 GB download), plus space for your data
 -   Network access for initial pull or build
 -   For GPU use: NVIDIA GPU and compatible host setup
 -   For HPC: Apptainer or Singularity with `--nv` support when GPU
@@ -45,8 +45,8 @@ PyGILE-Plus consists of three parts that build on each other:
 | | Contents | Location |
 | --- | --- | --- |
 | **1. Computing environment** | One Docker image with a comprehensive Python geospatial stack. | [`docker`](docker/README.md) |
-| **2. What is included** | <b> A) GIS/RS platforms</b> <ul> <li>SAGA GIS 9.3.2 <li>GRASS GIS 8.4.2 <li> WhiteboxTools 2.4.0 <li> Orfeo ToolBox 9.1.1</ul>  <b>B) Python Geospatial Stack </b><ul><li>Core geospatial libraries: GDAL 3.12.2, PROJ 9.7.1, GEOS 3.14.1, Shapely, Fiona, Rasterio, GeoPandas <li>Scientific computing: NumPy, SciPy, Pandas, Xarray <li>Terrain and hydrology: RichDEM, pysheds, Landlab, TopoToolbox, xarray-spatial <li>Machine learning: PyTorch, TensorFlow, scikit-learn, scikit-image <li>GPU computing: CuPy, CUDA-enabled PyTorch and TensorFlow <li>Visualization: Matplotlib, Plotly, Folium, Holoviews, Seaborn <li>Image processing: OpenCV, scikit-image <li>Web mapping: Leafmap, Geemap, ipyleaflet, localtileserver <li>Cloud and remote sensing tools: Earth Engine API, STAC tools, odc-stac, Planetary Computer <li>Point clouds: laspy, PDAL <li>Documentation tools: Sphinx, Jupyter Book <li>Jupyter Lab </ul>  |  |>
-| **3. Core curriculum** | The PyGILE course: Python and GIS from zero, in 39 less>ons | [`PyGILE_course`](PyGILE_course/README.md) |
+| **2. What is included** | <b> A) GIS/RS platforms</b> <ul> <li>SAGA GIS 9.3.2 <li>GRASS GIS 8.4.2 <li> WhiteboxTools 2.4.0 <li> Orfeo ToolBox 9.1.1</ul>  <b>B) Python Geospatial Stack </b><ul><li>Core geospatial libraries: GDAL 3.12.2, PROJ 9.7.1, GEOS 3.14.1, Shapely, Fiona, Rasterio, GeoPandas <li>Scientific computing: NumPy, SciPy, Pandas, Xarray <li>Terrain and hydrology: RichDEM, pysheds, Landlab, TopoToolbox, xarray-spatial <li>Machine learning: PyTorch, TensorFlow, scikit-learn, scikit-image <li>GPU computing: CuPy, CUDA-enabled PyTorch and TensorFlow <li>Visualization: Matplotlib, Plotly, Folium, Holoviews, Seaborn <li>Image processing: OpenCV, scikit-image <li>Web mapping: Leafmap, Geemap, ipyleaflet, localtileserver <li>Cloud and remote sensing tools: Earth Engine API, STAC tools, odc-stac, Planetary Computer <li>Point clouds: laspy, PDAL <li>Documentation tools: Sphinx, Jupyter Book <li>Jupyter Lab </ul>  |  |
+| **3. Core curriculum** | The PyGILE course: Python and GIS from zero, in 39 lessons | [`PyGILE_course`](PyGILE_course/README.md) |
 | **4. Thematic modules** | Geospatial analysis applied to one field, built on the core curriculum | [`thematic_modules`](thematic_modules/README.md) |
 
 All three run in the same Docker image, so the environment a learner sets up for the first lesson serves every thematic module. **New in version 2.0:** the core curriculum, and the first thematic module, Landslide Susceptibility Mapping.
@@ -105,7 +105,7 @@ docker run --rm dockagile/pygile-plus pygile-verify
 Deterministic numerics are enabled by default (`OMP_NUM_THREADS=1` and
 equivalents) so floating-point results are reproducible across runs.
 Override at run time if throughput matters more than bit-identical
-output.
+output (see [Multi-core CPU Execution](Get_Started.md#multi-core-cpu-execution-optional)).
 
 For citation, record the image digest:
 
