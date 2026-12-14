@@ -42,24 +42,41 @@
 
    PyGILE-Plus can take advantage of multiple CPU cores for NumPy, SciPy, scikit-learn, GDAL, WhiteboxTools, and other libraries that support OpenMP and BLAS threading.
 
-   To use all available CPU cores on your system:
+   To use all available CPU cores on your system (macOS and Linux):
 
    ```bash
    docker run -it --name pygile-plus \
      -e OMP_NUM_THREADS=$(nproc) \
      -e OPENBLAS_NUM_THREADS=$(nproc) \
      -e MKL_NUM_THREADS=$(nproc) \
+     -e NUMEXPR_NUM_THREADS=$(nproc) \
+     -e GDAL_NUM_THREADS=$(nproc) \
      -p 8888:8888 \
      -v "$(pwd)":/workspace/PyGILE-Plus \
      dockagile/pygile-plus
    ```
 
-   The `nproc` command automatically detects the number of CPU cores available on the host system.
+   The `nproc` command automatically detects the number of CPU cores available on the host system. If `nproc` is not found on macOS, replace `$(nproc)` with `$(sysctl -n hw.ncpu)`.
 
-   To check the detected value:
+   To check the detected value, run this on your computer, not inside the container:
 
    ```bash
    nproc
+   ```
+
+   On Windows (PowerShell):
+
+   ```powershell
+   $n = $env:NUMBER_OF_PROCESSORS
+   docker run -it --name pygile-plus `
+     -e OMP_NUM_THREADS=$n `
+     -e OPENBLAS_NUM_THREADS=$n `
+     -e MKL_NUM_THREADS=$n `
+     -e NUMEXPR_NUM_THREADS=$n `
+     -e GDAL_NUM_THREADS=$n `
+     -p 8888:8888 `
+     -v "${PWD}:/workspace/PyGILE-Plus" `
+     dockagile/pygile-plus
    ```
 
    You may also specify a fixed number of CPU threads manually:
@@ -68,7 +85,11 @@
    -e OMP_NUM_THREADS=8
    -e OPENBLAS_NUM_THREADS=8
    -e MKL_NUM_THREADS=8
+   -e NUMEXPR_NUM_THREADS=8
+   -e GDAL_NUM_THREADS=8
    ```
+
+   The container cannot use more cores than Docker Desktop is allowed to use. To confirm the settings, run `env | grep NUM_THREADS` in a JupyterLab terminal: each value should match the number you set.
 
 4. **Open JupyterLab**
 
@@ -134,14 +155,15 @@ apptainer run --nv pygile-plus_latest.sif
 For Slurm-managed HPC clusters:
 
 ```bash
-export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
-export OPENBLAS_NUM_THREADS=$SLURM_CPUS_PER_TASK
-export MKL_NUM_THREADS=$SLURM_CPUS_PER_TASK
-
-apptainer run pygile-plus_latest.sif
+N=${SLURM_CPUS_PER_TASK:-1}
+apptainer run \
+  --env OMP_NUM_THREADS=$N,OPENBLAS_NUM_THREADS=$N,MKL_NUM_THREADS=$N,NUMEXPR_NUM_THREADS=$N,GDAL_NUM_THREADS=$N \
+  pygile-plus_latest.sif
 ```
 
-`SLURM_CPUS_PER_TASK` is automatically set by the Slurm scheduler and corresponds to the number of CPU cores allocated to the job.
+Slurm sets `SLURM_CPUS_PER_TASK` only when the job requests cores, for example with `#SBATCH --cpus-per-task=8`. Without that request, the command above uses one thread.
+
+Pass the values with `--env`. Variables exported on the host do not replace those set in the image, so `export OMP_NUM_THREADS=...` has no effect. Add `--nv` for GPU jobs.
 
 ---
 
