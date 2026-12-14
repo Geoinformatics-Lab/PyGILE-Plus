@@ -6,7 +6,7 @@
 
 1. **Install Docker Desktop** from [docker.com](https://docs.docker.com/get-started/get-docker/)
 
-   Start Docker Desktop after installation. On Windows, accept WSL 2 when prompted. Keep approximately 30 GB of free disk space available, as the image includes a complete geospatial and research computing environment.
+   Start Docker Desktop after installation. On Windows, accept WSL 2 when prompted. Keep enough free disk space for the image and your data (see [System requirements](README.md#system-requirements)). The image includes a complete geospatial and research computing environment.
 
 2. **Get this repository**
 
