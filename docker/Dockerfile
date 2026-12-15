@@ -305,6 +305,24 @@ RUN echo ">>> build GDAL-GRASS driver" && \
     test -f /opt/conda/envs/pygile/lib/gdalplugins/ogr_GRASS.so \
       || { echo "ogr_GRASS.so not installed" >&2; exit 1; }
 
+# Parallel GRASS addons by H. Cho: r.flowaccumulation (MEFA) and r.hydrobasin (MESHED).
+# The conda GRASS build records compilers from its build server in Platform.make;
+# those paths are linked to the system gcc/g++/ar/ranlib so g.extension can compile.
+ENV GRASS_ADDON_BASE=/opt/grass-addons
+RUN echo ">>> GRASS addons r.flowaccumulation r.hydrobasin" && \
+    mk=/opt/conda/envs/pygile/grass84/include/Make/Platform.make && \
+    for p in $(grep -oE '/home/conda/feedstock_root/[^ ]+/_build_env/bin/x86_64-conda-linux-gnu-[A-Za-z0-9+._-]+' "$mk" | sort -u); do \
+      t="${p##*x86_64-conda-linux-gnu-}"; \
+      case "$t" in cc) t=gcc ;; c++) t=g++ ;; esac; \
+      mkdir -p "$(dirname "$p")" && ln -sf "$(command -v "$t")" "$p" || exit 1; \
+    done && \
+    mkdir -p "$GRASS_ADDON_BASE" && \
+    for ext in r.flowaccumulation r.hydrobasin; do \
+      grass --tmp-project XY --exec g.extension extension="$ext" prefix="$GRASS_ADDON_BASE" || exit 1; \
+    done && \
+    grass --tmp-project XY --exec r.flowaccumulation --help >/dev/null && \
+    grass --tmp-project XY --exec r.hydrobasin --help >/dev/null
+
 RUN echo ">>> write build manifest" && \
     { \
       echo "PyGILE-Plus build manifest"; \
@@ -410,6 +428,11 @@ case "$grass_ver" in
   *"GRASS GIS 8.4"*) ;;
   *) echo "FAIL: GRASS 8.4 not reported" >&2; exit 1 ;;
 esac
+
+for addon in r.flowaccumulation r.hydrobasin; do
+  grass --tmp-project XY --exec "$addon" --help >/dev/null 2>&1 \
+    || { echo "FAIL: GRASS addon $addon unavailable" >&2; exit 1; }
+done
 
 wbt_ver="$(whitebox_tools --version 2>&1 || true)"
 case "$wbt_ver" in
