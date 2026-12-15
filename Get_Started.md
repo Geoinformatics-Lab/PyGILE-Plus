@@ -246,6 +246,7 @@ conda activate pygile
 ```bash
 python -c "import grass.script as g; print('GRASS OK')"
 grass --version
+grass --tmp-project XY --exec r.flowaccumulation --help
 saga_cmd --version
 whitebox_tools --version
 otbcli_BandMath -help

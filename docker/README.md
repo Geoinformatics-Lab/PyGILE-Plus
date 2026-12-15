@@ -24,6 +24,8 @@ implementations of common terrain and flow-routing algorithms:
 - Landlab 2.10.1 (landscape evolution)
 - TopoToolbox 0.0.12 (quantitative geomorphology)
 - xarray-spatial 0.5.3 (with CuPy 14.1.1 GPU backend)
+- GRASS addons r.flowaccumulation and r.hydrobasin (parallel flow accumulation and
+  watershed delineation by H. Cho), installed in `/opt/grass-addons`
 
 ### Data access and point clouds
 
@@ -36,8 +38,8 @@ implementations of common terrain and flow-routing algorithms:
 
 The command is given under [Reproducibility](../README.md#reproducibility). It
 confirms GDAL 3.12 from the conda environment, GRASS raster and vector
-drivers registered, SAGA tool libraries loadable, WhiteboxTools and OTB
-availability, and that key package versions match the build.
+drivers registered, SAGA tool libraries loadable, the GRASS addons r.flowaccumulation and
+r.hydrobasin, WhiteboxTools and OTB availability, and that key package versions match the build.
 
 ------------------------------------------------------------------------
 
