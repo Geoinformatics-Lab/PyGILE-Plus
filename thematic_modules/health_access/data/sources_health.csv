@@ -1,0 +1,5 @@
+layer,source,downloaded
+dem_karnali.tif,Planetary Computer cop-dem-glo-90,2026-12-20 15:19 UTC
+worldcover_karnali.tif,Planetary Computer esa-worldcover 2021,2026-12-20 15:19 UTC
+population_karnali.tif,"WorldPop R2025A, 2024, constrained: https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/NPL/v1/100m/constrained/npl_pop_2024_CN_100m_R2025A_v1.tif",2026-12-20 15:19 UTC
+osm_karnali.gpkg,"OpenStreetMap, Geofabrik extract https://download.geofabrik.de/asia/nepal/nepal-latest.osm.pbf, file dated 2026-12-20",2026-12-20 15:15 UTC

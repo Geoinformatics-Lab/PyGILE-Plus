@@ -1,0 +1,61 @@
+[DemToCog]
+ Title = DEM to Cloud Optimized GeoTIFF
+ Abstract = Turns a raster in the shared folder into a Cloud Optimized GeoTIFF: 512 x 512 tiles, compression and internal overviews. The result is written to /data/outputs.
+ processVersion = 1.0.0
+ storeSupported = true
+ statusSupported = true
+ serviceProvider = pygile_services
+ serviceType = Python
+ <MetaData>
+   title = PyGILE-Plus
+ </MetaData>
+ <DataInputs>
+  [dem]
+   Title = Input raster
+   Abstract = Path of the raster as the ZOO container sees it, inside /data, for example /data/dem_kathmandu_melamchi.tif
+   minOccurs = 1
+   maxOccurs = 1
+   <LiteralData>
+    DataType = string
+    <Default />
+   </LiteralData>
+  [compression]
+   Title = Compression
+   Abstract = DEFLATE, LZW or NONE
+   minOccurs = 0
+   maxOccurs = 1
+   <LiteralData>
+    DataType = string
+    AllowedValues = DEFLATE,LZW,NONE
+    <Default>
+     value = DEFLATE
+    </Default>
+   </LiteralData>
+  [overviews]
+   Title = Overview levels
+   Abstract = Reduction factors of the overviews, separated by commas
+   minOccurs = 0
+   maxOccurs = 1
+   <LiteralData>
+    DataType = string
+    <Default>
+     value = 2,4,8,16
+    </Default>
+   </LiteralData>
+ </DataInputs>
+ <DataOutputs>
+  [cog]
+   Title = Path of the COG
+   Abstract = Path of the new file, inside /data/outputs
+   <LiteralData>
+    DataType = string
+    <Default />
+   </LiteralData>
+  [size_mb]
+   Title = File size in MB
+   Abstract = Size of the new file
+   <LiteralData>
+    DataType = string
+    <Default />
+   </LiteralData>
+ </DataOutputs>

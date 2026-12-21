@@ -1,0 +1,25 @@
+training tiles,seed,model,threshold,precision,recall,F1,seconds
+10%,0,"ResNet18 U-Net, from scratch",0.3,0.242,0.589,0.343,16
+10%,0,"ResNet18 U-Net, SSL4EO-S12, fine-tuned",0.45,0.248,0.675,0.363,16
+10%,0,"Prithvi-100M, frozen",0.45,0.358,0.496,0.415,25
+10%,0,"Prithvi-100M, fine-tuned",0.4,0.268,0.576,0.366,32
+10%,1,"ResNet18 U-Net, from scratch",0.35,0.335,0.531,0.411,15
+10%,1,"ResNet18 U-Net, SSL4EO-S12, fine-tuned",0.3,0.257,0.591,0.358,16
+10%,1,"Prithvi-100M, frozen",0.25,0.203,0.718,0.317,24
+10%,1,"Prithvi-100M, fine-tuned",0.25,0.215,0.773,0.336,37
+10%,2,"ResNet18 U-Net, from scratch",0.4,0.258,0.209,0.231,17
+10%,2,"ResNet18 U-Net, SSL4EO-S12, fine-tuned",0.4,0.328,0.578,0.418,17
+10%,2,"Prithvi-100M, frozen",0.55,0.4,0.328,0.361,22
+10%,2,"Prithvi-100M, fine-tuned",0.3,0.231,0.686,0.345,33
+100%,0,"ResNet18 U-Net, from scratch",0.2,0.354,0.594,0.444,76
+100%,0,"ResNet18 U-Net, SSL4EO-S12, fine-tuned",0.15,0.413,0.47,0.439,75
+100%,0,"Prithvi-100M, frozen",0.15,0.406,0.616,0.489,82
+100%,0,"Prithvi-100M, fine-tuned",0.5,0.478,0.478,0.478,180
+100%,1,"ResNet18 U-Net, from scratch",0.3,0.303,0.545,0.389,75
+100%,1,"ResNet18 U-Net, SSL4EO-S12, fine-tuned",0.15,0.404,0.462,0.431,75
+100%,1,"Prithvi-100M, frozen",0.15,0.406,0.582,0.478,82
+100%,1,"Prithvi-100M, fine-tuned",0.35,0.459,0.511,0.484,180
+100%,2,"ResNet18 U-Net, from scratch",0.15,0.38,0.535,0.444,75
+100%,2,"ResNet18 U-Net, SSL4EO-S12, fine-tuned",0.25,0.392,0.545,0.456,76
+100%,2,"Prithvi-100M, frozen",0.15,0.374,0.648,0.474,82
+100%,2,"Prithvi-100M, fine-tuned",0.15,0.463,0.51,0.485,182

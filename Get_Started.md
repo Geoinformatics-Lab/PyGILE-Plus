@@ -110,6 +110,8 @@
 
    Run the first notebook cell.
 
+   Part E (deep learning) uses the same container and data. Its models train on a CPU; with an NVIDIA GPU, start the container with `--gpus all` (see [Run (GPU)](#run-gpu)) and they train faster.
+
 5. **Future sessions**
 
    Restart the existing container:
@@ -183,6 +185,101 @@ See:
 
 ```text
 thematic_modules/landslide_susceptibility/
+```
+
+### Landslide Detection with Deep Learning
+
+Six notebooks train a U-Net with PyTorch Lightning to map landslide scars in a Sentinel-2 image taken after the 2015 Gorkha Earthquake, compare it with NDVI thresholds and a random forest, check it against the mapped inventory, and apply it to a new district. The data are in the module's `data/` folder. Training takes about 3 minutes on a CPU, and seconds with a GPU (see [Run (GPU)](#run-gpu)).
+
+Prerequisite: Complete Parts A–E of the core curriculum.
+
+See:
+
+```text
+thematic_modules/landslide_detection/
+```
+
+### Water Resources: Floods and Lakes
+
+Six notebooks map the Koshi flood of September 2024 from Sentinel-1 radar (speckle filtering, thresholds, change detection, height above drainage), check the map against Sentinel-2 and count the flooded land by land cover and district, repeat the steps for the West Rapti flood of 2017, and follow the water quality, open water area and floating plants of Phewa Lake from 2019 to 2024 with Sentinel-2. The data are in the module's `data/` folder; each notebook runs in seconds.
+
+Prerequisite: Complete Parts A–D of the core curriculum.
+
+See:
+
+```text
+thematic_modules/water_resources/
+```
+
+### Forest Monitoring: Change, Fire and Machine Learning
+
+Six notebooks on the forests around Hetauda, Makwanpur, and the fire seasons of Nepal: compare two land cover maps, train a random forest classifier and test it on unseen 2 km blocks, measure forest change from Landsat 1988/89 to 2023/24, map the fire seasons of 2001–2024 with MODIS and the burn scars of 2024 with Sentinel-2, and follow 20 years of greenness with MODIS NDVI. The data are in the module's `data/` folder; each notebook runs in under a minute.
+
+Prerequisite: Complete Parts A–D of the core curriculum.
+
+See:
+
+```text
+thematic_modules/forest_monitoring/
+```
+
+### Urban Growth and Heat: the Kathmandu Valley
+
+Six notebooks on the Kathmandu Valley from 1990 to 2023: train a random forest to map built-up land in Landsat and test it on unseen 3 km blocks, carry the model back to 1990, 2001 and 2010 with relative normalisation, follow the city's growth ring by ring, and measure the surface urban heat island and what makes a surface hot from 21 Landsat thermal images. The data are in the module's `data/` folder; each notebook runs in under a minute.
+
+Prerequisite: Complete Parts A–D of the core curriculum.
+
+See:
+
+```text
+thematic_modules/urban_heat/
+```
+
+### Health Access: Travel Time to Care in Karnali
+
+Six notebooks on access to health care in Karnali Province: map where the people live with WorldPop, check the health facilities of OpenStreetMap against the official list, build a travel cost surface from slope (Tobler's hiking function), paths, roads and barriers, compute the travel time from every 100 m cell to the nearest facility and district hospital, and choose sites for new health posts. The data are in the module's `data/` folder; each notebook runs in under 2 minutes.
+
+Prerequisite: Complete Parts A–D of the core curriculum.
+
+See:
+
+```text
+thematic_modules/health_access/
+```
+
+### GeoAI: Foundation Models for Earth Observation
+
+Six notebooks that test two open foundation models, the SSL4EO-S12 ResNet18 and NASA/IBM's Prithvi-EO-2.0, on Nepal: what they learned without labels, embedding maps and "find places like this one" for the Kathmandu Valley, change detection for the 2021 Melamchi flood, and a fair comparison with simple baselines and U-Nets for land cover from few labels and for the landslides of the 2015 earthquake. The images are in the module's `data/` folder; the model weights (about 500 MB) are downloaded on first use. Everything runs on a CPU (notebook 5 in about 7 minutes); a GPU is needed only for the full benchmark script.
+
+Prerequisite: Complete Parts A–E of the core curriculum; ideally the landslide detection module.
+
+See:
+
+```text
+thematic_modules/geoai_foundation_models/
+```
+
+### A Geoprocessing Web Service with ZOO-Project
+
+Five notebooks publish a DEM-to-COG and a slope service with OGC API – Processes, from a ZOO-Project container running next to PyGILE-Plus, and call them from Python. This module needs a second container, started from the `PyGILE-Plus` folder (Windows PowerShell):
+
+```powershell
+docker pull zooproject/zoo-project:latest
+docker run -d --name zoo-pygile -p 8090:80 `
+  -v "${PWD}\thematic_modules\zoo_web_service\shared\services:/usr/lib/cgi-bin/PyGILE" `
+  -v "${PWD}\thematic_modules\zoo_web_service\shared\data:/data" `
+  zooproject/zoo-project:latest
+docker exec zoo-pygile chmod 777 /data
+```
+
+On macOS and Linux, use `$(pwd)/thematic_modules/zoo_web_service/shared/...` and `\` at the ends of the lines. Notebook 2 of the module explains each part.
+
+Prerequisite: Complete Parts A–C of the core curriculum.
+
+See:
+
+```text
+thematic_modules/zoo_web_service/
 ```
 
 ---

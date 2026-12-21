@@ -194,7 +194,7 @@ RUN echo ">>> [26/26] odc-stac laspy python-pdal" && \
 
 RUN echo ">>> pip: torch" && \
     mamba run -n pygile pip install --no-cache-dir \
-    torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124 && \
+    torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124 && \
     mamba run -n pygile pip install --no-cache-dir pytorch-lightning==2.6.5
 
 RUN echo ">>> pip: tensorflow keras" && \
