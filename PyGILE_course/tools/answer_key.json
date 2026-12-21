@@ -32,6 +32,35 @@
 "year": 2023
 }
 },
+"0021c081": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "9924\n[-5639  8784 -2046  -769  -295   -35]",
+"required": [],
+"vars": {
+"brighter": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 335279.0,
+"type": "ndarray"
+},
+"normal": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 321683.0,
+"type": "ndarray"
+}
+}
+},
 "004b230e": {
 "image": false,
 "label": "Q2",
@@ -161,6 +190,14 @@
 "type": "ndarray"
 }
 }
+},
+"01e3b534": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "352",
+"required": [],
+"vars": {}
 },
 "021abfde": {
 "image": false,
@@ -802,6 +839,22 @@
 }
 }
 },
+"066739b3": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor(27991)",
+"required": [],
+"vars": {}
+},
+"069e6950": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "down1 1312\ndown2 3488\nbottom 13888\nup2 2064\ndec2 6944\nup1 520\ndec1 1744\nout 54",
+"required": [],
+"vars": {}
+},
 "06d56a22": {
 "image": false,
 "label": "Q3",
@@ -1261,6 +1314,26 @@
 "required": [],
 "vars": {}
 },
+"0a0f359f": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"axes": {
+"dtype": "O",
+"shape": [
+2,
+8
+],
+"type": "ndarray"
+},
+"fig": {
+"type": "Figure"
+}
+}
+},
 "0a635717": {
 "image": false,
 "label": "Q3",
@@ -1663,6 +1736,24 @@
 "required": [],
 "vars": {}
 },
+"0ea463fb": {
+"image": false,
+"label": "Precision and recall on the test blocks",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "single cells\n  precision [0.98 0.39 0.38 0.22 0.35 0.37]\n  recall    [0.75 0.67 0.65 0.81 0.38 0.73]\nCNN\n  precision [0.97 0.5  0.37 0.18 0.27 0.29]\n  recall    [0.82 0.62 0.62 0.82 0.32 0.84]",
+"required": [],
+"vars": {
+"predicted": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+101748
+],
+"sum": 67905.0,
+"type": "ndarray"
+}
+}
+},
 "0ea4ed8d": {
 "image": false,
 "label": "Q1",
@@ -1814,6 +1905,14 @@
 "outline_km": 168.32
 }
 },
+"112dc040": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "8",
+"required": [],
+"vars": {}
+},
 "11461de0": {
 "image": false,
 "label": "Q3",
@@ -1964,6 +2063,149 @@
 "output": "4",
 "required": [],
 "vars": {}
+},
+"136b4aca": {
+"image": false,
+"label": "Save the chosen U-Net",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "e4_unet.pt 126 KB | identical: True",
+"required": [],
+"vars": {
+"again_map": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 290619.0,
+"type": "ndarray"
+},
+"saved": {
+"items": {
+"bands": {
+"items": [
+"B02",
+"B03",
+"B04",
+"B05",
+"B06",
+"B07",
+"B08",
+"B8A",
+"B11",
+"B12"
+],
+"type": "list"
+},
+"codes": {
+"items": [
+10,
+30,
+40,
+50,
+60,
+80
+],
+"type": "list"
+},
+"mean": {
+"type": "Tensor"
+},
+"std": {
+"type": "Tensor"
+},
+"weights": {
+"items": {
+"bottom.0.bias": {
+"type": "Tensor"
+},
+"bottom.0.weight": {
+"type": "Tensor"
+},
+"bottom.2.bias": {
+"type": "Tensor"
+},
+"bottom.2.weight": {
+"type": "Tensor"
+},
+"dec1.0.bias": {
+"type": "Tensor"
+},
+"dec1.0.weight": {
+"type": "Tensor"
+},
+"dec1.2.bias": {
+"type": "Tensor"
+},
+"dec1.2.weight": {
+"type": "Tensor"
+},
+"dec2.0.bias": {
+"type": "Tensor"
+},
+"dec2.0.weight": {
+"type": "Tensor"
+},
+"dec2.2.bias": {
+"type": "Tensor"
+},
+"dec2.2.weight": {
+"type": "Tensor"
+},
+"down1.0.bias": {
+"type": "Tensor"
+},
+"down1.0.weight": {
+"type": "Tensor"
+},
+"down1.2.bias": {
+"type": "Tensor"
+},
+"down1.2.weight": {
+"type": "Tensor"
+},
+"down2.0.bias": {
+"type": "Tensor"
+},
+"down2.0.weight": {
+"type": "Tensor"
+},
+"down2.2.bias": {
+"type": "Tensor"
+},
+"down2.2.weight": {
+"type": "Tensor"
+},
+"out.bias": {
+"type": "Tensor"
+},
+"out.weight": {
+"type": "Tensor"
+},
+"up1.bias": {
+"type": "Tensor"
+},
+"up1.weight": {
+"type": "Tensor"
+},
+"up2.bias": {
+"type": "Tensor"
+},
+"up2.weight": {
+"type": "Tensor"
+}
+},
+"type": "dict"
+},
+"width": 8
+},
+"type": "dict"
+},
+"unet_file": {
+"type": "PosixPath"
+}
+}
 },
 "136caf9c": {
 "image": false,
@@ -2247,6 +2489,36 @@
 }
 }
 },
+"17604dce": {
+"image": false,
+"label": "What the first layer learned",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"axes": {
+"dtype": "O",
+"shape": [
+4
+],
+"type": "ndarray"
+},
+"features": {
+"type": "Tensor"
+},
+"fig": {
+"type": "Figure"
+}
+}
+},
+"177e2331": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "0.8195707 0.8083604",
+"required": [],
+"vars": {}
+},
 "1795f7d8": {
 "image": false,
 "label": "Review 2 · Area per province",
@@ -2267,6 +2539,14 @@
 "label": "Q2",
 "lesson": "A_Python/A09_Pandas_tables.ipynb",
 "output": "id        date       district province      lat      lon  fatalities  \\\n163  9500  2016-09-11         Rasuwa  Bagmati  28.2568  85.3679           0   \n164  9526  2016-10-01  Sindhupalchok  Bagmati  27.7759  85.8701           3   \n165  9521  2016-10-03          Gulmi  Lumbini  28.0461  83.2627           0   \n\n       size          trigger  \n163  medium          unknown  \n164  medium  continuous_rain  \n165  medium         downpour  \nid              int64\ndate           object\ndistrict       object\nprovince       object\nlat           float64\nlon           float64\nfatalities      int64\nsize           object\ntrigger        object\ndtype: object",
+"required": [],
+"vars": {}
+},
+"18a1d778": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "np.float64(0.732)",
 "required": [],
 "vars": {}
 },
@@ -2377,6 +2657,59 @@
 "required": [],
 "vars": {}
 },
+"1a9200bc": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "3937 1618",
+"required": [],
+"vars": {}
+},
+"1aad39eb": {
+"image": false,
+"label": "Where in the valley?",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "north: 1.41 km² | south: 1.49 km²",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"half": 503,
+"north": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+503,
+702
+],
+"sum": 3535.0,
+"type": "ndarray"
+},
+"south": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+503,
+702
+],
+"sum": 3721.0,
+"type": "ndarray"
+},
+"south_extent": {
+"items": [
+350.26,
+364.3,
+3075.8,
+3085.86
+],
+"type": "list"
+}
+}
+},
 "1acd32d5": {
 "image": false,
 "label": "Q1",
@@ -2384,6 +2717,51 @@
 "output": "(85.19986111111112, 27.550138888888892, 85.79986111111111, 28.000138888888888)",
 "required": [],
 "vars": {}
+},
+"1aef0d0c": {
+"image": false,
+"label": "What changed between 2020 and 2021?",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "cells that became bare / sparse: 8726 (3.5 km²)",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"map_2020": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 313729.0,
+"type": "ndarray"
+},
+"map_2021": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 291399.0,
+"type": "ndarray"
+},
+"stripped": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 8726.0,
+"type": "ndarray"
+}
+}
 },
 "1b0dd29d": {
 "image": false,
@@ -2400,6 +2778,26 @@
 "output": "3002.7",
 "required": [],
 "vars": {}
+},
+"1b3288e1": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "WorldCover: 319\nnetwork: 0",
+"required": [],
+"vars": {
+"t": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+140,
+32,
+32
+],
+"sum": 45467.0,
+"type": "ndarray"
+}
+}
 },
 "1b40da01": {
 "image": false,
@@ -2477,6 +2875,14 @@
 "label": "Q2",
 "lesson": "B_Vector/B07_Clip_and_select_by_location.ipynb",
 "output": "1032.914985713759\n0    1032.850575\ndtype: float64",
+"required": [],
+"vars": {}
+},
+"1c479e37": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "900890",
 "required": [],
 "vars": {}
 },
@@ -2571,6 +2977,14 @@
 "type": "GeoDataFrame"
 }
 }
+},
+"1d99b0a0": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "0 Conv2d(10, 16, kernel_size=(3, 3), stride=(1, 1)) 1456\n2 Conv2d(16, 32, kernel_size=(3, 3), stride=(1, 1)) 4640\n4 Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1)) 9248\n6 Conv2d(32, 6, kernel_size=(3, 3), stride=(1, 1)) 1734",
+"required": [],
+"vars": {}
 },
 "1df406cb": {
 "free": true,
@@ -2799,6 +3213,14 @@
 "gradient_percent": 16.0
 }
 },
+"1ff84bbe": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "array([0.8 , 0.69, 0.68, 0.79, 0.38, 0.79])",
+"required": [],
+"vars": {}
+},
 "200cf9c9": {
 "image": false,
 "label": "Q3",
@@ -2866,6 +3288,21 @@
 }
 }
 },
+"20f905ae": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "0.683 0.686",
+"required": [],
+"vars": {
+"best_epoch": {
+"len": 4,
+"name": "37",
+"sum": 40.179,
+"type": "Series"
+}
+}
+},
 "211617d7": {
 "image": false,
 "label": "Q2",
@@ -2916,6 +3353,14 @@
 "label": "Q1",
 "lesson": "A_Python/A12_Scripts_modules_and_good_habits.ipynb",
 "output": "Help on method_descriptor:\n\nstartswith(...) unbound builtins.str method\n    S.startswith(prefix[, start[, end]]) -> bool\n    \n    Return True if S starts with the specified prefix, False otherwise.\n    With optional start, test S beginning at that position.\n    With optional end, stop comparing S at that position.\n    prefix can also be a tuple of strings to try.",
+"required": [],
+"vars": {}
+},
+"2222f7b5": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "np.int64(753)",
 "required": [],
 "vars": {}
 },
@@ -3226,6 +3671,14 @@
 "type": "Series"
 }
 }
+},
+"25c1ba97": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "1.63\n5.88",
+"required": [],
+"vars": {}
 },
 "25caa9e0": {
 "image": false,
@@ -3698,6 +4151,68 @@
 }
 }
 },
+"2c875604": {
+"image": false,
+"label": "Where did the water go?",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "bare / sparse    602\nwater             27\nbuilt-up          24\ncropland           1\nName: count, dtype: int64",
+"required": [],
+"vars": {
+"axes": {
+"dtype": "O",
+"shape": [
+3
+],
+"type": "ndarray"
+},
+"c": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 665.0,
+"type": "ndarray"
+},
+"fig": {
+"type": "Figure"
+},
+"r": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 430.0,
+"type": "ndarray"
+},
+"rgb": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+60,
+37,
+3
+],
+"sum": 1736.425,
+"type": "ndarray"
+},
+"water_cols": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+654
+],
+"sum": 314373.0,
+"type": "ndarray"
+},
+"water_rows": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+654
+],
+"sum": 582482.0,
+"type": "ndarray"
+}
+}
+},
 "2c8a92d8": {
 "image": false,
 "label": "Q3",
@@ -3745,6 +4260,32 @@
 "name": "everest"
 }
 },
+"2d790032": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "tensor([  5.4243,   2.2757,   1.9321,  -4.7072,  -7.4490, -14.6133]) tensor([  5.4243,   2.2757,   1.9321,  -4.7072,  -7.4490, -14.6133])",
+"required": [],
+"vars": {
+"c": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 312.0,
+"type": "ndarray"
+},
+"one": {
+"type": "Tensor"
+},
+"r": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 863.0,
+"type": "ndarray"
+}
+}
+},
 "2d8086f2": {
 "image": false,
 "label": "Q2",
@@ -3753,6 +4294,18 @@
 "required": [],
 "vars": {
 "kathmandu_total_mm": 1638
+}
+},
+"2dec985d": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "tensor([0.8130, 0.8130, 0.8130, 0.8130, 0.8130, 0.8130, 0.8130, 0.8130, 0.8130,\n        0.8130])",
+"required": [],
+"vars": {
+"xb": {
+"type": "Tensor"
+}
 }
 },
 "2e254483": {
@@ -3823,6 +4376,14 @@
 "label": "Q2",
 "lesson": "B_Vector/B05_Selecting_by_attribute.ipynb",
 "output": "NP0327\nNP0445",
+"required": [],
+"vars": {}
+},
+"2fb73f39": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "tensor([[2.7500, 1.7500],\n        [2.2500, 3.7500]])",
 "required": [],
 "vars": {}
 },
@@ -3922,6 +4483,33 @@
 "type": "list"
 },
 "tallest_m": 8849
+}
+},
+"30c25d49": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "70150",
+"required": [],
+"vars": {}
+},
+"30c68212": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "-0.2 0.33\n-0.4 0.62",
+"required": [],
+"vars": {
+"other": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 5899.0,
+"type": "ndarray"
+}
 }
 },
 "30da84c9": {
@@ -4119,6 +4707,21 @@
 "required": [],
 "vars": {}
 },
+"347b4235": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "5",
+"required": [],
+"vars": {
+"empty_cells": {
+"type": "Tensor"
+},
+"touches": {
+"type": "Tensor"
+}
+}
+},
 "348b749c": {
 "image": false,
 "label": "Q1",
@@ -4250,6 +4853,37 @@
 }
 }
 },
+"37651495": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "0.9036103055520531",
+"required": [],
+"vars": {
+"keep": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+140,
+32,
+32
+],
+"sum": 143353.0,
+"type": "ndarray"
+},
+"t": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+140,
+32,
+32
+],
+"sum": 45467.0,
+"type": "ndarray"
+}
+}
+},
 "379f34dd": {
 "image": false,
 "label": "Q3",
@@ -4261,6 +4895,21 @@
 "len": 1,
 "name": "None",
 "type": "GeoSeries"
+}
+}
+},
+"38080a8a": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "1e-05 1.682 0.218\n0.003 0.778 0.686\n0.5 1.357 0.343",
+"required": [],
+"vars": {
+"last": {
+"len": 4,
+"name": "19",
+"sum": 23.014,
+"type": "Series"
 }
 }
 },
@@ -4420,6 +5069,14 @@
 }
 }
 },
+"3925e636": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "810",
+"required": [],
+"vars": {}
+},
 "395c2d62": {
 "image": false,
 "label": "Q3",
@@ -4429,6 +5086,14 @@
 "vars": {
 "height_m": 8849
 }
+},
+"3985ec4e": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "np.int64(706067)",
+"required": [],
+"vars": {}
 },
 "39dcd078": {
 "image": false,
@@ -4647,6 +5312,14 @@
 }
 }
 },
+"3bf38ce0": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "",
+"required": [],
+"vars": {}
+},
 "3bf84874": {
 "image": false,
 "label": "Q3",
@@ -4691,6 +5364,14 @@
 "required": [],
 "vars": {}
 },
+"3c6219d3": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "(2, 10, 4, 4)",
+"required": [],
+"vars": {}
+},
 "3c831f50": {
 "image": false,
 "label": "Q2",
@@ -4700,6 +5381,24 @@
 "vars": {
 "gandaki": {
 "type": "Polygon"
+}
+}
+},
+"3ca53400": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tree cover 0.82\ngrassland 0.69\ncropland 0.73\nbuilt-up 0.79\nbare / sparse 0.39\nwater 0.85",
+"required": [],
+"vars": {
+"in_class": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+706212
+],
+"sum": 862.0,
+"type": "ndarray"
 }
 }
 },
@@ -4761,6 +5460,14 @@
 "type": "dict"
 }
 }
+},
+"3eed77fa": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "706067\n282.4",
+"required": [],
+"vars": {}
 },
 "3f6c8871": {
 "image": false,
@@ -4898,6 +5605,42 @@
 }
 }
 },
+"40b38f7f": {
+"image": false,
+"label": "Where is the network unsure?",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "cells with top probability below 0.5: 0.071",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"im": {
+"type": "AxesImage"
+},
+"sure_map": {
+"dtype": "f",
+"nan": 145,
+"shape": [
+706212
+],
+"sum": 588967.738,
+"type": "ndarray"
+},
+"top_probability": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+706067
+],
+"sum": 588967.738,
+"type": "ndarray"
+}
+}
+},
 "4106e344": {
 "image": false,
 "label": "Q2",
@@ -4973,6 +5716,21 @@
 "output": "30",
 "required": [],
 "vars": {}
+},
+"4305bd46": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "epoch         16.000\ntrain_loss     0.624\nval_loss       1.102\nName: 15, dtype: float64",
+"required": [],
+"vars": {
+"best_row": {
+"len": 4,
+"name": "15",
+"sum": 18.341,
+"type": "Series"
+}
+}
 },
 "430a865d": {
 "image": false,
@@ -5399,6 +6157,14 @@
 "required": [],
 "vars": {}
 },
+"48fbd06d": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "torch.int64",
+"required": [],
+"vars": {}
+},
 "4966b1e4": {
 "image": false,
 "label": "Q2",
@@ -5493,6 +6259,29 @@
 "shape": [],
 "sum": 9.0,
 "type": "ndarray"
+}
+}
+},
+"4b8fe671": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "val_loss    0.787\nval_acc     0.688\nName: 19, dtype: float64",
+"required": [],
+"vars": {
+"hist_003": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+20,
+4
+],
+"sum": 255.46,
+"type": "DataFrame"
 }
 }
 },
@@ -5636,6 +6425,14 @@
 }
 }
 },
+"4d18caed": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "0.weight (32, 10)\n0.bias (32,)\n2.weight (6, 32)\n2.bias (6,)",
+"required": [],
+"vars": {}
+},
 "4d91e447": {
 "image": false,
 "label": "Q2",
@@ -5740,6 +6537,18 @@
 }
 }
 },
+"4df22dcc": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "True",
+"required": [],
+"vars": {
+"turned": {
+"type": "Tensor"
+}
+}
+},
 "4e0964b3": {
 "image": false,
 "label": "Q3",
@@ -5840,6 +6649,31 @@
 "output": "2000\n3000\n4000\n5000",
 "required": [],
 "vars": {}
+},
+"4f5d35fa": {
+"image": false,
+"label": "Small and large mini-batches",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "batch  16: 6.0 s, val acc 0.703\nbatch 512: 1.2 s, val acc 0.668",
+"required": [],
+"unstable": true,
+"vars": {
+"hist": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+40,
+4
+],
+"sum": 922.045,
+"type": "DataFrame"
+},
+"start": 1797395886.2444
+}
 },
 "4f667603": {
 "image": false,
@@ -6087,6 +6921,74 @@
 "required": [],
 "vars": {}
 },
+"512a7c35": {
+"image": false,
+"label": "A map from the saved model",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "network  WorldCover\ntree cover       0.652       0.781\ngrassland        0.220       0.152\ncropland         0.067       0.040\nbuilt-up         0.029       0.008\nbare / sparse    0.020       0.017\nwater            0.013       0.003",
+"required": [],
+"vars": {
+"X_all": {
+"type": "Tensor"
+},
+"predicted": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+706067
+],
+"sum": 412365.0,
+"type": "ndarray"
+},
+"shares": {
+"columns": [
+"network",
+"WorldCover"
+],
+"shape": [
+6,
+2
+],
+"sum": 2.0,
+"type": "DataFrame"
+}
+}
+},
+"514bdc21": {
+"image": false,
+"label": "Where do the maps disagree?",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "disagreement in tree cover: 0.136",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"differ": {
+"dtype": "f",
+"nan": 145,
+"shape": [
+1006,
+702
+],
+"sum": 120056.0,
+"type": "ndarray"
+},
+"fig": {
+"type": "Figure"
+},
+"in_forest": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 551110.0,
+"type": "ndarray"
+}
+}
+},
 "51b96a0e": {
 "image": false,
 "label": "Q3",
@@ -6242,6 +7144,25 @@
 }
 }
 },
+"534030e9": {
+"image": false,
+"label": "Seeds and the classes on the other date",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "0 [0.72 0.33 0.31 0.15 0.37 0.04]\n1 [0.65 0.3  0.28 0.16 0.3  0.05]",
+"required": [],
+"vars": {
+"grid": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 377451.0,
+"type": "ndarray"
+}
+}
+},
 "53bc1fe1": {
 "image": false,
 "label": "Q1",
@@ -6267,6 +7188,52 @@
 "vars": {
 "apr_mean_mm": 58.3333,
 "jul_mean_mm": 327.3333
+}
+},
+"53fa8911": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "np.float64(0.1700348550491667)",
+"required": [],
+"vars": {}
+},
+"540eac10": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "torch.Size([3, 4])\ntensor([12, 15, 18, 21])",
+"required": [],
+"vars": {
+"numbers": {
+"type": "Tensor"
+}
+}
+},
+"541a4ea9": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "EPSG:32645 2.9",
+"required": [],
+"vars": {
+"back": {
+"columns": [
+"area_km2",
+"confidence",
+"before",
+"after",
+"method",
+"note",
+"geometry"
+],
+"shape": [
+245,
+7
+],
+"sum": 151.469,
+"type": "GeoDataFrame"
+}
 }
 },
 "5423dc36": {
@@ -7211,6 +8178,14 @@
 "required": [],
 "vars": {}
 },
+"5c514ec9": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "11",
+"required": [],
+"vars": {}
+},
 "5cae096a": {
 "image": false,
 "label": "Q2",
@@ -7684,6 +8659,14 @@
 "required": [],
 "vars": {}
 },
+"603b8840": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "",
+"required": [],
+"vars": {}
+},
 "608797c8": {
 "image": false,
 "label": "Q1",
@@ -7715,6 +8698,14 @@
 "type": "Series"
 }
 }
+},
+"60e6b830": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "",
+"required": [],
+"vars": {}
 },
 "611565dc": {
 "image": false,
@@ -7860,6 +8851,14 @@
 "required": [],
 "vars": {}
 },
+"64189f6e": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "0.99 0.47",
+"required": [],
+"vars": {}
+},
 "6495cf8b": {
 "image": false,
 "label": "Q2",
@@ -7898,11 +8897,406 @@
 "required": [],
 "vars": {}
 },
+"65987f34": {
+"image": false,
+"label": "The other model",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "e4_unet.pt 2.68 km² | IoU with flood: 0.65",
+"required": [],
+"vars": {
+"keep_saved": {
+"items": {
+"bands": {
+"items": [
+"B02",
+"B03",
+"B04",
+"B05",
+"B06",
+"B07",
+"B08",
+"B8A",
+"B11",
+"B12"
+],
+"type": "list"
+},
+"codes": {
+"items": [
+10,
+30,
+40,
+50,
+60,
+80
+],
+"type": "list"
+},
+"mean": {
+"type": "Tensor"
+},
+"note": "E5: square-root class weights, flips, rotations and brightness 0.8-1.2, 15 epochs",
+"std": {
+"type": "Tensor"
+},
+"weights": {
+"items": {
+"bottom.0.bias": {
+"type": "Tensor"
+},
+"bottom.0.weight": {
+"type": "Tensor"
+},
+"bottom.2.bias": {
+"type": "Tensor"
+},
+"bottom.2.weight": {
+"type": "Tensor"
+},
+"dec1.0.bias": {
+"type": "Tensor"
+},
+"dec1.0.weight": {
+"type": "Tensor"
+},
+"dec1.2.bias": {
+"type": "Tensor"
+},
+"dec1.2.weight": {
+"type": "Tensor"
+},
+"dec2.0.bias": {
+"type": "Tensor"
+},
+"dec2.0.weight": {
+"type": "Tensor"
+},
+"dec2.2.bias": {
+"type": "Tensor"
+},
+"dec2.2.weight": {
+"type": "Tensor"
+},
+"down1.0.bias": {
+"type": "Tensor"
+},
+"down1.0.weight": {
+"type": "Tensor"
+},
+"down1.2.bias": {
+"type": "Tensor"
+},
+"down1.2.weight": {
+"type": "Tensor"
+},
+"down2.0.bias": {
+"type": "Tensor"
+},
+"down2.0.weight": {
+"type": "Tensor"
+},
+"down2.2.bias": {
+"type": "Tensor"
+},
+"down2.2.weight": {
+"type": "Tensor"
+},
+"out.bias": {
+"type": "Tensor"
+},
+"out.weight": {
+"type": "Tensor"
+},
+"up1.bias": {
+"type": "Tensor"
+},
+"up1.weight": {
+"type": "Tensor"
+},
+"up2.bias": {
+"type": "Tensor"
+},
+"up2.weight": {
+"type": "Tensor"
+}
+},
+"type": "dict"
+},
+"width": 8
+},
+"type": "dict"
+},
+"other_file": {
+"type": "PosixPath"
+},
+"other_flood": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 6703.0,
+"type": "ndarray"
+},
+"other_saved": {
+"items": {
+"bands": {
+"items": [
+"B02",
+"B03",
+"B04",
+"B05",
+"B06",
+"B07",
+"B08",
+"B8A",
+"B11",
+"B12"
+],
+"type": "list"
+},
+"codes": {
+"items": [
+10,
+30,
+40,
+50,
+60,
+80
+],
+"type": "list"
+},
+"mean": {
+"type": "Tensor"
+},
+"std": {
+"type": "Tensor"
+},
+"weights": {
+"items": {
+"bottom.0.bias": {
+"type": "Tensor"
+},
+"bottom.0.weight": {
+"type": "Tensor"
+},
+"bottom.2.bias": {
+"type": "Tensor"
+},
+"bottom.2.weight": {
+"type": "Tensor"
+},
+"dec1.0.bias": {
+"type": "Tensor"
+},
+"dec1.0.weight": {
+"type": "Tensor"
+},
+"dec1.2.bias": {
+"type": "Tensor"
+},
+"dec1.2.weight": {
+"type": "Tensor"
+},
+"dec2.0.bias": {
+"type": "Tensor"
+},
+"dec2.0.weight": {
+"type": "Tensor"
+},
+"dec2.2.bias": {
+"type": "Tensor"
+},
+"dec2.2.weight": {
+"type": "Tensor"
+},
+"down1.0.bias": {
+"type": "Tensor"
+},
+"down1.0.weight": {
+"type": "Tensor"
+},
+"down1.2.bias": {
+"type": "Tensor"
+},
+"down1.2.weight": {
+"type": "Tensor"
+},
+"down2.0.bias": {
+"type": "Tensor"
+},
+"down2.0.weight": {
+"type": "Tensor"
+},
+"down2.2.bias": {
+"type": "Tensor"
+},
+"down2.2.weight": {
+"type": "Tensor"
+},
+"out.bias": {
+"type": "Tensor"
+},
+"out.weight": {
+"type": "Tensor"
+},
+"up1.bias": {
+"type": "Tensor"
+},
+"up1.weight": {
+"type": "Tensor"
+},
+"up2.bias": {
+"type": "Tensor"
+},
+"up2.weight": {
+"type": "Tensor"
+}
+},
+"type": "dict"
+},
+"width": 8
+},
+"type": "dict"
+},
+"saved": {
+"items": {
+"bands": {
+"items": [
+"B02",
+"B03",
+"B04",
+"B05",
+"B06",
+"B07",
+"B08",
+"B8A",
+"B11",
+"B12"
+],
+"type": "list"
+},
+"codes": {
+"items": [
+10,
+30,
+40,
+50,
+60,
+80
+],
+"type": "list"
+},
+"mean": {
+"type": "Tensor"
+},
+"note": "E5: square-root class weights, flips, rotations and brightness 0.8-1.2, 15 epochs",
+"std": {
+"type": "Tensor"
+},
+"weights": {
+"items": {
+"bottom.0.bias": {
+"type": "Tensor"
+},
+"bottom.0.weight": {
+"type": "Tensor"
+},
+"bottom.2.bias": {
+"type": "Tensor"
+},
+"bottom.2.weight": {
+"type": "Tensor"
+},
+"dec1.0.bias": {
+"type": "Tensor"
+},
+"dec1.0.weight": {
+"type": "Tensor"
+},
+"dec1.2.bias": {
+"type": "Tensor"
+},
+"dec1.2.weight": {
+"type": "Tensor"
+},
+"dec2.0.bias": {
+"type": "Tensor"
+},
+"dec2.0.weight": {
+"type": "Tensor"
+},
+"dec2.2.bias": {
+"type": "Tensor"
+},
+"dec2.2.weight": {
+"type": "Tensor"
+},
+"down1.0.bias": {
+"type": "Tensor"
+},
+"down1.0.weight": {
+"type": "Tensor"
+},
+"down1.2.bias": {
+"type": "Tensor"
+},
+"down1.2.weight": {
+"type": "Tensor"
+},
+"down2.0.bias": {
+"type": "Tensor"
+},
+"down2.0.weight": {
+"type": "Tensor"
+},
+"down2.2.bias": {
+"type": "Tensor"
+},
+"down2.2.weight": {
+"type": "Tensor"
+},
+"out.bias": {
+"type": "Tensor"
+},
+"out.weight": {
+"type": "Tensor"
+},
+"up1.bias": {
+"type": "Tensor"
+},
+"up1.weight": {
+"type": "Tensor"
+},
+"up2.bias": {
+"type": "Tensor"
+},
+"up2.weight": {
+"type": "Tensor"
+}
+},
+"type": "dict"
+},
+"width": 8
+},
+"type": "dict"
+}
+}
+},
 "65d2e038": {
 "image": false,
 "label": "Q1",
 "lesson": "C_Raster/C09_Spatial_autocorrelation.ipynb",
 "output": "array([ 81,  82,  99, 101, 117, 118])",
+"required": [],
+"vars": {}
+},
+"6615bdc2": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "",
 "required": [],
 "vars": {}
 },
@@ -8354,6 +9748,33 @@
 "required": [],
 "vars": {}
 },
+"6b09deff": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "0.7591521681824173 0.365033848142069",
+"required": [],
+"vars": {
+"other_map": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 413310.0,
+"type": "ndarray"
+}
+}
+},
+"6b5258a4": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "np.int64(8)",
+"required": [],
+"vars": {}
+},
 "6b53c75b": {
 "image": false,
 "label": "Q1",
@@ -8406,6 +9827,16 @@
 "type": "ndarray"
 }
 }
+},
+"6bd7fa13": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "(8, 16, 9, 9)",
+"required": [
+"conv_same"
+],
+"vars": {}
 },
 "6bf692d6": {
 "image": false,
@@ -8649,6 +10080,37 @@
 "name": "count",
 "sum": 7727.0,
 "type": "Series"
+}
+}
+},
+"6de2363a": {
+"image": false,
+"label": "How sure is the U-Net?",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "cells with top probability below 0.5: 0.069",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+},
+"im": {
+"type": "AxesImage"
+},
+"probabilities": {
+"type": "Tensor"
+},
+"top": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 615649.615,
+"type": "ndarray"
 }
 }
 },
@@ -8899,6 +10361,14 @@
 "required": [],
 "vars": {}
 },
+"6f17197a": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "",
+"required": [],
+"vars": {}
+},
 "6f55b44f": {
 "image": false,
 "label": "Q3",
@@ -9086,6 +10556,14 @@
 "type": "Map"
 }
 }
+},
+"712d39b4": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "np.int64(49)",
+"required": [],
+"vars": {}
 },
 "719aa0cd": {
 "image": false,
@@ -9428,6 +10906,29 @@
 }
 }
 },
+"74a53697": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"ax": {
+"type": "Axes"
+},
+"fig": {
+"type": "Figure"
+}
+}
+},
+"74ad631d": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "epoch       19.000000\nval_miou     0.370954\nName: 18, dtype: float64",
+"required": [],
+"vars": {}
+},
 "7518239d": {
 "image": false,
 "label": "Q1",
@@ -9451,6 +10952,24 @@
 "output": "8.98",
 "required": [],
 "vars": {}
+},
+"753f066a": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "np.float64(0.911)",
+"required": [],
+"vars": {
+"same": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+700067
+],
+"sum": 637679.0,
+"type": "ndarray"
+}
+}
 },
 "755d8a51": {
 "image": false,
@@ -9653,6 +11172,25 @@
 "image": false,
 "label": "Q3",
 "lesson": "D_Imagery/D04_Land_cover_classification.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"axes": {
+"dtype": "O",
+"shape": [
+2
+],
+"type": "ndarray"
+},
+"fig": {
+"type": "Figure"
+}
+}
+},
+"77306e0b": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
 "output": "",
 "required": [],
 "vars": {
@@ -10005,6 +11543,14 @@
 }
 }
 },
+"79100404": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "train    53\nval      18\ntest     17\nName: count, dtype: int64",
+"required": [],
+"vars": {}
+},
 "793675f6": {
 "image": false,
 "label": "Q3",
@@ -10132,6 +11678,29 @@
 }
 }
 },
+"7a869cb8": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "True",
+"required": [],
+"vars": {
+"c": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 312.0,
+"type": "ndarray"
+},
+"r": {
+"dtype": "i",
+"nan": 0,
+"shape": [],
+"sum": 863.0,
+"type": "ndarray"
+}
+}
+},
 "7ad0a679": {
 "image": false,
 "label": "Q2",
@@ -10163,6 +11732,29 @@
 }
 }
 },
+"7bbca892": {
+"image": false,
+"label": "A smaller window",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "lowest validation loss  5 x 5: 0.696 | 9 x 9: 0.756",
+"required": [],
+"vars": {
+"history_5": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+30,
+4
+],
+"sum": 528.606,
+"type": "DataFrame"
+}
+}
+},
 "7bbfa015": {
 "image": false,
 "label": "Q2",
@@ -10174,6 +11766,14 @@
 "type": "Timestamp"
 }
 }
+},
+"7c135718": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "880 tiles, plain: 0.393\n880 tiles, flips and rotations: 0.402",
+"required": [],
+"vars": {}
 },
 "7c6d5d9b": {
 "image": false,
@@ -10298,6 +11898,24 @@
 }
 }
 },
+"7e0960bf": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"part_map": {
+"dtype": "f",
+"nan": 145,
+"shape": [
+706212
+],
+"sum": 384573.0,
+"type": "ndarray"
+}
+}
+},
 "7e25bb72": {
 "image": false,
 "label": "Q2",
@@ -10328,6 +11946,18 @@
 "output": "",
 "required": [],
 "vars": {}
+},
+"7edc5bf0": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "built-up 432 of 880\nwater 91 of 880",
+"required": [],
+"vars": {
+"has": {
+"type": "Tensor"
+}
+}
 },
 "7ee2c099": {
 "image": false,
@@ -10449,6 +12079,14 @@
 "label": "Q3",
 "lesson": "A_Python/A05_Functions.ipynb",
 "output": "8849",
+"required": [],
+"vars": {}
+},
+"817b5bd2": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "0.125 112515",
 "required": [],
 "vars": {}
 },
@@ -10584,6 +12222,21 @@
 "vars": {
 "span_deg": 4.66,
 "span_km": 456.7135
+}
+},
+"81f42a7e": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "tensor([14951,  1240,    35,    12,   133,     0])\ntensor([14951,  1240,    35,    12,   133,     0])",
+"required": [],
+"vars": {
+"xb": {
+"type": "Tensor"
+},
+"yb": {
+"type": "Tensor"
+}
 }
 },
 "824eeba4": {
@@ -10878,6 +12531,14 @@
 "required": [],
 "vars": {}
 },
+"858af580": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "np.float64(1.791759469228055)",
+"required": [],
+"vars": {}
+},
 "859981aa": {
 "image": false,
 "label": "Q3",
@@ -10976,6 +12637,14 @@
 "total_m": 67045
 }
 },
+"867d431b": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "1094",
+"required": [],
+"vars": {}
+},
 "86a72b65": {
 "image": false,
 "label": "Q2",
@@ -11000,6 +12669,33 @@
 "path_20": null
 }
 },
+"86b12b8d": {
+"image": false,
+"label": "Early stopping with patience",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "training would stop at epoch 26",
+"required": [],
+"vars": {
+"best_so_far": {
+"len": 400,
+"name": "val_loss",
+"sum": 442.591,
+"type": "Series"
+},
+"last_improved": {
+"len": 400,
+"name": "epoch",
+"sum": 6271.0,
+"type": "Series"
+},
+"waited": {
+"len": 400,
+"name": "epoch",
+"sum": 73929.0,
+"type": "Series"
+}
+}
+},
 "86dcad1d": {
 "image": false,
 "label": "Q3",
@@ -11018,6 +12714,29 @@
 "Pokhara": 822
 },
 "type": "dict"
+}
+}
+},
+"86ea3b3f": {
+"image": false,
+"label": "Choose the size with the validation set",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "8 neurons: lowest val loss 0.792, best val acc 0.681\n  32 neurons: lowest val loss 0.758, best val acc 0.694\n 128 neurons: lowest val loss 0.734, best val acc 0.707",
+"required": [],
+"vars": {
+"hist": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+40,
+4
+],
+"sum": 908.689,
+"type": "DataFrame"
 }
 }
 },
@@ -11058,6 +12777,20 @@
 },
 "src": {
 "type": "DatasetReader"
+}
+}
+},
+"8729dfb3": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor(8650.3330)",
+"required": [
+"heights_m"
+],
+"vars": {
+"heights_m": {
+"type": "Tensor"
 }
 }
 },
@@ -11913,6 +13646,20 @@
 }
 }
 },
+"8d5a133b": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "[np.int64(863), np.int64(312), np.int64(83)]\n63 12",
+"required": [],
+"vars": {
+"first": {
+"len": 5,
+"name": "605997",
+"type": "Series"
+}
+}
+},
 "8d7dfa09": {
 "image": false,
 "label": "Q2",
@@ -11962,6 +13709,29 @@
 "output": "Annapurna I,8091,1950,Gandaki,28.5961,83.8203",
 "required": [],
 "vars": {}
+},
+"8e4063d4": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "",
+"required": [],
+"vars": {
+"history_big_full": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+100,
+4
+],
+"sum": 5267.181,
+"type": "DataFrame"
+}
+}
 },
 "8e62a80e": {
 "image": false,
@@ -12022,6 +13792,14 @@
 "label": "Q1",
 "lesson": "B_Vector/B03_GeoDataFrames_and_file_formats.ipynb",
 "output": "166",
+"required": [],
+"vars": {}
+},
+"90730405": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "10 3.04\n50 2.9\n200 2.82",
 "required": [],
 "vars": {}
 },
@@ -12165,6 +13943,14 @@
 "type": "DataFrame"
 }
 }
+},
+"92aed761": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "epoch   1  loss 1.795\nepoch  50  loss 1.216\nepoch 100  loss 1.044\nepoch 200  loss 0.922\nepoch 300  loss 0.847\n0.672",
+"required": [],
+"vars": {}
 },
 "92b0a817": {
 "image": true,
@@ -12368,6 +14154,14 @@
 }
 }
 },
+"958ed397": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "np.float32(0.7907124)",
+"required": [],
+"vars": {}
+},
 "95c4304f": {
 "image": false,
 "label": "Q2",
@@ -12446,6 +14240,14 @@
 }
 }
 },
+"971d0626": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "np.int64(8739)",
+"required": [],
+"vars": {}
+},
 "973963a9": {
 "image": false,
 "label": "Q1",
@@ -12453,6 +14255,18 @@
 "output": "np.float64(3.09)",
 "required": [],
 "vars": {}
+},
+"9785da23": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor([825, 696, 760, 804, 414, 842])",
+"required": [],
+"vars": {
+"right": {
+"type": "Tensor"
+}
+}
 },
 "978a23cc": {
 "image": false,
@@ -13175,6 +14989,14 @@
 }
 }
 },
+"9deda9d5": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "75",
+"required": [],
+"vars": {}
+},
 "9def5c3b": {
 "image": false,
 "label": "Q2",
@@ -13487,6 +15309,14 @@
 }
 }
 },
+"9f6ed448": {
+"image": false,
+"label": "IoU against scikit-learn",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "[0.8751 0.4398 0.3248 0.2244 0.3492 0.0369]\n[0.8751 0.4398 0.3248 0.2244 0.3492 0.0369]",
+"required": [],
+"vars": {}
+},
 "9f85799c": {
 "image": false,
 "label": "Q2",
@@ -13648,6 +15478,33 @@
 "vars": {
 "highest_m": 8849,
 "lowest_m": 8091
+}
+},
+"a2759475": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "0.828 0.219",
+"required": [],
+"vars": {
+"both_same": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1800
+],
+"sum": 1491.0,
+"type": "ndarray"
+},
+"forest_pred": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1800
+],
+"sum": 4396.0,
+"type": "ndarray"
+}
 }
 },
 "a2d7afd6": {
@@ -13927,6 +15784,16 @@
 }
 }
 },
+"a4be8011": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "np.float64(0.71)",
+"required": [],
+"vars": {
+"share_sure": 0.7082
+}
+},
 "a5133557": {
 "image": false,
 "label": "Review 1 · Three mistakes in one function",
@@ -13979,6 +15846,14 @@
 "required": [],
 "vars": {}
 },
+"a5d6dacc": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "4640",
+"required": [],
+"vars": {}
+},
 "a601ec0c": {
 "image": false,
 "label": "Q2",
@@ -13987,6 +15862,18 @@
 "required": [],
 "vars": {
 "elevation_text": "822 m"
+}
+},
+"a60fbd6c": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "[0.7889 0.1501 0.0308 0.0098 0.0181 0.0022]",
+"required": [],
+"vars": {
+"counts": {
+"type": "Tensor"
+}
 }
 },
 "a62be5af": {
@@ -14522,6 +16409,17 @@
 "required": [],
 "vars": {}
 },
+"aa78ff0e": {
+"image": false,
+"label": "Smaller and bigger networks",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "epoch   1  loss 1.936\nepoch  50  loss 1.301\nepoch 100  loss 1.118\nepoch 200  loss 1.015\nepoch 300  loss 0.877\n4 neurons: 74 parameters, 0.660 of training cells right\nepoch   1  loss 1.763\nepoch  50  loss 0.781\nepoch 100  loss 0.701\nepoch 200  loss 0.661\nepoch 300  loss 0.641\n128 neurons: 2182 parameters, 0.744 of training cells right",
+"required": [],
+"vars": {
+"n_params": 2182,
+"right": 0.7442
+}
+},
 "aa819feb": {
 "image": false,
 "label": "Q2",
@@ -14563,6 +16461,14 @@
 "label": "Q1",
 "lesson": "A_Python/A05_Functions.ipynb",
 "output": "7.143",
+"required": [],
+"vars": {}
+},
+"ab0c3a24": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "[0.74046889 0.13696125 0.07423883 0.00782589 0.03964017 0.00086497]\n[0.76002537 0.15509259 0.05176618 0.0088968  0.01883155 0.0053875 ]",
 "required": [],
 "vars": {}
 },
@@ -14647,6 +16553,37 @@
 "geometry"
 ],
 "type": "list"
+}
+}
+},
+"acb470e1": {
+"image": false,
+"label": "A change map as a GeoTIFF",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "e6_flood_confidence.tif cells with a value: 7256 | change cells: 7256",
+"required": [],
+"vars": {
+"check": {
+"type": "DatasetReader"
+},
+"conf_file": {
+"type": "PosixPath"
+},
+"conf_profile": {
+"type": "Profile"
+},
+"dst": {
+"type": "DatasetWriter"
+},
+"values": {
+"dtype": "f",
+"nan": 698956,
+"shape": [
+1006,
+702
+],
+"sum": 5538.832,
+"type": "ndarray"
 }
 }
 },
@@ -14872,6 +16809,16 @@
 }
 }
 },
+"b12dbaf9": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "np.float64(0.841)",
+"required": [],
+"vars": {
+"kept": 0.8408
+}
+},
 "b195f5a4": {
 "image": false,
 "label": "Q3",
@@ -14907,6 +16854,14 @@
 }
 }
 },
+"b21eb2c9": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "np.float64(56.568542494923804)",
+"required": [],
+"vars": {}
+},
 "b2615682": {
 "image": false,
 "label": "Review 2 · Elevation zones for towns",
@@ -14925,6 +16880,14 @@
 },
 "zone": "high mountain"
 }
+},
+"b287e22b": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "tensor([[ 4.1494, -0.0900, -0.0798, -4.6117, -2.8975, -2.9645]])\ntensor([[ 6.9192, -0.3318,  0.9419, -8.1664, -4.7557, -5.1842]])\ntensor([[ 6.9073, -1.1298, -0.1886, -5.9860, -4.7592, -4.5398]])\ntensor([[ 6.9073, -1.1298, -0.1886, -5.9860, -4.7592, -4.5398]])",
+"required": [],
+"vars": {}
 },
 "b2ba7adf": {
 "image": false,
@@ -15799,6 +17762,29 @@
 }
 }
 },
+"b6b207df": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "np.float64(0.6844444274902344)",
+"required": [],
+"vars": {
+"history_256": {
+"columns": [
+"epoch",
+"train_loss",
+"val_loss",
+"val_acc"
+],
+"shape": [
+40,
+4
+],
+"sum": 917.233,
+"type": "DataFrame"
+}
+}
+},
 "b6d39517": {
 "image": false,
 "label": "Q3",
@@ -15950,6 +17936,25 @@
 },
 "spot": {
 "type": "Point"
+}
+}
+},
+"b86e2745": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "['tree cover', 'tree cover', 'grassland', 'tree cover', 'tree cover'] ['tree cover', 'tree cover', 'tree cover', 'tree cover', 'tree cover']",
+"required": [],
+"vars": {
+"first5": {
+"items": [
+0,
+0,
+1,
+0,
+0
+],
+"type": "list"
 }
 }
 },
@@ -16247,6 +18252,14 @@
 "required": [],
 "vars": {}
 },
+"bb083dec": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "np.float64(0.056626466323975166)",
+"required": [],
+"vars": {}
+},
 "bb8709c8": {
 "image": false,
 "label": "Q1",
@@ -16295,6 +18308,18 @@
 "output": "'Annapurna I'",
 "required": [],
 "vars": {}
+},
+"bca1bb60": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "0.8000050187110901 1.1999969482421875",
+"required": [],
+"vars": {
+"f": {
+"type": "Tensor"
+}
+}
 },
 "bcbd302c": {
 "image": false,
@@ -16385,6 +18410,14 @@
 "type": "ndarray"
 }
 }
+},
+"bf4fb501": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "['weights', 'width', 'mean', 'std', 'bands', 'codes', 'note']",
+"required": [],
+"vars": {}
 },
 "bfed24cd": {
 "image": false,
@@ -16767,6 +18800,14 @@
 }
 }
 },
+"c577ecbd": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "['weights', 'mean', 'std', 'hidden', 'bands', 'codes']",
+"required": [],
+"vars": {}
+},
 "c5ca56f1": {
 "image": false,
 "label": "Q3",
@@ -16799,6 +18840,66 @@
 "output": "district\nSindhupalchok     17\nKaski             10\nParbat            10\nTanahun            9\nGorkha             8\nGulmi              6\nKalikot            6\nSyangja            6\nPalpa              5\nRasuwa             5\nDolakha            5\nBaglung            5\nBhojpur            4\nRolpa              4\nPyuthan            4\nNuwakot            3\nKavrepalanchok     3\nMyagdi             3\nDhading            3\nTaplejung          3\nRupandehi          3\nDoti               3\nMugu               3\nRukum West         3\nIlam               2\nChitwan            2\nBhaktapur          2\nJajarkot           2\nSolukhumbu         2\nKathmandu          2\nUdayapur           2\nAchham             2\nSindhuli           2\nLamjung            2\nBaitadi            2\nPanchthar          1\nRukum East         1\nOkhaldhunga        1\nRamechhap          1\nSalyan             1\nKhotang            1\nBajhang            1\nLalitpur           1\nDailekh            1\nTehrathum          1\nDadeldhura         1\nDarchula           1\nMakwanpur          1\nName: count, dtype: int64",
 "required": [],
 "vars": {}
+},
+"c60688cc": {
+"image": false,
+"label": "The same network, a year earlier",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tree cover -> bare / sparse: 1845 cells",
+"required": [],
+"vars": {
+"both_valid": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+706212
+],
+"sum": 706067.0,
+"type": "ndarray"
+},
+"class_2020": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+706067
+],
+"sum": 406217.0,
+"type": "ndarray"
+},
+"class_2021": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+706067
+],
+"sum": 412279.0,
+"type": "ndarray"
+},
+"image_2020": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+10,
+1006,
+702
+],
+"sum": 11476946776.0,
+"type": "ndarray"
+},
+"src": {
+"type": "DatasetReader"
+},
+"table_2020": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+706212,
+10
+],
+"sum": 1147694.649,
+"type": "ndarray"
+}
+}
 },
 "c6293554": {
 "image": false,
@@ -17437,6 +19538,14 @@
 }
 }
 },
+"ca4046a5": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "",
+"required": [],
+"vars": {}
+},
 "ca621ad4": {
 "image": false,
 "label": "Q2",
@@ -17525,6 +19634,30 @@
 },
 "spot": {
 "type": "Point"
+}
+}
+},
+"caa98c03": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "val mean IoU        test 2021        test 2021 brighter        \\\n                 mean    std      mean    std               mean   std   \ntraining                                                                 \nplain           0.393  0.003     0.817  0.006              0.775  0.01   \n\n         test 2020         \n              mean    std  \ntraining                   \nplain        0.697  0.031",
+"required": [],
+"vars": {
+"table": {
+"columns": [
+"training",
+"val mean IoU",
+"test 2021",
+"test 2021 brighter",
+"test 2020"
+],
+"shape": [
+3,
+5
+],
+"sum": 8.046,
+"type": "DataFrame"
 }
 }
 },
@@ -17682,6 +19815,23 @@
 "sum": 69062.1,
 "type": "Series"
 }
+}
+},
+"ccfd0a93": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "0.18572247 0.18572252988815308",
+"required": [],
+"vars": {
+"by_hand": {
+"dtype": "f",
+"nan": 0,
+"shape": [],
+"sum": 0.186,
+"type": "ndarray"
+},
+"by_torch": 0.1857
 }
 },
 "cd13dcb4": {
@@ -17961,6 +20111,14 @@
 "type": "ndarray"
 }
 }
+},
+"d0cc60d6": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "np.float64(0.8635186179215286)",
+"required": [],
+"vars": {}
 },
 "d10b3833": {
 "image": false,
@@ -18643,6 +20801,18 @@
 }
 }
 },
+"d616c19c": {
+"image": false,
+"label": "Area by confidence class",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "low       0.43\nmedium    1.09\nhigh      1.38\nName: count, dtype: float64",
+"required": [],
+"vars": {
+"levels": {
+"type": "Categorical"
+}
+}
+},
 "d63dd100": {
 "image": false,
 "label": "Q1",
@@ -18680,6 +20850,14 @@
 }
 }
 },
+"d7529429": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "CNN 7996\nsingle cells 6098\nWorldCover 1862",
+"required": [],
+"vars": {}
+},
 "d76972d4": {
 "image": false,
 "label": "Q3",
@@ -18709,6 +20887,14 @@
 "type": "Figure"
 }
 }
+},
+"d7738832": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "[0.95 0.65 0.42 0.39 0.38 0.26]\n[0.92 0.58 0.6  0.34 0.8  0.04]",
+"required": [],
+"vars": {}
 },
 "d77455a2": {
 "image": false,
@@ -18787,6 +20973,14 @@
 "label": "Q1",
 "lesson": "B_Vector/B08_Buffers_and_nearest_features.ipynb",
 "output": "42.81830904984734",
+"required": [],
+"vars": {}
+},
+"d90cfda4": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor([0., 0., 0., 0., 0.])",
 "required": [],
 "vars": {}
 },
@@ -19543,6 +21737,33 @@
 }
 }
 },
+"e466f5d8": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "[10 10 10] ['tree cover', 'tree cover', 'tree cover']",
+"required": [],
+"vars": {
+"first_classes": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+3
+],
+"sum": 0.0,
+"type": "ndarray"
+},
+"first_codes": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+3
+],
+"sum": 30.0,
+"type": "ndarray"
+}
+}
+},
 "e4731b9c": {
 "image": false,
 "label": "Q3",
@@ -19908,6 +22129,24 @@
 "required": [],
 "vars": {}
 },
+"e899e3f4": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor([1.0000, 1.0000, 1.0000])\n['grassland', 'grassland', 'grassland']",
+"required": [],
+"vars": {
+"chosen": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+3
+],
+"sum": 3.0,
+"type": "ndarray"
+}
+}
+},
 "e8ab2315": {
 "image": false,
 "label": "Q2",
@@ -19979,6 +22218,18 @@
 "required": [],
 "vars": {}
 },
+"e9dc2b45": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "(1, 1, 1006, 702)",
+"required": [],
+"vars": {
+"mean_5": {
+"type": "Tensor"
+}
+}
+},
 "ea4b7f58": {
 "image": false,
 "label": "Q1",
@@ -20039,6 +22290,24 @@
 }
 }
 },
+"eaee734d": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "[0.029 0.046 0.039 0.081 0.193 0.229 0.245 0.253 0.159 0.089]",
+"required": [],
+"vars": {
+"means": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+10
+],
+"sum": 1.362,
+"type": "ndarray"
+}
+}
+},
 "eb166a5a": {
 "image": false,
 "label": "Q2",
@@ -20059,6 +22328,18 @@
 }
 }
 },
+"eb5ec3b7": {
+"image": false,
+"label": "Save the robust U-Net",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "e5_unet_robust.pt 127 KB",
+"required": [],
+"vars": {
+"robust_file": {
+"type": "PosixPath"
+}
+}
+},
 "eb9e0a5b": {
 "image": false,
 "label": "Q3",
@@ -20070,11 +22351,40 @@
 "k_pieces_km2": 524.0629
 }
 },
+"eba3c21a": {
+"image": false,
+"label": "Twelve features instead of ten",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "epoch   1  loss 1.759\nepoch  50  loss 0.915\nepoch 100  loss 0.764\nepoch 200  loss 0.702\nepoch 300  loss 0.684\n12 features: 0.727",
+"required": [],
+"vars": {
+"X12": {
+"type": "Tensor"
+},
+"X12_scaled": {
+"type": "Tensor"
+},
+"mndwi": {
+"type": "Tensor"
+},
+"ndvi": {
+"type": "Tensor"
+}
+}
+},
 "eba54193": {
 "image": false,
 "label": "Q2",
 "lesson": "A_Python/A05_Functions.ipynb",
 "output": "8188 26864\n8167 26795\n8163 26781",
+"required": [],
+"vars": {}
+},
+"ebab09d9": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "(4, 16, 16, 16)",
 "required": [],
 "vars": {}
 },
@@ -20097,6 +22407,21 @@
 "output": "(86.7139, 27.8047)",
 "required": [],
 "vars": {}
+},
+"ebf719bb": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "part\ntrain    0.63\nval      0.20\ntest     0.17\nName: proportion, dtype: float64",
+"required": [],
+"vars": {
+"shares": {
+"len": 3,
+"name": "proportion",
+"sum": 1.0,
+"type": "Series"
+}
+}
 },
 "ec7741b2": {
 "image": false,
@@ -20222,6 +22547,25 @@
 }
 }
 },
+"ed10a874": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "0.095 0.33",
+"required": [],
+"vars": {
+"far": {
+"dtype": "b",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 826.0,
+"type": "ndarray"
+}
+}
+},
 "ed1e6a66": {
 "image": false,
 "label": "Q1",
@@ -20276,6 +22620,26 @@
 "type": "ndarray"
 }
 }
+},
+"ee15f09e": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "{'B02': 0.029, 'B03': 0.047, 'B04': 0.04, 'B05': 0.082, 'B06': 0.195, 'B07': 0.232, 'B08': 0.247, 'B8A': 0.256, 'B11': 0.162, 'B12': 0.091}",
+"required": [],
+"vars": {
+"band_means": {
+"type": "Tensor"
+}
+}
+},
+"ee3f37ae": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E03_Image_patches_and_convolution.ipynb",
+"output": "9 90",
+"required": [],
+"vars": {}
 },
 "ee882386": {
 "image": false,
@@ -20357,6 +22721,22 @@
 "required": [],
 "vars": {}
 },
+"eed8d9f3": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "-0.21410096\n-0.53774625",
+"required": [],
+"vars": {}
+},
+"eee2e025": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "118134",
+"required": [],
+"vars": {}
+},
 "eee387ac": {
 "image": false,
 "label": "Q1",
@@ -20433,6 +22813,14 @@
 "shapefile_bytes": 51645,
 "size_kb": 0.204
 }
+},
+"ef30ce8b": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "106",
+"required": [],
+"vars": {}
 },
 "ef47bf15": {
 "image": false,
@@ -20708,6 +23096,18 @@
 }
 }
 },
+"f0f2fa04": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb",
+"output": "tensor([-0.0847]) tensor([-0.0847])",
+"required": [],
+"vars": {
+"first": {
+"type": "Tensor"
+}
+}
+},
 "f114ca03": {
 "image": false,
 "label": "Q1",
@@ -20819,6 +23219,24 @@
 },
 "writer": {
 "type": "writer"
+}
+}
+},
+"f3f7227b": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb",
+"output": "tree cover       0.96\ngrassland        0.42\ncropland         1.52\nbuilt-up         0.00\nbare / sparse    0.00\nwater            0.00\ndtype: float64",
+"required": [],
+"vars": {
+"came_from": {
+"dtype": "f",
+"nan": 0,
+"shape": [
+6
+],
+"sum": 2.902,
+"type": "ndarray"
 }
 }
 },
@@ -20935,6 +23353,22 @@
 "label": "Q1",
 "lesson": "A_Python/A06_Errors_are_friends.ipynb",
 "output": "1268.0",
+"required": [],
+"vars": {}
+},
+"f545218d": {
+"image": false,
+"label": "Q2",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "0.6416666507720947",
+"required": [],
+"vars": {}
+},
+"f577c704": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "264",
 "required": [],
 "vars": {}
 },
@@ -21092,11 +23526,57 @@
 }
 }
 },
+"f828ac72": {
+"image": false,
+"label": "Test-time augmentation",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "single 0.768\n4 rotations 0.769",
+"required": [],
+"vars": {
+"probabilities": {
+"type": "Tensor"
+},
+"scores": {
+"type": "Tensor"
+},
+"single_map": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 313729.0,
+"type": "ndarray"
+},
+"tta_map": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+1006,
+702
+],
+"sum": 312679.0,
+"type": "ndarray"
+},
+"whole_2020": {
+"type": "Tensor"
+}
+}
+},
 "f83ff37b": {
 "image": false,
 "label": "Q1",
 "lesson": "D_Imagery/D06_Image_time_series_and_data_cubes.ipynb",
 "output": "0.8",
+"required": [],
+"vars": {}
+},
+"f8526681": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "354.65618896484375 18.832317352294922",
 "required": [],
 "vars": {}
 },
@@ -21154,6 +23634,14 @@
 "type": "Figure"
 }
 }
+},
+"f9286754": {
+"image": false,
+"label": "Q1",
+"lesson": "E_DeepLearning/E02_Training_honestly.ipynb",
+"output": "np.int64(18)",
+"required": [],
+"vars": {}
 },
 "f928fbba": {
 "image": false,
@@ -21310,6 +23798,21 @@
 "required": [],
 "vars": {
 "namche_m": 3440
+}
+},
+"f9dc3599": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E05_Making_models_robust.ipynb",
+"output": "training\nplain                              0.000\nflips and rotations                0.035\nflips, rotations and brightness    0.080\nName: test 2020, dtype: float64",
+"required": [],
+"vars": {
+"gain": {
+"len": 3,
+"name": "test 2020",
+"sum": 0.114,
+"type": "Series"
+}
 }
 },
 "f9f730e9": {
@@ -21796,6 +24299,26 @@
 "required": [],
 "vars": {}
 },
+"fe9d4ad4": {
+"image": false,
+"label": "Q3",
+"lesson": "E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb",
+"output": "no weights 0.0 0.0\nsquare root 0.05 0.06\ninverse 0.27 0.7",
+"required": [],
+"vars": {
+"p": {
+"dtype": "i",
+"nan": 0,
+"shape": [
+140,
+32,
+32
+],
+"sum": 79155.0,
+"type": "ndarray"
+}
+}
+},
 "fed50f41": {
 "image": false,
 "label": "Review 4 · Reading a map scale",
@@ -21883,6 +24406,12 @@
 "D_Imagery/D03_Change_detection_Melamchi_flood.ipynb": 28,
 "D_Imagery/D04_Land_cover_classification.ipynb": 29,
 "D_Imagery/D05_Roads_and_networks.ipynb": 28,
-"D_Imagery/D06_Image_time_series_and_data_cubes.ipynb": 28
+"D_Imagery/D06_Image_time_series_and_data_cubes.ipynb": 28,
+"E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb": 22,
+"E_DeepLearning/E02_Training_honestly.ipynb": 25,
+"E_DeepLearning/E03_Image_patches_and_convolution.ipynb": 22,
+"E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb": 22,
+"E_DeepLearning/E05_Making_models_robust.ipynb": 19,
+"E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb": 25
 }
 }

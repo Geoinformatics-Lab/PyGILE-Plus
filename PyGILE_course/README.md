@@ -2,7 +2,7 @@
 
 A complete, hands-on course in Python and geospatial science for **absolute beginners**: no coding and no GIS experience needed. Every example uses data from Nepal and the Himalaya.
 
-> **Status:** complete: 39 lessons and 1,061 practice questions, from your first line of Python to satellite time series. The course ends with Part D; [PyGILE-Plus](https://github.com/Geoinformatics-Lab/PyGILE-Plus) continues from there.
+> **Status:** complete: 45 lessons and 1,196 practice questions, from your first line of Python to satellite time series and deep learning. [PyGILE-Plus](https://github.com/Geoinformatics-Lab/PyGILE-Plus) continues with the thematic modules.
 
 Every lesson has a navigation bar at the top and bottom, so you can move through the course like a book: **← Previous · Course home · Next →**.
 
@@ -21,7 +21,7 @@ Type your answer in the empty cell under each question, run it, then click **Sho
 
 **Your answers are marked as you go.** Run the first code cell of a lesson, and every answer you run gets a small box: ✅ Correct, 🟡 Nearly there or 🔴 Not yet, with a plain-English explanation of any error. It works offline, with no account. You can also add a **free AI tutor** that writes a short, personal hint for you, and answers your follow-up questions when something is unclear: see **[The PyGILE tutor: marks, hints and a free AI helper](AI_TUTOR.md)** for step-by-step help.
 
-**Try it on your own country.** The last lesson of each part ends with an optional exercise that repeats the part's main skills on a place you choose, anywhere in the world. It is not marked; the AI tutor gives feedback on it. To run **the whole course** on your country's data, see **[Run PyGILE on your own country's data](YOUR_OWN_DATA.md)**.
+**Try it on your own country.** The last lesson of each of Parts A to D ends with an optional exercise that repeats the part's main skills on a place you choose, anywhere in the world. It is not marked; the AI tutor gives feedback on it. To run **the whole course** on your country's data, see **[Run PyGILE on your own country's data](YOUR_OWN_DATA.md)**.
 
 **The rule that makes it work:** try every question before you open the solution. Being stuck for a few minutes is not failure; it is how the skill is built.
 
@@ -96,15 +96,34 @@ Sentinel-2 images of the Melamchi valley in Sindhupalchok, before and after the 
 
 **Part D total: 166 questions with worked solutions.**
 
+## Part E · Deep learning with satellite imagery
+
+The Sentinel-2 images and ESA WorldCover labels of Part D, now with neural networks in PyTorch: from a single neuron to a U-Net that maps land cover and the 2021 flood. Every model is small enough to train on an ordinary CPU in seconds to a few minutes; a GPU is not needed.
+
+| Lesson | You will learn | Questions |
+| --- | --- | --- |
+| [E1 · Tensors and your first neural network](E_DeepLearning/E01_Tensors_and_your_first_neural_network.ipynb) | Tensors, neurons and layers, `nn.Sequential`, a training loop; a network that classifies Sentinel-2 cells, compared with D4's random forest | 22 |
+| [E2 · Training honestly](E_DeepLearning/E02_Training_honestly.ipynb) | Training, validation and test sets in spatial blocks, mini-batches, loss curves, learning rate, overfitting, early stopping, dropout, saving a model | 25 |
+| [E3 · Image patches and convolution](E_DeepLearning/E03_Image_patches_and_convolution.ipynb) | Patches as tensors, convolution as a learned moving window, `nn.Conv2d`, receptive fields, a CNN that maps the whole valley in one call | 22 |
+| [E4 · Segmentation with a small U-Net](E_DeepLearning/E04_Segmentation_with_a_small_UNet.ipynb) | A class for every cell, pooling, up-sampling and skip connections, networks as Python classes, class weights for rare classes, IoU | 22 |
+| [E5 · Making models robust](E_DeepLearning/E05_Making_models_robust.ipynb) | Seeds and spread, flips, rotations and brightness changes, another date, fewer training tiles | 19 |
+| [E6 · From model to map: the Melamchi flood](E_DeepLearning/E06_From_model_to_map_the_Melamchi_flood.ipynb) | Two dates, a from–to table, the flood change with its confidence, a check against D3 and the rivers, a GeoTIFF and a GeoPackage, what the map can and cannot tell you | 25 |
+
+**Part E total: 135 questions with worked solutions.**
+
 ## After the course
 
-Continue with a **thematic module** in this repository's [`thematic_modules/`](../thematic_modules/README.md) folder, which applies these foundations to one field. The first is [Landslide Susceptibility Mapping](../thematic_modules/landslide_susceptibility/README.md): from a DEM and the landslides of the 2015 Gorkha earthquake to a susceptibility map, with SAGA, GRASS and WhiteboxTools from the same Docker image.
+Continue with a **thematic module** in this repository's [`thematic_modules/`](../thematic_modules/README.md) folder, which applies these foundations to one field:
+
+- [Landslide Susceptibility Mapping](../thematic_modules/landslide_susceptibility/README.md): from a DEM and the landslides of the 2015 Gorkha earthquake to a susceptibility map, with SAGA, GRASS and WhiteboxTools from the same Docker image (after Parts A to C),
+- [Landslide Detection with Deep Learning](../thematic_modules/landslide_detection/README.md): a U-Net that maps landslide scars in a Sentinel-2 image after the same earthquake, checked against the mapped inventory and applied to a new district (after Part E),
+- [A Geoprocessing Web Service with ZOO-Project](../thematic_modules/zoo_web_service/README.md): a DEM-to-COG and a slope service, published with OGC API – Processes and called from Python (after Parts A to C).
 
 ## Folders
 
 | Folder | Contents |
 | --- | --- |
-| `A_Python/`, `B_Vector/`, `C_Raster/`, `D_Imagery/` | The lessons |
+| `A_Python/`, `B_Vector/`, `C_Raster/`, `D_Imagery/`, `E_DeepLearning/` | The lessons |
 | `data/` | Small datasets used by the lessons, with sources and licences (see `data/README.md`) |
 | `images/` | Concept diagrams used by the lessons (see `images/README.md`) |
 | `outputs/` | Files the lessons write. Created when you run them and ignored by git |

@@ -10,3 +10,13 @@ Thumbs.db
 # Raw downloads for the course data build scripts
 PyGILE_course/data/_raw/
 PyGILE_course/data/_raw_observed/
+
+# Shared folder of the ZOO-Project module (services and data mounted into the ZOO container)
+thematic_modules/zoo_web_service/shared/
+
+# OpenStreetMap download of the health access module (about 400 MB; the script keeps it locally)
+thematic_modules/health_access/data/*.osm.pbf
+
+# Pretrained weights of the GeoAI module (downloaded on first use, about 90 MB)
+thematic_modules/geoai_foundation_models/data/weights/
+thematic_modules/geoai_foundation_models/data/landslides_gnyawali_2015.gpkg

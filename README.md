@@ -46,10 +46,10 @@ PyGILE-Plus consists of three parts that build on each other:
 | --- | --- | --- |
 | **1. Computing environment** | One Docker image with a comprehensive Python geospatial stack. | [`docker`](docker/README.md) |
 | **2. What is included** | <b> A) GIS/RS platforms</b> <ul> <li>SAGA GIS 9.3.2 <li>GRASS GIS 8.4.2, with the parallel addons r.flowaccumulation and r.hydrobasin <li> WhiteboxTools 2.4.0 <li> Orfeo ToolBox 9.1.1</ul>  <b>B) Python Geospatial Stack </b><ul><li>Core geospatial libraries: GDAL 3.12.2, PROJ 9.7.1, GEOS 3.14.1, Shapely, Fiona, Rasterio, GeoPandas <li>Scientific computing: NumPy, SciPy, Pandas, Xarray <li>Terrain and hydrology: RichDEM, pysheds, Landlab, TopoToolbox, xarray-spatial <li>Machine learning: PyTorch, TensorFlow, scikit-learn, scikit-image <li>GPU computing: CuPy, CUDA-enabled PyTorch and TensorFlow <li>Visualization: Matplotlib, Plotly, Folium, Holoviews, Seaborn <li>Image processing: OpenCV, scikit-image <li>Web mapping: Leafmap, Geemap, ipyleaflet, localtileserver <li>Cloud and remote sensing tools: Earth Engine API, STAC tools, odc-stac, Planetary Computer <li>Point clouds: laspy, PDAL <li>Documentation tools: Sphinx, Jupyter Book <li>Jupyter Lab </ul>  |  |
-| **3. Core curriculum** | The PyGILE course: Python and GIS from zero, in 39 lessons | [`PyGILE_course`](PyGILE_course/README.md) |
+| **3. Core curriculum** | The PyGILE course: Python and GIS from zero, in 45 lessons | [`PyGILE_course`](PyGILE_course/README.md) |
 | **4. Thematic modules** | Geospatial analysis applied to one field, built on the core curriculum | [`thematic_modules`](thematic_modules/README.md) |
 
-All three run in the same Docker image, so the environment a learner sets up for the first lesson serves every thematic module. **New in version 2.0:** the core curriculum, and the first thematic module, Landslide Susceptibility Mapping.
+All three run in the same Docker image, so the environment a learner sets up for the first lesson serves every thematic module. **New in version 2.0:** the core curriculum, and the first thematic module, Landslide Susceptibility Mapping. Since then: Part E of the course (deep learning with satellite imagery) and seven more thematic modules: Landslide Detection with Deep Learning, A Geoprocessing Web Service with ZOO-Project, Water Resources: Floods and Lakes, Forest Monitoring: Change, Fire and Machine Learning, Urban Growth and Heat: the Kathmandu Valley, Health Access: Travel Time to Care in Karnali, and GeoAI: Foundation Models for Earth Observation.
 
 ## Core curriculum: the PyGILE course
 
@@ -59,11 +59,12 @@ A step-by-step course for absolute beginners, in [`PyGILE_course`](PyGILE_course
 - **Part B · Vector GIS (12 lessons)**: the map of Nepal, from coordinates to interactive web maps
 - **Part C · Rasters (9 lessons)**: the terrain of the Kathmandu Valley and Melamchi, from a DEM to interpolation and spatial statistics
 - **Part D · Satellite imagery (6 lessons)**: the 2021 Melamchi flood in Sentinel-2 images, from bands to data cubes
+- **Part E · Deep learning (6 lessons)**: neural networks in PyTorch on the same images, from a single neuron to a U-Net that maps land cover and the flood, on an ordinary CPU
 
-Together: 39 lessons and 1,061 practice questions. The data are real: rainfall from Nepal's Department of Hydrology and Meteorology, landslides from NASA and the USGS, boundaries from the Survey Department, Sentinel-2 and the Copernicus DEM.
+Together: 45 lessons and 1,196 practice questions. The data are real: rainfall from Nepal's Department of Hydrology and Meteorology, landslides from NASA and the USGS, boundaries from the Survey Department, Sentinel-2 and the Copernicus DEM.
 
 - Every answer is **marked automatically** as you run it, offline and with no account, and an optional **AI tutor** gives a personal hint and answers follow-up questions. See [the tutor guide](PyGILE_course/AI_TUTOR.md).
-- The last lesson of each part ends with a project on **your own data**, and [a guide](PyGILE_course/YOUR_OWN_DATA.md) shows how to run all 39 lessons on your own  data.
+- The last lesson of each of Parts A to D ends with a project on **your own data**, and [a guide](PyGILE_course/YOUR_OWN_DATA.md) shows how to run those parts on your own data.
 
 ### Read more details and get started
 

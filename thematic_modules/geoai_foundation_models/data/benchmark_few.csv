@@ -1,0 +1,1441 @@
+labels,per class,features,draw,balanced accuracy
+pure patches (60%+ one class),3,band statistics (24 numbers),0,0.7184815810022508
+pure patches (60%+ one class),3,"ResNet18, random weights",0,0.8945615727343714
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",0,0.7164634146341463
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",0,0.9475334160121262
+pure patches (60%+ one class),3,Prithvi-100M,0,0.8799348904505995
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",0,0.7253686096182997
+pure patches (60%+ one class),3,band statistics (24 numbers),1,0.8482671902990216
+pure patches (60%+ one class),3,"ResNet18, random weights",1,0.9434942124844977
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",1,0.9336014652519408
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",1,0.8977653759588443
+pure patches (60%+ one class),3,Prithvi-100M,1,0.9195403288778651
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",1,0.855716894033347
+pure patches (60%+ one class),3,band statistics (24 numbers),2,0.8800612052730697
+pure patches (60%+ one class),3,"ResNet18, random weights",2,0.9615112994350282
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",2,0.8342893068761196
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",2,0.9778116531165312
+pure patches (60%+ one class),3,Prithvi-100M,2,0.8835865371365578
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",2,0.8114033576776446
+pure patches (60%+ one class),3,band statistics (24 numbers),3,0.9459257728170503
+pure patches (60%+ one class),3,"ResNet18, random weights",3,0.8901089752422949
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",3,0.8556393826650132
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",3,0.9750614349363832
+pure patches (60%+ one class),3,Prithvi-100M,3,0.9596251894722337
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",3,0.8919089614624959
+pure patches (60%+ one class),3,band statistics (24 numbers),4,0.8757980800146985
+pure patches (60%+ one class),3,"ResNet18, random weights",4,0.9150532818887512
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",4,0.8520824720959075
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",4,0.9568118138808507
+pure patches (60%+ one class),3,Prithvi-100M,4,0.8380414312617703
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",4,0.8233946534380597
+pure patches (60%+ one class),3,band statistics (24 numbers),5,0.8419457075926692
+pure patches (60%+ one class),3,"ResNet18, random weights",5,0.9047701070231042
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",5,0.8571953516145331
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",5,0.9239355105415461
+pure patches (60%+ one class),3,Prithvi-100M,5,0.8338615589545726
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",5,0.7922666620734004
+pure patches (60%+ one class),3,band statistics (24 numbers),6,0.9697562123926323
+pure patches (60%+ one class),3,"ResNet18, random weights",6,0.9607792476229847
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",6,0.884608538881999
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",6,0.981368563685637
+pure patches (60%+ one class),3,Prithvi-100M,6,0.906989228790593
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",6,0.8160224610720684
+pure patches (60%+ one class),3,band statistics (24 numbers),7,0.9462616554131643
+pure patches (60%+ one class),3,"ResNet18, random weights",7,0.9795197740112994
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",7,0.8126234440310505
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",7,0.9583333333333334
+pure patches (60%+ one class),3,Prithvi-100M,7,0.9574405172017822
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",7,0.8493925405355748
+pure patches (60%+ one class),3,band statistics (24 numbers),8,0.8895003674613017
+pure patches (60%+ one class),3,"ResNet18, random weights",8,0.9751762665931745
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",8,0.8557542143218043
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",8,0.9876355013550135
+pure patches (60%+ one class),3,Prithvi-100M,8,0.949844403105048
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",8,0.913069565017684
+pure patches (60%+ one class),3,band statistics (24 numbers),9,0.8973003077488402
+pure patches (60%+ one class),3,"ResNet18, random weights",9,0.9451506591337099
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",9,0.8495446924808231
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",9,0.8612288135593221
+pure patches (60%+ one class),3,Prithvi-100M,9,0.9587984015433375
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",9,0.8937577511368335
+pure patches (60%+ one class),3,band statistics (24 numbers),10,0.9472291121216297
+pure patches (60%+ one class),3,"ResNet18, random weights",10,0.9496951219512195
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",10,0.830614693858803
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",10,0.9209010840108401
+pure patches (60%+ one class),3,Prithvi-100M,10,0.9069002342565798
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",10,0.8747732074778375
+pure patches (60%+ one class),3,band statistics (24 numbers),11,0.875
+pure patches (60%+ one class),3,"ResNet18, random weights",11,0.9504472693032016
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",11,0.9098657617932111
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",11,0.9097222222222222
+pure patches (60%+ one class),3,Prithvi-100M,11,0.9775475403059115
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",11,0.8805262734830738
+pure patches (60%+ one class),3,band statistics (24 numbers),12,0.8793463782095449
+pure patches (60%+ one class),3,"ResNet18, random weights",12,0.9437784208350558
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",12,0.9238694823388912
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",12,0.9678356529328006
+pure patches (60%+ one class),3,Prithvi-100M,12,0.9287814064581323
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",12,0.8649551008221946
+pure patches (60%+ one class),3,band statistics (24 numbers),13,0.911749000964586
+pure patches (60%+ one class),3,"ResNet18, random weights",13,0.9491984750355978
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",13,0.7764744384731982
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",13,0.9750155022736667
+pure patches (60%+ one class),3,Prithvi-100M,13,0.9210991686188047
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",13,0.8118770382619079
+pure patches (60%+ one class),3,band statistics (24 numbers),14,0.8408576776445731
+pure patches (60%+ one class),3,"ResNet18, random weights",14,0.9446741077580268
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",14,0.8387304212025172
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",14,0.9651600753295669
+pure patches (60%+ one class),3,Prithvi-100M,14,0.879085136190345
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",14,0.7311905746176105
+pure patches (60%+ one class),3,band statistics (24 numbers),15,0.9500855495843094
+pure patches (60%+ one class),3,"ResNet18, random weights",15,0.9315258830554408
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",15,0.9191929631160719
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",15,0.9795484819254973
+pure patches (60%+ one class),3,Prithvi-100M,15,0.9537228423131688
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",15,0.8129047815901888
+pure patches (60%+ one class),3,band statistics (24 numbers),16,0.9107815442561206
+pure patches (60%+ one class),3,"ResNet18, random weights",16,0.971045197740113
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",16,0.9133308070368841
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",16,0.9763418079096046
+pure patches (60%+ one class),3,Prithvi-100M,16,0.9685389968306463
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",16,0.8561905746176105
+pure patches (60%+ one class),3,band statistics (24 numbers),17,0.8944352579119013
+pure patches (60%+ one class),3,"ResNet18, random weights",17,0.9578682651233293
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",17,0.8642316613844105
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",17,0.9838144779752883
+pure patches (60%+ one class),3,Prithvi-100M,17,0.9414932708649121
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",17,0.8644412291580542
+pure patches (60%+ one class),3,band statistics (24 numbers),18,0.9570472187772725
+pure patches (60%+ one class),3,"ResNet18, random weights",18,0.9639572137246796
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",18,0.6858607780993063
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",18,0.9849254742547425
+pure patches (60%+ one class),3,Prithvi-100M,18,0.9211077809930641
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",18,0.8911338477791557
+pure patches (60%+ one class),3,band statistics (24 numbers),19,0.900389279316522
+pure patches (60%+ one class),3,"ResNet18, random weights",19,0.9701035781544256
+pure patches (60%+ one class),3,"ResNet18, SSL4EO-S12",19,0.8535465757199945
+pure patches (60%+ one class),3,"Prithvi-100M, random weights",19,0.9842565798539341
+pure patches (60%+ one class),3,Prithvi-100M,19,0.8892419962335216
+pure patches (60%+ one class),3,"Prithvi-100M, 64 px (no resizing)",19,0.819295163290616
+pure patches (60%+ one class),5,band statistics (24 numbers),0,0.9253163612144596
+pure patches (60%+ one class),5,"ResNet18, random weights",0,0.9299297230260439
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",0,0.9532118414404483
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",0,0.9515754903311745
+pure patches (60%+ one class),5,Prithvi-100M,0,0.9583275917504938
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",0,0.9065557392862065
+pure patches (60%+ one class),5,band statistics (24 numbers),1,0.9166666666666666
+pure patches (60%+ one class),5,"ResNet18, random weights",1,0.9545668549905838
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",1,0.8844649993110102
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",1,0.9791666666666666
+pure patches (60%+ one class),5,Prithvi-100M,1,0.9752509071700887
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",1,0.9175106793440816
+pure patches (60%+ one class),5,band statistics (24 numbers),2,0.9543371916770016
+pure patches (60%+ one class),5,"ResNet18, random weights",2,0.9602510220017454
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",2,0.9398511781727987
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",2,0.9833063478939875
+pure patches (60%+ one class),5,Prithvi-100M,2,0.9653466767718525
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",2,0.9274522300307749
+pure patches (60%+ one class),5,band statistics (24 numbers),3,0.9396473519819944
+pure patches (60%+ one class),5,"ResNet18, random weights",3,0.9737494832575444
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",3,0.9445477929355565
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",3,0.978164760461164
+pure patches (60%+ one class),5,Prithvi-100M,3,0.950648224702586
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",3,0.90586100776262
+pure patches (60%+ one class),5,band statistics (24 numbers),4,0.9415248495705296
+pure patches (60%+ one class),5,"ResNet18, random weights",4,0.965068210004134
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",4,0.9089298837903633
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",4,0.9898173028340453
+pure patches (60%+ one class),5,Prithvi-100M,4,0.9745418216894034
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",4,0.880431537366221
+pure patches (60%+ one class),5,band statistics (24 numbers),5,0.9650107941757383
+pure patches (60%+ one class),5,"ResNet18, random weights",5,0.9718662440861697
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",5,0.9024476367645032
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",5,0.9685131597078683
+pure patches (60%+ one class),5,Prithvi-100M,5,0.9490032612190529
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",5,0.8610996279454319
+pure patches (60%+ one class),5,band statistics (24 numbers),6,0.9713294060906711
+pure patches (60%+ one class),5,"ResNet18, random weights",6,0.9602337972532268
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",6,0.9513716641403702
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",6,0.9553304855082448
+pure patches (60%+ one class),5,Prithvi-100M,6,0.9652060079922832
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",6,0.909687772725185
+pure patches (60%+ one class),5,band statistics (24 numbers),7,0.9366933076110423
+pure patches (60%+ one class),5,"ResNet18, random weights",7,0.939922947958293
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",7,0.9300847457627118
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",7,0.9717428000551193
+pure patches (60%+ one class),5,Prithvi-100M,7,0.9389210417527903
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",7,0.8714316062652152
+pure patches (60%+ one class),5,band statistics (24 numbers),8,0.98145755821965
+pure patches (60%+ one class),5,"ResNet18, random weights",8,0.9661131780809334
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",8,0.9709762987460384
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",8,0.9691619585687382
+pure patches (60%+ one class),5,Prithvi-100M,8,0.9878393275458178
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",8,0.9329957282623674
+pure patches (60%+ one class),5,band statistics (24 numbers),9,0.8840028018924256
+pure patches (60%+ one class),5,"ResNet18, random weights",9,0.9504731064259796
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",9,0.8674871388544393
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",9,0.9675715401221808
+pure patches (60%+ one class),5,Prithvi-100M,9,0.950622387579808
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",9,0.8538078177391943
+pure patches (60%+ one class),5,band statistics (24 numbers),10,0.9423545082908457
+pure patches (60%+ one class),5,"ResNet18, random weights",10,0.9739791465711267
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",10,0.9709504616232604
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",10,0.9638050617794315
+pure patches (60%+ one class),5,Prithvi-100M,10,0.9351258554958432
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",10,0.8909989205824261
+pure patches (60%+ one class),5,band statistics (24 numbers),11,0.9210503651646685
+pure patches (60%+ one class),5,"ResNet18, random weights",11,0.9618500528225621
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",11,0.8817578430021588
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",11,0.9711858665196823
+pure patches (60%+ one class),5,Prithvi-100M,11,0.9956708465389738
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",11,0.8716354324560195
+pure patches (60%+ one class),5,band statistics (24 numbers),12,0.9507027697395619
+pure patches (60%+ one class),5,"ResNet18, random weights",12,0.9625648798860871
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",12,0.9627658352854714
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",12,0.9625648798860871
+pure patches (60%+ one class),5,Prithvi-100M,12,0.973132263102292
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",12,0.9240503421983371
+pure patches (60%+ one class),5,band statistics (24 numbers),13,0.8853520738597217
+pure patches (60%+ one class),5,"ResNet18, random weights",13,0.9424377612420192
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",13,0.9050945064535392
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",13,0.9663658077258739
+pure patches (60%+ one class),5,Prithvi-100M,13,0.930549813972716
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",13,0.8724048045565201
+pure patches (60%+ one class),5,band statistics (24 numbers),14,0.9699801341233751
+pure patches (60%+ one class),5,"ResNet18, random weights",14,0.9753599972440403
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",14,0.8999242111065179
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",14,0.9887264020945294
+pure patches (60%+ one class),5,Prithvi-100M,14,0.9831369712002204
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",14,0.8884094667217859
+pure patches (60%+ one class),5,band statistics (24 numbers),15,0.9425784300215884
+pure patches (60%+ one class),5,"ResNet18, random weights",15,0.9412578659684901
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",15,0.7726247071792751
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",15,0.9816068393734785
+pure patches (60%+ one class),5,Prithvi-100M,15,0.9232120711037619
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",15,0.9042275274447659
+pure patches (60%+ one class),5,band statistics (24 numbers),16,0.9859015433374673
+pure patches (60%+ one class),5,"ResNet18, random weights",16,0.9752193284644711
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",16,0.862707271140508
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",16,0.9920536493500528
+pure patches (60%+ one class),5,Prithvi-100M,16,0.9116858435533507
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",16,0.9352607826925726
+pure patches (60%+ one class),5,band statistics (24 numbers),17,0.9480042258049699
+pure patches (60%+ one class),5,"ResNet18, random weights",17,0.9475047080979285
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",17,0.835139061136374
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",17,0.984580979284369
+pure patches (60%+ one class),5,Prithvi-100M,17,0.958804143126177
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",17,0.8753531073446328
+pure patches (60%+ one class),5,band statistics (24 numbers),18,0.936475127463139
+pure patches (60%+ one class),5,"ResNet18, random weights",18,0.9475793486748426
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",18,0.9260972164806395
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",18,0.9512654448578384
+pure patches (60%+ one class),5,Prithvi-100M,18,0.9715676817785126
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",18,0.9221871985669009
+pure patches (60%+ one class),5,band statistics (24 numbers),19,0.9738097698773598
+pure patches (60%+ one class),5,"ResNet18, random weights",19,0.9643648661062882
+pure patches (60%+ one class),5,"ResNet18, SSL4EO-S12",19,0.8965309356483395
+pure patches (60%+ one class),5,"Prithvi-100M, random weights",19,0.9904948096091131
+pure patches (60%+ one class),5,Prithvi-100M,19,0.9437669376693768
+pure patches (60%+ one class),5,"Prithvi-100M, 64 px (no resizing)",19,0.8931175646502227
+pure patches (60%+ one class),10,band statistics (24 numbers),0,0.9791063800468515
+pure patches (60%+ one class),10,"ResNet18, random weights",0,0.972276767259198
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",0,0.9818365026870608
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",0,0.9778116531165312
+pure patches (60%+ one class),10,Prithvi-100M,0,0.983869023012264
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",0,0.9125700473106425
+pure patches (60%+ one class),10,band statistics (24 numbers),1,0.9700145836204125
+pure patches (60%+ one class),10,"ResNet18, random weights",1,0.9839034725093013
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",1,0.9072045381470764
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",1,0.9886115704377382
+pure patches (60%+ one class),10,Prithvi-100M,1,0.9713638555877084
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",1,0.9406664829360158
+pure patches (60%+ one class),10,band statistics (24 numbers),2,0.9811044508750172
+pure patches (60%+ one class),10,"ResNet18, random weights",2,0.9688892333838592
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",2,0.9767752974139912
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",2,0.994878508107115
+pure patches (60%+ one class),10,Prithvi-100M,2,0.9947292269532865
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",2,0.9228905424647467
+pure patches (60%+ one class),10,band statistics (24 numbers),3,0.944619562721051
+pure patches (60%+ one class),10,"ResNet18, random weights",3,0.9440913370998117
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",3,0.9436291396812272
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",3,0.9428253180836893
+pure patches (60%+ one class),10,Prithvi-100M,3,0.9775762482201094
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",3,0.9256953056818703
+pure patches (60%+ one class),10,band statistics (24 numbers),4,0.9525860089109366
+pure patches (60%+ one class),10,"ResNet18, random weights",4,0.9274263929079969
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",4,0.928746956961095
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",4,0.9251986587662487
+pure patches (60%+ one class),10,Prithvi-100M,4,0.9399660098295898
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",4,0.8956381195167884
+pure patches (60%+ one class),10,band statistics (24 numbers),5,0.9876699508520509
+pure patches (60%+ one class),10,"ResNet18, random weights",5,0.9804901015111845
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",5,0.9891943410959533
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",5,0.976723623168435
+pure patches (60%+ one class),10,Prithvi-100M,5,0.9706605116898626
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",5,0.8974725552340269
+pure patches (60%+ one class),10,band statistics (24 numbers),6,0.9522702218547608
+pure patches (60%+ one class),10,"ResNet18, random weights",6,0.9707322814753572
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",6,0.943672201552524
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",6,0.9891943410959533
+pure patches (60%+ one class),10,Prithvi-100M,6,0.9607333149602683
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",6,0.9543974782968169
+pure patches (60%+ one class),10,band statistics (24 numbers),7,0.9798987184787102
+pure patches (60%+ one class),10,"ResNet18, random weights",7,0.9744585687382298
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",7,0.979539869551238
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",7,0.9907589224197326
+pure patches (60%+ one class),10,Prithvi-100M,7,0.98975701621423
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",7,0.9183633043957559
+pure patches (60%+ one class),10,band statistics (24 numbers),8,0.9527008405677276
+pure patches (60%+ one class),10,"ResNet18, random weights",8,0.9442262642965412
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",8,0.9198245372284232
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",8,0.9690069358320702
+pure patches (60%+ one class),10,Prithvi-100M,8,0.9531142345321758
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",8,0.9241508198980295
+pure patches (60%+ one class),10,band statistics (24 numbers),9,0.9730691056910569
+pure patches (60%+ one class),10,"ResNet18, random weights",9,0.9617955077855863
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",9,0.921328831932387
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",9,0.9417344173441734
+pure patches (60%+ one class),10,Prithvi-100M,9,0.9951426209177345
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",9,0.8908180607229802
+pure patches (60%+ one class),10,band statistics (24 numbers),10,0.9390301318267419
+pure patches (60%+ one class),10,"ResNet18, random weights",10,0.9798125947361168
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",10,0.9709762987460384
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",10,0.980225988700565
+pure patches (60%+ one class),10,Prithvi-100M,10,0.9781590188783243
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",10,0.9149528041890588
+pure patches (60%+ one class),10,band statistics (24 numbers),11,0.9357918791052318
+pure patches (60%+ one class),10,"ResNet18, random weights",11,0.923924027375867
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",11,0.9625648798860871
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",11,0.9331450094161958
+pure patches (60%+ one class),10,Prithvi-100M,11,0.9288273391208488
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",11,0.919709705571632
+pure patches (60%+ one class),10,band statistics (24 numbers),12,0.9776365348399247
+pure patches (60%+ one class),10,"ResNet18, random weights",12,0.971045197740113
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",12,0.9672701070231041
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",12,0.9943502824858758
+pure patches (60%+ one class),10,Prithvi-100M,12,0.9830508474576272
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",12,0.9270216113178081
+pure patches (60%+ one class),10,band statistics (24 numbers),13,0.9960842405034219
+pure patches (60%+ one class),10,"ResNet18, random weights",13,0.9836049102016444
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",13,0.9526089752422949
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",13,0.9900814156446649
+pure patches (60%+ one class),10,Prithvi-100M,13,0.979370492857471
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",13,0.9444674107758027
+pure patches (60%+ one class),10,band statistics (24 numbers),14,0.9672787193973634
+pure patches (60%+ one class),10,"ResNet18, random weights",14,0.9362052730696799
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",14,0.9460319920995821
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",14,0.9623352165725048
+pure patches (60%+ one class),10,Prithvi-100M,14,0.9520635248725369
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",14,0.9409363373294749
+pure patches (60%+ one class),10,band statistics (24 numbers),15,0.9489171374764594
+pure patches (60%+ one class),10,"ResNet18, random weights",15,0.9851981994396216
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",15,0.9494999081346746
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",15,0.9921139359698682
+pure patches (60%+ one class),10,Prithvi-100M,15,0.9750614349363832
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",15,0.9209785953791741
+pure patches (60%+ one class),10,band statistics (24 numbers),16,0.9208149602682467
+pure patches (60%+ one class),10,"ResNet18, random weights",16,0.9562721050939323
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",16,0.9325536263837214
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",16,0.949416655183501
+pure patches (60%+ one class),10,Prithvi-100M,16,0.9723399246704331
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",16,0.9061854071930551
+pure patches (60%+ one class),10,band statistics (24 numbers),17,0.9831656791144182
+pure patches (60%+ one class),10,"ResNet18, random weights",17,0.9522070644435258
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",17,0.9635064994717744
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",17,0.9772518487896743
+pure patches (60%+ one class),10,Prithvi-100M,17,0.9638050617794315
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",17,0.9077729548481925
+pure patches (60%+ one class),10,band statistics (24 numbers),18,0.9331105599191586
+pure patches (60%+ one class),10,"ResNet18, random weights",18,0.9590625143539571
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",18,0.9748920582426163
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",18,0.9534472463368702
+pure patches (60%+ one class),10,Prithvi-100M,18,0.9911120297643654
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",18,0.9363602958063479
+pure patches (60%+ one class),10,band statistics (24 numbers),19,0.9590883514767351
+pure patches (60%+ one class),10,"ResNet18, random weights",19,0.9822240595287308
+pure patches (60%+ one class),10,"ResNet18, SSL4EO-S12",19,0.9637131964539983
+pure patches (60%+ one class),10,"Prithvi-100M, random weights",19,0.9701322860686235
+pure patches (60%+ one class),10,Prithvi-100M,19,0.9899062973680585
+pure patches (60%+ one class),10,"Prithvi-100M, 64 px (no resizing)",19,0.9515611363740756
+pure patches (60%+ one class),20,band statistics (24 numbers),0,0.9924325938174636
+pure patches (60%+ one class),20,"ResNet18, random weights",0,0.9833407973910248
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",0,0.9916058058885673
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",0,0.9872565568876027
+pure patches (60%+ one class),20,Prithvi-100M,0,0.9912268614211565
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",0,0.9550290524091682
+pure patches (60%+ one class),20,band statistics (24 numbers),1,0.984491984750356
+pure patches (60%+ one class),20,"ResNet18, random weights",1,0.978164760461164
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",1,0.943930572780304
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",1,0.9907589224197326
+pure patches (60%+ one class),20,Prithvi-100M,1,0.9867283312663635
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",1,0.9517018051536447
+pure patches (60%+ one class),20,band statistics (24 numbers),2,0.9385564512424786
+pure patches (60%+ one class),20,"ResNet18, random weights",2,0.9615084286436084
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",2,0.9513917596803086
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",2,0.9584194570759266
+pure patches (60%+ one class),20,Prithvi-100M,2,0.9486501538744201
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",2,0.9078877865049838
+pure patches (60%+ one class),20,band statistics (24 numbers),3,0.9634519544347987
+pure patches (60%+ one class),20,"ResNet18, random weights",3,0.9680710578292224
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",3,0.9714844288273392
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",3,0.9851981994396216
+pure patches (60%+ one class),20,Prithvi-100M,3,0.9861398190253089
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",3,0.9489401038078178
+pure patches (60%+ one class),20,band statistics (24 numbers),4,0.9855225988700566
+pure patches (60%+ one class),20,"ResNet18, random weights",4,0.9822240595287308
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",4,0.9797236002021036
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",4,0.9869924440769832
+pure patches (60%+ one class),20,Prithvi-100M,4,0.9631275550043638
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",4,0.949792728859492
+pure patches (60%+ one class),20,band statistics (24 numbers),5,0.9929608194387027
+pure patches (60%+ one class),20,"ResNet18, random weights",5,0.9828125717697854
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",5,0.9756643011345368
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",5,0.9939368885214276
+pure patches (60%+ one class),20,Prithvi-100M,5,0.9740451747737816
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",5,0.969127509071701
+pure patches (60%+ one class),20,band statistics (24 numbers),6,0.983869023012264
+pure patches (60%+ one class),20,"ResNet18, random weights",6,0.9782738505351155
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",6,0.9696212851959028
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",6,0.9893436222497818
+pure patches (60%+ one class),20,Prithvi-100M,6,0.9661275320380321
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",6,0.9360473795415919
+pure patches (60%+ one class),20,band statistics (24 numbers),7,0.9668021680216802
+pure patches (60%+ one class),20,"ResNet18, random weights",7,0.9733877635386524
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",7,0.9273373983739838
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",7,0.9834010840108401
+pure patches (60%+ one class),20,Prithvi-100M,7,0.988990514905149
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",7,0.9570328648201737
+pure patches (60%+ one class),20,band statistics (24 numbers),8,0.978308300032153
+pure patches (60%+ one class),20,"ResNet18, random weights",8,0.9791350879610491
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",8,0.9830766845804052
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",8,0.9694547792935557
+pure patches (60%+ one class),20,Prithvi-100M,8,0.9573285563364108
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",8,0.934284713609848
+pure patches (60%+ one class),20,band statistics (24 numbers),9,0.9515640071654955
+pure patches (60%+ one class),20,"ResNet18, random weights",9,0.9576271186440678
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",9,0.9673935510541546
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",9,0.9595103578154426
+pure patches (60%+ one class),20,Prithvi-100M,9,0.9666902071563088
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",9,0.9190178448394652
+pure patches (60%+ one class),20,band statistics (24 numbers),10,0.9855225988700566
+pure patches (60%+ one class),20,"ResNet18, random weights",10,0.97225093013642
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",10,0.9653868678517293
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",10,0.9792843691148776
+pure patches (60%+ one class),20,Prithvi-100M,10,0.9946143952964953
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",10,0.9495286160488723
+pure patches (60%+ one class),20,band statistics (24 numbers),11,0.9456214689265536
+pure patches (60%+ one class),20,"ResNet18, random weights",11,0.9280838041431262
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",11,0.9560079922833126
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",11,0.9378531073446328
+pure patches (60%+ one class),20,Prithvi-100M,11,0.9445592761012356
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",11,0.8962409857149419
+pure patches (60%+ one class),20,band statistics (24 numbers),12,0.9857522621836389
+pure patches (60%+ one class),20,"ResNet18, random weights",12,0.9849599237517799
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",12,0.9642414220752377
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",12,0.9903455284552845
+pure patches (60%+ one class),20,Prithvi-100M,12,0.9851981994396216
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",12,0.9562950714252905
+pure patches (60%+ one class),20,band statistics (24 numbers),13,0.9841675853199211
+pure patches (60%+ one class),20,"ResNet18, random weights",13,0.9804011069771715
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",13,0.9868431629231545
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",13,0.9870814386109963
+pure patches (60%+ one class),20,Prithvi-100M,13,0.9951426209177345
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",13,0.9557955537182491
+pure patches (60%+ one class),20,band statistics (24 numbers),14,0.9726844196408065
+pure patches (60%+ one class),20,"ResNet18, random weights",14,0.9734767580726654
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",14,0.9831915162371963
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",14,0.9753686096182995
+pure patches (60%+ one class),20,Prithvi-100M,14,0.9981167608286253
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",14,0.9320196591796427
+pure patches (60%+ one class),20,band statistics (24 numbers),15,0.970422236002021
+pure patches (60%+ one class),20,"ResNet18, random weights",15,0.9705112305360343
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",15,0.9771284047586238
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",15,0.9625993293831243
+pure patches (60%+ one class),20,Prithvi-100M,15,0.987345551421616
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",15,0.9679763217123697
+pure patches (60%+ one class),20,band statistics (24 numbers),16,0.9921139359698682
+pure patches (60%+ one class),20,"ResNet18, random weights",16,0.9887264020945294
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",16,0.9838144779752883
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",16,0.9910230352303522
+pure patches (60%+ one class),20,Prithvi-100M,16,0.9854881493730191
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",16,0.9496778972027009
+pure patches (60%+ one class),20,band statistics (24 numbers),17,0.9709849111202976
+pure patches (60%+ one class),20,"ResNet18, random weights",17,0.9865187634927196
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",17,0.9914364291948004
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",17,0.9738987644113729
+pure patches (60%+ one class),20,Prithvi-100M,17,0.9971751412429378
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",17,0.9698853980065224
+pure patches (60%+ one class),20,band statistics (24 numbers),18,0.9891943410959533
+pure patches (60%+ one class),20,"ResNet18, random weights",18,0.9858412567176519
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",18,0.9693026273483074
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",18,0.9854623122502412
+pure patches (60%+ one class),20,Prithvi-100M,18,0.9894929034036103
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",18,0.9286637040099214
+pure patches (60%+ one class),20,band statistics (24 numbers),19,0.9747513894630472
+pure patches (60%+ one class),20,"ResNet18, random weights",19,0.981018327132424
+pure patches (60%+ one class),20,"ResNet18, SSL4EO-S12",19,0.9824594644251526
+pure patches (60%+ one class),20,"Prithvi-100M, random weights",19,0.9710739056543107
+pure patches (60%+ one class),20,Prithvi-100M,19,0.9943502824858758
+pure patches (60%+ one class),20,"Prithvi-100M, 64 px (no resizing)",19,0.9633887970235634
+pure patches (60%+ one class),50,band statistics (24 numbers),0,0.9904948096091131
+pure patches (60%+ one class),50,"ResNet18, random weights",0,0.9876699508520509
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",0,0.9914364291948004
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",0,0.9886115704377382
+pure patches (60%+ one class),50,Prithvi-100M,0,0.9930555555555555
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",0,0.9717485416379588
+pure patches (60%+ one class),50,band statistics (24 numbers),1,0.9758968352395389
+pure patches (60%+ one class),50,"ResNet18, random weights",1,0.9791350879610491
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",1,0.9886661154747141
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",1,0.9845206926645539
+pure patches (60%+ one class),50,Prithvi-100M,1,0.9946143952964953
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",1,0.9750413393964449
+pure patches (60%+ one class),50,band statistics (24 numbers),2,0.9911723163841808
+pure patches (60%+ one class),50,"ResNet18, random weights",2,0.9851092049056084
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",2,0.9958201276928024
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",2,0.9876699508520509
+pure patches (60%+ one class),50,Prithvi-100M,2,0.9983808736392449
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",2,0.9803121124431584
+pure patches (60%+ one class),50,band statistics (24 numbers),3,0.9755437278949061
+pure patches (60%+ one class),50,"ResNet18, random weights",3,0.9797236002021036
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",3,0.9923780487804877
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",3,0.97510449680768
+pure patches (60%+ one class),50,Prithvi-100M,3,0.9963483533140415
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",3,0.9594184924900097
+pure patches (60%+ one class),50,band statistics (24 numbers),4,0.9892287905929907
+pure patches (60%+ one class),50,"ResNet18, random weights",4,0.9798728813559322
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",4,0.9962335216572504
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",4,0.9833149602682467
+pure patches (60%+ one class),50,Prithvi-100M,4,0.9971751412429378
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",4,0.9446769785494465
+pure patches (60%+ one class),50,band statistics (24 numbers),5,0.9856374305268476
+pure patches (60%+ one class),50,"ResNet18, random weights",5,0.9853733177162279
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",5,0.9963483533140415
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",5,0.9920536493500528
+pure patches (60%+ one class),50,Prithvi-100M,5,0.99170054200542
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",5,0.9888153966285426
+pure patches (60%+ one class),50,band statistics (24 numbers),6,0.9872565568876027
+pure patches (60%+ one class),50,"ResNet18, random weights",6,0.9861656561480868
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",6,0.9741600064305728
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",6,0.9876699508520509
+pure patches (60%+ one class),50,Prithvi-100M,6,0.9962335216572504
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",6,0.9487362776170135
+pure patches (60%+ one class),50,band statistics (24 numbers),7,0.9659839924670433
+pure patches (60%+ one class),50,"ResNet18, random weights",7,0.9835790730788664
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",7,0.9875206696982223
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",7,0.9849340866290018
+pure patches (60%+ one class),50,Prithvi-100M,7,0.9842278719397365
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",7,0.9674193881769325
+pure patches (60%+ one class),50,band statistics (24 numbers),8,0.9595361949382205
+pure patches (60%+ one class),50,"ResNet18, random weights",8,0.965599306416793
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",8,0.9832259657342336
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",8,0.9585687382297552
+pure patches (60%+ one class),50,Prithvi-100M,8,0.9858757062146893
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",8,0.9507975058564145
+pure patches (60%+ one class),50,band statistics (24 numbers),9,0.9663370998116761
+pure patches (60%+ one class),50,"ResNet18, random weights",9,0.9678959395526158
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",9,0.9911120297643654
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",9,0.9821092278719398
+pure patches (60%+ one class),50,Prithvi-100M,9,0.9691619585687382
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",9,0.9368196224335125
+pure patches (60%+ one class),50,band statistics (24 numbers),10,0.9723399246704331
+pure patches (60%+ one class),50,"ResNet18, random weights",10,0.988964677782371
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",10,0.9939368885214276
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",10,0.9736346516007534
+pure patches (60%+ one class),50,Prithvi-100M,10,0.9849340866290018
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",10,0.942673166138441
+pure patches (60%+ one class),50,band statistics (24 numbers),11,0.9688088512241055
+pure patches (60%+ one class),50,"ResNet18, random weights",11,0.9858757062146893
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",11,0.9983808736392449
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",11,0.9855225988700566
+pure patches (60%+ one class),50,Prithvi-100M,11,0.9883474576271186
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",11,0.9679820632952092
+pure patches (60%+ one class),50,band statistics (24 numbers),12,0.9744872766524275
+pure patches (60%+ one class),50,"ResNet18, random weights",12,0.9849340866290018
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",12,0.994878508107115
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",12,0.9764595103578154
+pure patches (60%+ one class),50,Prithvi-100M,12,0.9887005649717514
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",12,0.9453831932387121
+pure patches (60%+ one class),50,band statistics (24 numbers),13,0.9811934454090303
+pure patches (60%+ one class),50,"ResNet18, random weights",13,0.9837541913554729
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",13,0.9875206696982223
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",13,0.9934086629001883
+pure patches (60%+ one class),50,Prithvi-100M,13,0.9990583804143126
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",13,0.9668911625556933
+pure patches (60%+ one class),50,band statistics (24 numbers),14,0.993672775710808
+pure patches (60%+ one class),50,"ResNet18, random weights",14,0.9816671259932939
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",14,0.9974392540535576
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",14,0.993672775710808
+pure patches (60%+ one class),50,Prithvi-100M,14,0.99170054200542
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",14,0.9648040971935142
+pure patches (60%+ one class),50,band statistics (24 numbers),15,0.9634519544347987
+pure patches (60%+ one class),50,"ResNet18, random weights",15,0.9741628772219926
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",15,0.9927311561251205
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",15,0.9595103578154426
+pure patches (60%+ one class),50,Prithvi-100M,15,0.9858757062146893
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",15,0.9544749896651509
+pure patches (60%+ one class),50,band statistics (24 numbers),16,0.986464218455744
+pure patches (60%+ one class),50,"ResNet18, random weights",16,0.9819857838408893
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",16,0.99170054200542
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",16,0.9886115704377382
+pure patches (60%+ one class),50,Prithvi-100M,16,0.9921139359698682
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",16,0.9574749666988196
+pure patches (60%+ one class),50,band statistics (24 numbers),17,0.9892287905929907
+pure patches (60%+ one class),50,"ResNet18, random weights",17,0.9823991778053373
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",17,0.9954067337283542
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",17,0.9917895365394331
+pure patches (60%+ one class),50,Prithvi-100M,17,0.9908479169537459
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",17,0.9716538055211061
+pure patches (60%+ one class),50,band statistics (24 numbers),18,0.981756120527307
+pure patches (60%+ one class),50,"ResNet18, random weights",18,0.9861398190253089
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",18,0.9861656561480868
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",18,0.9833149602682467
+pure patches (60%+ one class),50,Prithvi-100M,18,0.9908479169537459
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",18,0.96200794635065
+pure patches (60%+ one class),50,band statistics (24 numbers),19,0.9697447292269533
+pure patches (60%+ one class),50,"ResNet18, random weights",19,0.9831656791144182
+pure patches (60%+ one class),50,"ResNet18, SSL4EO-S12",19,0.9836049102016444
+pure patches (60%+ one class),50,"Prithvi-100M, random weights",19,0.9691906664829361
+pure patches (60%+ one class),50,Prithvi-100M,19,0.9964976344678701
+pure patches (60%+ one class),50,"Prithvi-100M, 64 px (no resizing)",19,0.9581524734738873
+pure patches (60%+ one class),100,band statistics (24 numbers),0,0.9798728813559322
+pure patches (60%+ one class),100,"ResNet18, random weights",0,0.9810786137522393
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",0,0.9967617472784899
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",0,0.9839924670433146
+pure patches (60%+ one class),100,Prithvi-100M,0,0.9990583804143126
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",0,0.9749265077396537
+pure patches (60%+ one class),100,band statistics (24 numbers),1,0.969515065913371
+pure patches (60%+ one class),100,"ResNet18, random weights",1,0.9868173258003766
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",1,0.9904948096091131
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",1,0.9726930320150659
+pure patches (60%+ one class),100,Prithvi-100M,1,0.993672775710808
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",1,0.9572108538881999
+pure patches (60%+ one class),100,band statistics (24 numbers),2,0.9855225988700566
+pure patches (60%+ one class),100,"ResNet18, random weights",2,0.9836393596986817
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",2,0.9826087455789813
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",2,0.9915254237288136
+pure patches (60%+ one class),100,Prithvi-100M,2,0.9952919020715632
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",2,0.972690161223646
+pure patches (60%+ one class),100,band statistics (24 numbers),3,0.969515065913371
+pure patches (60%+ one class),100,"ResNet18, random weights",3,0.982637453493179
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",3,0.9884622892839098
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",3,0.976723623168435
+pure patches (60%+ one class),100,Prithvi-100M,3,0.9808145009416195
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",3,0.9578883606632677
+pure patches (60%+ one class),100,band statistics (24 numbers),4,0.9638653483992466
+pure patches (60%+ one class),100,"ResNet18, random weights",4,0.9708097928436912
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",4,0.9867283312663635
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",4,0.9482109227871941
+pure patches (60%+ one class),100,Prithvi-100M,4,0.9839924670433146
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",4,0.9491496715814615
+pure patches (60%+ one class),100,band statistics (24 numbers),5,0.970720798309678
+pure patches (60%+ one class),100,"ResNet18, random weights",5,0.9823733406825594
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",5,0.9964976344678701
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",5,0.9835790730788664
+pure patches (60%+ one class),100,Prithvi-100M,5,0.9832259657342336
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",5,0.965599306416793
+pure patches (60%+ one class),100,band statistics (24 numbers),6,0.9911723163841808
+pure patches (60%+ one class),100,"ResNet18, random weights",6,0.9848450920949888
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",6,0.9990583804143126
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",6,0.9848450920949888
+pure patches (60%+ one class),100,Prithvi-100M,6,0.9981167608286253
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",6,0.9717485416379588
+pure patches (60%+ one class),100,band statistics (24 numbers),7,0.9676318267419962
+pure patches (60%+ one class),100,"ResNet18, random weights",7,0.9823733406825594
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",7,0.9907589224197326
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",7,0.9821092278719398
+pure patches (60%+ one class),100,Prithvi-100M,7,0.9981167608286253
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",7,0.9667763308989022
+pure patches (60%+ one class),100,band statistics (24 numbers),8,0.9591572504708098
+pure patches (60%+ one class),100,"ResNet18, random weights",8,0.9736346516007534
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",8,0.9964976344678701
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",8,0.9548022598870056
+pure patches (60%+ one class),100,Prithvi-100M,8,0.9887005649717514
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",8,0.9545352762849663
+pure patches (60%+ one class),100,band statistics (24 numbers),9,0.981756120527307
+pure patches (60%+ one class),100,"ResNet18, random weights",9,0.9836393596986817
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",9,0.9967617472784899
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",9,0.9826977401129944
+pure patches (60%+ one class),100,Prithvi-100M,9,0.9962335216572504
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",9,0.9683954572596574
+pure patches (60%+ one class),100,band statistics (24 numbers),10,0.9716624178953653
+pure patches (60%+ one class),100,"ResNet18, random weights",10,0.9842565798539341
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",10,0.9970258600891094
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",10,0.9833149602682467
+pure patches (60%+ one class),100,Prithvi-100M,10,0.9911723163841808
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",10,0.9666270497450737
+pure patches (60%+ one class),100,band statistics (24 numbers),11,0.9892890772128059
+pure patches (60%+ one class),100,"ResNet18, random weights",11,0.9841675853199211
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",11,0.9970258600891094
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",11,0.9917895365394331
+pure patches (60%+ one class),100,Prithvi-100M,11,0.9990583804143126
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",11,0.979370492857471
+pure patches (60%+ one class),100,band statistics (24 numbers),12,0.9751647834274952
+pure patches (60%+ one class),100,"ResNet18, random weights",12,0.981431721096872
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",12,0.9974392540535576
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",12,0.9811676082862523
+pure patches (60%+ one class),100,Prithvi-100M,12,0.9872565568876027
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",12,0.9762815212897892
+pure patches (60%+ one class),100,band statistics (24 numbers),13,0.9726040374810528
+pure patches (60%+ one class),100,"ResNet18, random weights",13,0.9838431858894859
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",13,0.9891397960589776
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",13,0.982637453493179
+pure patches (60%+ one class),100,Prithvi-100M,13,0.9974392540535576
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",13,0.9768097469110284
+pure patches (60%+ one class),100,band statistics (24 numbers),14,0.9629237288135593
+pure patches (60%+ one class),100,"ResNet18, random weights",14,0.9842565798539341
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",14,0.9899062973680585
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",14,0.9783427495291902
+pure patches (60%+ one class),100,Prithvi-100M,14,0.9915254237288136
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",14,0.9626854531257177
+pure patches (60%+ one class),100,band statistics (24 numbers),15,0.9713983050847457
+pure patches (60%+ one class),100,"ResNet18, random weights",15,0.9845206926645539
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",15,0.9983808736392449
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",15,0.9821092278719398
+pure patches (60%+ one class),100,Prithvi-100M,15,0.9934086629001883
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",15,0.9667763308989022
+pure patches (60%+ one class),100,band statistics (24 numbers),16,0.9676318267419962
+pure patches (60%+ one class),100,"ResNet18, random weights",16,0.982637453493179
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",16,0.9974392540535576
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",16,0.9786068623398099
+pure patches (60%+ one class),100,Prithvi-100M,16,0.9831369712002204
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",16,0.9708959165862844
+pure patches (60%+ one class),100,band statistics (24 numbers),17,0.9779896421845574
+pure patches (60%+ one class),100,"ResNet18, random weights",17,0.9866680446465482
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",17,0.9977033668641772
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",17,0.9868173258003766
+pure patches (60%+ one class),100,Prithvi-100M,17,0.9983808736392449
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",17,0.9724260484130265
+pure patches (60%+ one class),100,band statistics (24 numbers),18,0.9631878416241789
+pure patches (60%+ one class),100,"ResNet18, random weights",18,0.9835790730788664
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",18,0.9974392540535576
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",18,0.9821092278719398
+pure patches (60%+ one class),100,Prithvi-100M,18,0.9974392540535576
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",18,0.9638021909880116
+pure patches (60%+ one class),100,band statistics (24 numbers),19,0.9666902071563088
+pure patches (60%+ one class),100,"ResNet18, random weights",19,0.9691906664829361
+pure patches (60%+ one class),100,"ResNet18, SSL4EO-S12",19,0.9974392540535576
+pure patches (60%+ one class),100,"Prithvi-100M, random weights",19,0.9566854990583803
+pure patches (60%+ one class),100,Prithvi-100M,19,0.987758945386064
+pure patches (60%+ one class),100,"Prithvi-100M, 64 px (no resizing)",19,0.9507687979422167
+all patches (most common class),3,band statistics (24 numbers),0,0.6873987066729033
+all patches (most common class),3,"ResNet18, random weights",0,0.8066084082918619
+all patches (most common class),3,"ResNet18, SSL4EO-S12",0,0.6817986389419785
+all patches (most common class),3,"Prithvi-100M, random weights",0,0.8597014464839385
+all patches (most common class),3,Prithvi-100M,0,0.7792014634398537
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",0,0.6547131504211963
+all patches (most common class),3,band statistics (24 numbers),1,0.7782636646849358
+all patches (most common class),3,"ResNet18, random weights",1,0.7790909988314083
+all patches (most common class),3,"ResNet18, SSL4EO-S12",1,0.809721566308971
+all patches (most common class),3,"Prithvi-100M, random weights",1,0.8916420770769186
+all patches (most common class),3,Prithvi-100M,1,0.7729328120648723
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",1,0.7909717700908292
+all patches (most common class),3,band statistics (24 numbers),2,0.7631493262804033
+all patches (most common class),3,"ResNet18, random weights",2,0.697839963939226
+all patches (most common class),3,"ResNet18, SSL4EO-S12",2,0.7419206012556989
+all patches (most common class),3,"Prithvi-100M, random weights",2,0.7599803370397552
+all patches (most common class),3,Prithvi-100M,2,0.7862077445473453
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",2,0.6488161276038035
+all patches (most common class),3,band statistics (24 numbers),3,0.6966416897289243
+all patches (most common class),3,"ResNet18, random weights",3,0.8078427511446261
+all patches (most common class),3,"ResNet18, SSL4EO-S12",3,0.791089709774378
+all patches (most common class),3,"Prithvi-100M, random weights",3,0.8104310485899764
+all patches (most common class),3,Prithvi-100M,3,0.8081930258575002
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",3,0.7669988494496479
+all patches (most common class),3,band statistics (24 numbers),4,0.7825663256423593
+all patches (most common class),3,"ResNet18, random weights",4,0.8513400796869702
+all patches (most common class),3,"ResNet18, SSL4EO-S12",4,0.7729208828566718
+all patches (most common class),3,"Prithvi-100M, random weights",4,0.8690971908492126
+all patches (most common class),3,Prithvi-100M,4,0.8409391590218743
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",4,0.7762432305695276
+all patches (most common class),3,band statistics (24 numbers),5,0.7465611053983693
+all patches (most common class),3,"ResNet18, random weights",5,0.8054436033088083
+all patches (most common class),3,"ResNet18, SSL4EO-S12",5,0.7106767298600664
+all patches (most common class),3,"Prithvi-100M, random weights",5,0.7128056860479557
+all patches (most common class),3,Prithvi-100M,5,0.7691185777135258
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",5,0.6749524818116986
+all patches (most common class),3,band statistics (24 numbers),6,0.8197696128459784
+all patches (most common class),3,"ResNet18, random weights",6,0.8962099978188096
+all patches (most common class),3,"ResNet18, SSL4EO-S12",6,0.7811754312519416
+all patches (most common class),3,"Prithvi-100M, random weights",6,0.9003119593326127
+all patches (most common class),3,Prithvi-100M,6,0.852109861375505
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",6,0.692420899812587
+all patches (most common class),3,band statistics (24 numbers),7,0.7893305098625784
+all patches (most common class),3,"ResNet18, random weights",7,0.8328067058617733
+all patches (most common class),3,"ResNet18, SSL4EO-S12",7,0.6736448354498861
+all patches (most common class),3,"Prithvi-100M, random weights",7,0.852690995773934
+all patches (most common class),3,Prithvi-100M,7,0.8250878161495724
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",7,0.7145202146580223
+all patches (most common class),3,band statistics (24 numbers),8,0.8301239337242698
+all patches (most common class),3,"ResNet18, random weights",8,0.8819915022025442
+all patches (most common class),3,"ResNet18, SSL4EO-S12",8,0.7095808023547497
+all patches (most common class),3,"Prithvi-100M, random weights",8,0.8872286985949746
+all patches (most common class),3,Prithvi-100M,8,0.8500339051562049
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",8,0.7680099095609351
+all patches (most common class),3,band statistics (24 numbers),9,0.8195685234900759
+all patches (most common class),3,"ResNet18, random weights",9,0.8505594998871256
+all patches (most common class),3,"ResNet18, SSL4EO-S12",9,0.8242479731955609
+all patches (most common class),3,"Prithvi-100M, random weights",9,0.8436491723282807
+all patches (most common class),3,Prithvi-100M,9,0.8224013978053222
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",9,0.7337128247706733
+all patches (most common class),3,band statistics (24 numbers),10,0.8074572543555959
+all patches (most common class),3,"ResNet18, random weights",10,0.8564725372098736
+all patches (most common class),3,"ResNet18, SSL4EO-S12",10,0.7594771710468674
+all patches (most common class),3,"Prithvi-100M, random weights",10,0.84804170279766
+all patches (most common class),3,Prithvi-100M,10,0.8386555657305097
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",10,0.7373846111682667
+all patches (most common class),3,band statistics (24 numbers),11,0.8113958707249552
+all patches (most common class),3,"ResNet18, random weights",11,0.8484004607372136
+all patches (most common class),3,"ResNet18, SSL4EO-S12",11,0.6658575143758023
+all patches (most common class),3,"Prithvi-100M, random weights",11,0.8534038186547623
+all patches (most common class),3,Prithvi-100M,11,0.778030040486173
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",11,0.7532830877613089
+all patches (most common class),3,band statistics (24 numbers),12,0.8331502782986618
+all patches (most common class),3,"ResNet18, random weights",12,0.869139030895996
+all patches (most common class),3,"ResNet18, SSL4EO-S12",12,0.8051805916672289
+all patches (most common class),3,"Prithvi-100M, random weights",12,0.8516170192762867
+all patches (most common class),3,Prithvi-100M,12,0.8350868707352334
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",12,0.6074336762545113
+all patches (most common class),3,band statistics (24 numbers),13,0.7282495881490046
+all patches (most common class),3,"ResNet18, random weights",13,0.7775334819257426
+all patches (most common class),3,"ResNet18, SSL4EO-S12",13,0.712841656334167
+all patches (most common class),3,"Prithvi-100M, random weights",13,0.7871961862335434
+all patches (most common class),3,Prithvi-100M,13,0.7980604737369594
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",13,0.6828188567228116
+all patches (most common class),3,band statistics (24 numbers),14,0.8544294109021876
+all patches (most common class),3,"ResNet18, random weights",14,0.8471193073342493
+all patches (most common class),3,"ResNet18, SSL4EO-S12",14,0.7579614941879851
+all patches (most common class),3,"Prithvi-100M, random weights",14,0.8576219248505268
+all patches (most common class),3,Prithvi-100M,14,0.8487354726675108
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",14,0.8020273850922006
+all patches (most common class),3,band statistics (24 numbers),15,0.7556092728222351
+all patches (most common class),3,"ResNet18, random weights",15,0.8214632864180338
+all patches (most common class),3,"ResNet18, SSL4EO-S12",15,0.8094662088913812
+all patches (most common class),3,"Prithvi-100M, random weights",15,0.8823606788792954
+all patches (most common class),3,Prithvi-100M,15,0.8368763503215586
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",15,0.801078552873514
+all patches (most common class),3,band statistics (24 numbers),16,0.6774332934379301
+all patches (most common class),3,"ResNet18, random weights",16,0.6583379225306399
+all patches (most common class),3,"ResNet18, SSL4EO-S12",16,0.6964677010329942
+all patches (most common class),3,"Prithvi-100M, random weights",16,0.782116296614268
+all patches (most common class),3,Prithvi-100M,16,0.7196147804350898
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",16,0.6498998589339515
+all patches (most common class),3,band statistics (24 numbers),17,0.6993595118191441
+all patches (most common class),3,"ResNet18, random weights",17,0.816743717900164
+all patches (most common class),3,"ResNet18, SSL4EO-S12",17,0.758275960199918
+all patches (most common class),3,"Prithvi-100M, random weights",17,0.8767994091768082
+all patches (most common class),3,Prithvi-100M,17,0.6899331681215277
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",17,0.7570714825203343
+all patches (most common class),3,band statistics (24 numbers),18,0.7805776254689073
+all patches (most common class),3,"ResNet18, random weights",18,0.8066223292141524
+all patches (most common class),3,"ResNet18, SSL4EO-S12",18,0.7609547945746439
+all patches (most common class),3,"Prithvi-100M, random weights",18,0.872015368136173
+all patches (most common class),3,Prithvi-100M,18,0.7868209746982266
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",18,0.7803312079320214
+all patches (most common class),3,band statistics (24 numbers),19,0.7936368170267486
+all patches (most common class),3,"ResNet18, random weights",19,0.8402198376030098
+all patches (most common class),3,"ResNet18, SSL4EO-S12",19,0.7599255490950251
+all patches (most common class),3,"Prithvi-100M, random weights",19,0.8364484971154255
+all patches (most common class),3,Prithvi-100M,19,0.7976196656074331
+all patches (most common class),3,"Prithvi-100M, 64 px (no resizing)",19,0.7562953603663102
+all patches (most common class),5,band statistics (24 numbers),0,0.8637663312037027
+all patches (most common class),5,"ResNet18, random weights",0,0.8873506462957662
+all patches (most common class),5,"ResNet18, SSL4EO-S12",0,0.7887121511357332
+all patches (most common class),5,"Prithvi-100M, random weights",0,0.8937886741610336
+all patches (most common class),5,Prithvi-100M,0,0.877280494191266
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",0,0.7671648642637715
+all patches (most common class),5,band statistics (24 numbers),1,0.8147324414543019
+all patches (most common class),5,"ResNet18, random weights",1,0.8032573300154398
+all patches (most common class),5,"ResNet18, SSL4EO-S12",1,0.692971972325333
+all patches (most common class),5,"Prithvi-100M, random weights",1,0.8587590952396719
+all patches (most common class),5,Prithvi-100M,1,0.8614409084037247
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",1,0.798701977797383
+all patches (most common class),5,band statistics (24 numbers),2,0.7991785173479387
+all patches (most common class),5,"ResNet18, random weights",2,0.7906878331567734
+all patches (most common class),5,"ResNet18, SSL4EO-S12",2,0.8375248657776146
+all patches (most common class),5,"Prithvi-100M, random weights",2,0.818099088120225
+all patches (most common class),5,Prithvi-100M,2,0.7960845739270771
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",2,0.7221572227909672
+all patches (most common class),5,band statistics (24 numbers),3,0.8247169814674411
+all patches (most common class),5,"ResNet18, random weights",3,0.8489438438987372
+all patches (most common class),5,"ResNet18, SSL4EO-S12",3,0.7299866579042487
+all patches (most common class),5,"Prithvi-100M, random weights",3,0.8271912278138945
+all patches (most common class),5,Prithvi-100M,3,0.8452989930631233
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",3,0.7144083133457624
+all patches (most common class),5,band statistics (24 numbers),4,0.7256252536757013
+all patches (most common class),5,"ResNet18, random weights",4,0.7417468408867808
+all patches (most common class),5,"ResNet18, SSL4EO-S12",4,0.6530944067490597
+all patches (most common class),5,"Prithvi-100M, random weights",4,0.7745022090006128
+all patches (most common class),5,Prithvi-100M,4,0.7797153713404792
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",4,0.8279889391650919
+all patches (most common class),5,band statistics (24 numbers),5,0.7355078755360934
+all patches (most common class),5,"ResNet18, random weights",5,0.8196818298916408
+all patches (most common class),5,"ResNet18, SSL4EO-S12",5,0.7996345074674068
+all patches (most common class),5,"Prithvi-100M, random weights",5,0.8275493183360282
+all patches (most common class),5,Prithvi-100M,5,0.7712176090119393
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",5,0.7350477228395587
+all patches (most common class),5,band statistics (24 numbers),6,0.875343599660494
+all patches (most common class),5,"ResNet18, random weights",6,0.846427016320892
+all patches (most common class),5,"ResNet18, SSL4EO-S12",6,0.8414841826251616
+all patches (most common class),5,"Prithvi-100M, random weights",6,0.8727652713237636
+all patches (most common class),5,Prithvi-100M,6,0.8875742135678276
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",6,0.7914808374587984
+all patches (most common class),5,band statistics (24 numbers),7,0.8834469393701928
+all patches (most common class),5,"ResNet18, random weights",7,0.8719809750627068
+all patches (most common class),5,"ResNet18, SSL4EO-S12",7,0.8076596750336152
+all patches (most common class),5,"Prithvi-100M, random weights",7,0.9127812417093145
+all patches (most common class),5,Prithvi-100M,7,0.8484478895267081
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",7,0.7805505915506767
+all patches (most common class),5,band statistics (24 numbers),8,0.7705485687138586
+all patches (most common class),5,"ResNet18, random weights",8,0.8634963994972956
+all patches (most common class),5,"ResNet18, SSL4EO-S12",8,0.7755680816456928
+all patches (most common class),5,"Prithvi-100M, random weights",8,0.8776792339469969
+all patches (most common class),5,Prithvi-100M,8,0.7785350330951574
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",8,0.8035914497140282
+all patches (most common class),5,band statistics (24 numbers),9,0.8180619340462743
+all patches (most common class),5,"ResNet18, random weights",9,0.8813313736833813
+all patches (most common class),5,"ResNet18, SSL4EO-S12",9,0.835295698620484
+all patches (most common class),5,"Prithvi-100M, random weights",9,0.8629137616533101
+all patches (most common class),5,Prithvi-100M,9,0.8833720481102297
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",9,0.8199689036875705
+all patches (most common class),5,band statistics (24 numbers),10,0.7826743383699672
+all patches (most common class),5,"ResNet18, random weights",10,0.8448578196103775
+all patches (most common class),5,"ResNet18, SSL4EO-S12",10,0.8150365660089492
+all patches (most common class),5,"Prithvi-100M, random weights",10,0.8462437224210388
+all patches (most common class),5,Prithvi-100M,10,0.8131040588695324
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",10,0.7383996266059477
+all patches (most common class),5,band statistics (24 numbers),11,0.8499904246676578
+all patches (most common class),5,"ResNet18, random weights",11,0.820071938886315
+all patches (most common class),5,"ResNet18, SSL4EO-S12",11,0.7535097146153321
+all patches (most common class),5,"Prithvi-100M, random weights",11,0.846225933990436
+all patches (most common class),5,Prithvi-100M,11,0.7861146257663716
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",11,0.7732081006742554
+all patches (most common class),5,band statistics (24 numbers),12,0.8409314802088218
+all patches (most common class),5,"ResNet18, random weights",12,0.855089676417558
+all patches (most common class),5,"ResNet18, SSL4EO-S12",12,0.8086985875276532
+all patches (most common class),5,"Prithvi-100M, random weights",12,0.8925526311502102
+all patches (most common class),5,Prithvi-100M,12,0.8975836939161326
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",12,0.8218716229337187
+all patches (most common class),5,band statistics (24 numbers),13,0.7804910333277558
+all patches (most common class),5,"ResNet18, random weights",13,0.7966369742492163
+all patches (most common class),5,"ResNet18, SSL4EO-S12",13,0.7308661876056833
+all patches (most common class),5,"Prithvi-100M, random weights",13,0.8470459686979686
+all patches (most common class),5,Prithvi-100M,13,0.819689276864958
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",13,0.7369578890590242
+all patches (most common class),5,band statistics (24 numbers),14,0.8131263927640373
+all patches (most common class),5,"ResNet18, random weights",14,0.8674026285581719
+all patches (most common class),5,"ResNet18, SSL4EO-S12",14,0.810032449343176
+all patches (most common class),5,"Prithvi-100M, random weights",14,0.8412209286056771
+all patches (most common class),5,Prithvi-100M,14,0.8460973718317405
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",14,0.7817625162035776
+all patches (most common class),5,band statistics (24 numbers),15,0.842089660195802
+all patches (most common class),5,"ResNet18, random weights",15,0.8883758556563559
+all patches (most common class),5,"ResNet18, SSL4EO-S12",15,0.8009431373917328
+all patches (most common class),5,"Prithvi-100M, random weights",15,0.8940607837558637
+all patches (most common class),5,Prithvi-100M,15,0.8654519711776559
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",15,0.7928920529532916
+all patches (most common class),5,band statistics (24 numbers),16,0.8368031697578244
+all patches (most common class),5,"ResNet18, random weights",16,0.8854407821705014
+all patches (most common class),5,"ResNet18, SSL4EO-S12",16,0.8173430095651385
+all patches (most common class),5,"Prithvi-100M, random weights",16,0.9015459895530066
+all patches (most common class),5,Prithvi-100M,16,0.8577450633645044
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",16,0.7912894326809314
+all patches (most common class),5,band statistics (24 numbers),17,0.6951098508303097
+all patches (most common class),5,"ResNet18, random weights",17,0.8463107276172769
+all patches (most common class),5,"ResNet18, SSL4EO-S12",17,0.7667454451061922
+all patches (most common class),5,"Prithvi-100M, random weights",17,0.835030579344947
+all patches (most common class),5,Prithvi-100M,17,0.8133467634579296
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",17,0.7485102874351147
+all patches (most common class),5,band statistics (24 numbers),18,0.8541065389434869
+all patches (most common class),5,"ResNet18, random weights",18,0.8550015421908941
+all patches (most common class),5,"ResNet18, SSL4EO-S12",18,0.7892845072387286
+all patches (most common class),5,"Prithvi-100M, random weights",18,0.8793120812030336
+all patches (most common class),5,Prithvi-100M,18,0.8519106478138246
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",18,0.7842267934414112
+all patches (most common class),5,band statistics (24 numbers),19,0.8789285972044328
+all patches (most common class),5,"ResNet18, random weights",19,0.8591021548189642
+all patches (most common class),5,"ResNet18, SSL4EO-S12",19,0.8566315546792577
+all patches (most common class),5,"Prithvi-100M, random weights",19,0.8666639625722988
+all patches (most common class),5,Prithvi-100M,19,0.8205132598734379
+all patches (most common class),5,"Prithvi-100M, 64 px (no resizing)",19,0.8331266060565939
+all patches (most common class),10,band statistics (24 numbers),0,0.8505772180632633
+all patches (most common class),10,"ResNet18, random weights",0,0.8901232036398671
+all patches (most common class),10,"ResNet18, SSL4EO-S12",0,0.844369452720596
+all patches (most common class),10,"Prithvi-100M, random weights",0,0.9038220585911421
+all patches (most common class),10,Prithvi-100M,0,0.8822128318698872
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",0,0.8145983643200839
+all patches (most common class),10,band statistics (24 numbers),1,0.8468703500984445
+all patches (most common class),10,"ResNet18, random weights",1,0.8798134767833967
+all patches (most common class),10,"ResNet18, SSL4EO-S12",1,0.8964474825004382
+all patches (most common class),10,"Prithvi-100M, random weights",1,0.8876772417411257
+all patches (most common class),10,Prithvi-100M,1,0.8877830344276316
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",1,0.8392685605289324
+all patches (most common class),10,band statistics (24 numbers),2,0.8847168555714394
+all patches (most common class),10,"ResNet18, random weights",2,0.8938800998093948
+all patches (most common class),10,"ResNet18, SSL4EO-S12",2,0.8793293497505935
+all patches (most common class),10,"Prithvi-100M, random weights",2,0.8924449802330982
+all patches (most common class),10,Prithvi-100M,2,0.880697759199406
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",2,0.8402223000220171
+all patches (most common class),10,band statistics (24 numbers),3,0.8128953855441053
+all patches (most common class),10,"ResNet18, random weights",3,0.8778690650248423
+all patches (most common class),10,"ResNet18, SSL4EO-S12",3,0.8764829373998921
+all patches (most common class),10,"Prithvi-100M, random weights",3,0.8636498949657104
+all patches (most common class),10,Prithvi-100M,3,0.8754596635498203
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",3,0.7935197239095061
+all patches (most common class),10,band statistics (24 numbers),4,0.8702803041459121
+all patches (most common class),10,"ResNet18, random weights",4,0.896763884022889
+all patches (most common class),10,"ResNet18, SSL4EO-S12",4,0.8364048796306712
+all patches (most common class),10,"Prithvi-100M, random weights",4,0.9030214527559762
+all patches (most common class),10,Prithvi-100M,4,0.8671808492622511
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",4,0.8353381252920521
+all patches (most common class),10,band statistics (24 numbers),5,0.888409953661068
+all patches (most common class),10,"ResNet18, random weights",5,0.8832734003028403
+all patches (most common class),10,"ResNet18, SSL4EO-S12",5,0.8753688420898604
+all patches (most common class),10,"Prithvi-100M, random weights",5,0.905704899336346
+all patches (most common class),10,Prithvi-100M,5,0.8638529971120427
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",5,0.7919703284200241
+all patches (most common class),10,band statistics (24 numbers),6,0.8635671949219342
+all patches (most common class),10,"ResNet18, random weights",6,0.8597386040706126
+all patches (most common class),10,"ResNet18, SSL4EO-S12",6,0.873701672014823
+all patches (most common class),10,"Prithvi-100M, random weights",6,0.8727205297675651
+all patches (most common class),10,Prithvi-100M,6,0.8778503105953422
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",6,0.8422251529574948
+all patches (most common class),10,band statistics (24 numbers),7,0.8047331550289055
+all patches (most common class),10,"ResNet18, random weights",7,0.8554185094676358
+all patches (most common class),10,"ResNet18, SSL4EO-S12",7,0.844054839174286
+all patches (most common class),10,"Prithvi-100M, random weights",7,0.849174408515538
+all patches (most common class),10,Prithvi-100M,7,0.8426379576571702
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",7,0.8381856511760278
+all patches (most common class),10,band statistics (24 numbers),8,0.8830394142935815
+all patches (most common class),10,"ResNet18, random weights",8,0.8828666269490073
+all patches (most common class),10,"ResNet18, SSL4EO-S12",8,0.8764313460333314
+all patches (most common class),10,"Prithvi-100M, random weights",8,0.8837721262135237
+all patches (most common class),10,Prithvi-100M,8,0.8626346722773569
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",8,0.8138985666171141
+all patches (most common class),10,band statistics (24 numbers),9,0.8846497836334594
+all patches (most common class),10,"ResNet18, random weights",9,0.8807281337174594
+all patches (most common class),10,"ResNet18, SSL4EO-S12",9,0.8596636355307377
+all patches (most common class),10,"Prithvi-100M, random weights",9,0.8937605372476985
+all patches (most common class),10,Prithvi-100M,9,0.8645478102607026
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",9,0.8177154600999706
+all patches (most common class),10,band statistics (24 numbers),10,0.8361038111452626
+all patches (most common class),10,"ResNet18, random weights",10,0.8096312541938842
+all patches (most common class),10,"ResNet18, SSL4EO-S12",10,0.8091969305515009
+all patches (most common class),10,"Prithvi-100M, random weights",10,0.8265617056525204
+all patches (most common class),10,Prithvi-100M,10,0.8180188329318395
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",10,0.7888129487297596
+all patches (most common class),10,band statistics (24 numbers),11,0.8651835850694845
+all patches (most common class),10,"ResNet18, random weights",11,0.896486789873749
+all patches (most common class),10,"ResNet18, SSL4EO-S12",11,0.8470024214676796
+all patches (most common class),10,"Prithvi-100M, random weights",11,0.9117289316887521
+all patches (most common class),10,Prithvi-100M,11,0.8455929166694154
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",11,0.7876457761712268
+all patches (most common class),10,band statistics (24 numbers),12,0.8624066297958587
+all patches (most common class),10,"ResNet18, random weights",12,0.870928362947944
+all patches (most common class),10,"ResNet18, SSL4EO-S12",12,0.857469005468727
+all patches (most common class),10,"Prithvi-100M, random weights",12,0.8882733368279309
+all patches (most common class),10,Prithvi-100M,12,0.8805165483444476
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",12,0.8301371766909708
+all patches (most common class),10,band statistics (24 numbers),13,0.8032335699552902
+all patches (most common class),10,"ResNet18, random weights",13,0.8249081684564659
+all patches (most common class),10,"ResNet18, SSL4EO-S12",13,0.7651858451556318
+all patches (most common class),10,"Prithvi-100M, random weights",13,0.8014488501089861
+all patches (most common class),10,Prithvi-100M,13,0.8062745134075624
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",13,0.7205360553397795
+all patches (most common class),10,band statistics (24 numbers),14,0.908170437641831
+all patches (most common class),10,"ResNet18, random weights",14,0.8876078619439619
+all patches (most common class),10,"ResNet18, SSL4EO-S12",14,0.8551748564439577
+all patches (most common class),10,"Prithvi-100M, random weights",14,0.9111981978436979
+all patches (most common class),10,Prithvi-100M,14,0.8746542979746333
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",14,0.8512150829423866
+all patches (most common class),10,band statistics (24 numbers),15,0.8890048579346872
+all patches (most common class),10,"ResNet18, random weights",15,0.8840492906171291
+all patches (most common class),10,"ResNet18, SSL4EO-S12",15,0.8807565727249952
+all patches (most common class),10,"Prithvi-100M, random weights",15,0.868897520633508
+all patches (most common class),10,Prithvi-100M,15,0.8923584794227516
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",15,0.8452016941414668
+all patches (most common class),10,band statistics (24 numbers),16,0.8490666206022189
+all patches (most common class),10,"ResNet18, random weights",16,0.8690932530864349
+all patches (most common class),10,"ResNet18, SSL4EO-S12",16,0.8533395814844553
+all patches (most common class),10,"Prithvi-100M, random weights",16,0.871942187572439
+all patches (most common class),10,Prithvi-100M,16,0.837347915855974
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",16,0.8325320741316405
+all patches (most common class),10,band statistics (24 numbers),17,0.834924052499279
+all patches (most common class),10,"ResNet18, random weights",17,0.8520479988061237
+all patches (most common class),10,"ResNet18, SSL4EO-S12",17,0.8293928622460912
+all patches (most common class),10,"Prithvi-100M, random weights",17,0.8847441037657889
+all patches (most common class),10,Prithvi-100M,17,0.8905663126031306
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",17,0.8344534705273771
+all patches (most common class),10,band statistics (24 numbers),18,0.8532279752409494
+all patches (most common class),10,"ResNet18, random weights",18,0.8707893715138812
+all patches (most common class),10,"ResNet18, SSL4EO-S12",18,0.8501214527580839
+all patches (most common class),10,"Prithvi-100M, random weights",18,0.8973083104632216
+all patches (most common class),10,Prithvi-100M,18,0.8726793571382018
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",18,0.8099984286183757
+all patches (most common class),10,band statistics (24 numbers),19,0.8599867323037275
+all patches (most common class),10,"ResNet18, random weights",19,0.8938855339922823
+all patches (most common class),10,"ResNet18, SSL4EO-S12",19,0.885787108582428
+all patches (most common class),10,"Prithvi-100M, random weights",19,0.8934261927348213
+all patches (most common class),10,Prithvi-100M,19,0.8276898834701129
+all patches (most common class),10,"Prithvi-100M, 64 px (no resizing)",19,0.8234717105326063
+all patches (most common class),20,band statistics (24 numbers),0,0.8911700794775417
+all patches (most common class),20,"ResNet18, random weights",0,0.8804686102100799
+all patches (most common class),20,"ResNet18, SSL4EO-S12",0,0.8503036296119396
+all patches (most common class),20,"Prithvi-100M, random weights",0,0.8962665737396804
+all patches (most common class),20,Prithvi-100M,0,0.8918395799423698
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",0,0.8040700617713088
+all patches (most common class),20,band statistics (24 numbers),1,0.8967833128952556
+all patches (most common class),20,"ResNet18, random weights",1,0.8771174511410228
+all patches (most common class),20,"ResNet18, SSL4EO-S12",1,0.891650785117887
+all patches (most common class),20,"Prithvi-100M, random weights",1,0.9083295323911268
+all patches (most common class),20,Prithvi-100M,1,0.9019801656610126
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",1,0.8700249537537689
+all patches (most common class),20,band statistics (24 numbers),2,0.8862983362752038
+all patches (most common class),20,"ResNet18, random weights",2,0.8799439077108681
+all patches (most common class),20,"ResNet18, SSL4EO-S12",2,0.8861091691020553
+all patches (most common class),20,"Prithvi-100M, random weights",2,0.8984106486884929
+all patches (most common class),20,Prithvi-100M,2,0.8867788171012604
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",2,0.8444007159576351
+all patches (most common class),20,band statistics (24 numbers),3,0.8479363527142851
+all patches (most common class),20,"ResNet18, random weights",3,0.8895764623149042
+all patches (most common class),20,"ResNet18, SSL4EO-S12",3,0.8860979986420796
+all patches (most common class),20,"Prithvi-100M, random weights",3,0.8999595945493972
+all patches (most common class),20,Prithvi-100M,3,0.8890188526241661
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",3,0.82767923289318
+all patches (most common class),20,band statistics (24 numbers),4,0.8600347477180068
+all patches (most common class),20,"ResNet18, random weights",4,0.8769851549574991
+all patches (most common class),20,"ResNet18, SSL4EO-S12",4,0.8845868742725459
+all patches (most common class),20,"Prithvi-100M, random weights",4,0.8908894093761202
+all patches (most common class),20,Prithvi-100M,4,0.8781856140816702
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",4,0.859759743639208
+all patches (most common class),20,band statistics (24 numbers),5,0.8941624033271335
+all patches (most common class),20,"ResNet18, random weights",5,0.8888334089376762
+all patches (most common class),20,"ResNet18, SSL4EO-S12",5,0.8980139217231914
+all patches (most common class),20,"Prithvi-100M, random weights",5,0.911923835138989
+all patches (most common class),20,Prithvi-100M,5,0.9118897371342768
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",5,0.8563220732216344
+all patches (most common class),20,band statistics (24 numbers),6,0.903327133447029
+all patches (most common class),20,"ResNet18, random weights",6,0.8900606666276193
+all patches (most common class),20,"ResNet18, SSL4EO-S12",6,0.8932962887158394
+all patches (most common class),20,"Prithvi-100M, random weights",6,0.8885774543571318
+all patches (most common class),20,Prithvi-100M,6,0.8996272628269496
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",6,0.8489101252681376
+all patches (most common class),20,band statistics (24 numbers),7,0.8548911267605743
+all patches (most common class),20,"ResNet18, random weights",7,0.8725221276449586
+all patches (most common class),20,"ResNet18, SSL4EO-S12",7,0.8622767257768769
+all patches (most common class),20,"Prithvi-100M, random weights",7,0.8790336381681606
+all patches (most common class),20,Prithvi-100M,7,0.8748194908115133
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",7,0.8411368094217027
+all patches (most common class),20,band statistics (24 numbers),8,0.8721810106016306
+all patches (most common class),20,"ResNet18, random weights",8,0.8807724256450801
+all patches (most common class),20,"ResNet18, SSL4EO-S12",8,0.8945450653484905
+all patches (most common class),20,"Prithvi-100M, random weights",8,0.903777239755032
+all patches (most common class),20,Prithvi-100M,8,0.8874684208813216
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",8,0.8399580167746166
+all patches (most common class),20,band statistics (24 numbers),9,0.8801042635278152
+all patches (most common class),20,"ResNet18, random weights",9,0.886848274178336
+all patches (most common class),20,"ResNet18, SSL4EO-S12",9,0.8546928721723447
+all patches (most common class),20,"Prithvi-100M, random weights",9,0.9133080272534212
+all patches (most common class),20,Prithvi-100M,9,0.8841897679331319
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",9,0.8262280355825097
+all patches (most common class),20,band statistics (24 numbers),10,0.8541521692186707
+all patches (most common class),20,"ResNet18, random weights",10,0.8669005585349421
+all patches (most common class),20,"ResNet18, SSL4EO-S12",10,0.8653946435340071
+all patches (most common class),20,"Prithvi-100M, random weights",10,0.8685226849595805
+all patches (most common class),20,Prithvi-100M,10,0.8735410141036751
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",10,0.8304736815286545
+all patches (most common class),20,band statistics (24 numbers),11,0.8735281329474706
+all patches (most common class),20,"ResNet18, random weights",11,0.87953273642751
+all patches (most common class),20,"ResNet18, SSL4EO-S12",11,0.8890139453497681
+all patches (most common class),20,"Prithvi-100M, random weights",11,0.8962327005492572
+all patches (most common class),20,Prithvi-100M,11,0.8664540281792205
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",11,0.8117399700703333
+all patches (most common class),20,band statistics (24 numbers),12,0.8687577845021136
+all patches (most common class),20,"ResNet18, random weights",12,0.8671555365784194
+all patches (most common class),20,"ResNet18, SSL4EO-S12",12,0.8931012377312255
+all patches (most common class),20,"Prithvi-100M, random weights",12,0.8682161050113725
+all patches (most common class),20,Prithvi-100M,12,0.8746932329992783
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",12,0.8414228364260999
+all patches (most common class),20,band statistics (24 numbers),13,0.9068659738072947
+all patches (most common class),20,"ResNet18, random weights",13,0.8426953625807309
+all patches (most common class),20,"ResNet18, SSL4EO-S12",13,0.8927996528754973
+all patches (most common class),20,"Prithvi-100M, random weights",13,0.9122664380642571
+all patches (most common class),20,Prithvi-100M,13,0.8981585721544305
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",13,0.8586360410310526
+all patches (most common class),20,band statistics (24 numbers),14,0.8979230229833197
+all patches (most common class),20,"ResNet18, random weights",14,0.8705178661074523
+all patches (most common class),20,"ResNet18, SSL4EO-S12",14,0.8945143887362365
+all patches (most common class),20,"Prithvi-100M, random weights",14,0.9193502274105425
+all patches (most common class),20,Prithvi-100M,14,0.8717217466240815
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",14,0.8222804090779813
+all patches (most common class),20,band statistics (24 numbers),15,0.8831788553562219
+all patches (most common class),20,"ResNet18, random weights",15,0.8722042402405675
+all patches (most common class),20,"ResNet18, SSL4EO-S12",15,0.8820267137405305
+all patches (most common class),20,"Prithvi-100M, random weights",15,0.9116094464069677
+all patches (most common class),20,Prithvi-100M,15,0.9066197810846975
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",15,0.8535280742147376
+all patches (most common class),20,band statistics (24 numbers),16,0.8886168390103544
+all patches (most common class),20,"ResNet18, random weights",16,0.8204414281954368
+all patches (most common class),20,"ResNet18, SSL4EO-S12",16,0.8832518883855789
+all patches (most common class),20,"Prithvi-100M, random weights",16,0.9044452543379199
+all patches (most common class),20,Prithvi-100M,16,0.8818634458759985
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",16,0.8512839428565074
+all patches (most common class),20,band statistics (24 numbers),17,0.8858800903671945
+all patches (most common class),20,"ResNet18, random weights",17,0.8825807474789871
+all patches (most common class),20,"ResNet18, SSL4EO-S12",17,0.891359548744891
+all patches (most common class),20,"Prithvi-100M, random weights",17,0.8907823556219628
+all patches (most common class),20,Prithvi-100M,17,0.8456946064951504
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",17,0.8414660148204464
+all patches (most common class),20,band statistics (24 numbers),18,0.8771101517020826
+all patches (most common class),20,"ResNet18, random weights",18,0.8930351247666963
+all patches (most common class),20,"ResNet18, SSL4EO-S12",18,0.8708965025479504
+all patches (most common class),20,"Prithvi-100M, random weights",18,0.9089633716893909
+all patches (most common class),20,Prithvi-100M,18,0.8918163503034329
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",18,0.849515378024489
+all patches (most common class),20,band statistics (24 numbers),19,0.8912345520003072
+all patches (most common class),20,"ResNet18, random weights",19,0.8921439222858595
+all patches (most common class),20,"ResNet18, SSL4EO-S12",19,0.8879118319387856
+all patches (most common class),20,"Prithvi-100M, random weights",19,0.8804867007348834
+all patches (most common class),20,Prithvi-100M,19,0.8920580853802095
+all patches (most common class),20,"Prithvi-100M, 64 px (no resizing)",19,0.838811084527524
+all patches (most common class),50,band statistics (24 numbers),0,0.8899015718783234
+all patches (most common class),50,"ResNet18, random weights",0,0.8867538767660945
+all patches (most common class),50,"ResNet18, SSL4EO-S12",0,0.9076202749244103
+all patches (most common class),50,"Prithvi-100M, random weights",0,0.8968206074781367
+all patches (most common class),50,Prithvi-100M,0,0.8948733714900791
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",0,0.8667001436219058
+all patches (most common class),50,band statistics (24 numbers),1,0.8840613497960902
+all patches (most common class),50,"ResNet18, random weights",1,0.8766456783559349
+all patches (most common class),50,"ResNet18, SSL4EO-S12",1,0.9194254207647062
+all patches (most common class),50,"Prithvi-100M, random weights",1,0.9038290559358816
+all patches (most common class),50,Prithvi-100M,1,0.9108715251184267
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",1,0.8676168133463982
+all patches (most common class),50,band statistics (24 numbers),2,0.9007188802208227
+all patches (most common class),50,"ResNet18, random weights",2,0.877481790797841
+all patches (most common class),50,"ResNet18, SSL4EO-S12",2,0.8957205068575841
+all patches (most common class),50,"Prithvi-100M, random weights",2,0.9018675231641442
+all patches (most common class),50,Prithvi-100M,2,0.8915792379704701
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",2,0.8987484918737397
+all patches (most common class),50,band statistics (24 numbers),3,0.8793270348659633
+all patches (most common class),50,"ResNet18, random weights",3,0.8880417359577676
+all patches (most common class),50,"ResNet18, SSL4EO-S12",3,0.8910002638968478
+all patches (most common class),50,"Prithvi-100M, random weights",3,0.9121005707845106
+all patches (most common class),50,Prithvi-100M,3,0.9056941785049482
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",3,0.8516273677590188
+all patches (most common class),50,band statistics (24 numbers),4,0.8963185374549071
+all patches (most common class),50,"ResNet18, random weights",4,0.8939423347274419
+all patches (most common class),50,"ResNet18, SSL4EO-S12",4,0.8994002741624302
+all patches (most common class),50,"Prithvi-100M, random weights",4,0.910081640114659
+all patches (most common class),50,Prithvi-100M,4,0.8922437538809884
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",4,0.8455122118524523
+all patches (most common class),50,band statistics (24 numbers),5,0.8958472142983966
+all patches (most common class),50,"ResNet18, random weights",5,0.8940341327244687
+all patches (most common class),50,"ResNet18, SSL4EO-S12",5,0.9076685924328901
+all patches (most common class),50,"Prithvi-100M, random weights",5,0.8968474833238206
+all patches (most common class),50,Prithvi-100M,5,0.9166262123892105
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",5,0.878789830584659
+all patches (most common class),50,band statistics (24 numbers),6,0.9039437814776449
+all patches (most common class),50,"ResNet18, random weights",6,0.8833846271722338
+all patches (most common class),50,"ResNet18, SSL4EO-S12",6,0.898427105796979
+all patches (most common class),50,"Prithvi-100M, random weights",6,0.9137675160452593
+all patches (most common class),50,Prithvi-100M,6,0.9031559092643068
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",6,0.8732982427735362
+all patches (most common class),50,band statistics (24 numbers),7,0.8813084461386449
+all patches (most common class),50,"ResNet18, random weights",7,0.8743321601750944
+all patches (most common class),50,"ResNet18, SSL4EO-S12",7,0.8988199617412448
+all patches (most common class),50,"Prithvi-100M, random weights",7,0.8941765455509895
+all patches (most common class),50,Prithvi-100M,7,0.9072199720068274
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",7,0.8910878887786385
+all patches (most common class),50,band statistics (24 numbers),8,0.9079598288058861
+all patches (most common class),50,"ResNet18, random weights",8,0.8831934472086554
+all patches (most common class),50,"ResNet18, SSL4EO-S12",8,0.9072414136696234
+all patches (most common class),50,"Prithvi-100M, random weights",8,0.9090975261035208
+all patches (most common class),50,Prithvi-100M,8,0.9111018649209388
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",8,0.8729490815939364
+all patches (most common class),50,band statistics (24 numbers),9,0.8722848677776188
+all patches (most common class),50,"ResNet18, random weights",9,0.8989073618087468
+all patches (most common class),50,"ResNet18, SSL4EO-S12",9,0.8939017662864798
+all patches (most common class),50,"Prithvi-100M, random weights",9,0.8913966185134834
+all patches (most common class),50,Prithvi-100M,9,0.8928044126155185
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",9,0.8702141209269175
+all patches (most common class),50,band statistics (24 numbers),10,0.9111877018265887
+all patches (most common class),50,"ResNet18, random weights",10,0.8915899588018683
+all patches (most common class),50,"ResNet18, SSL4EO-S12",10,0.8928297252993502
+all patches (most common class),50,"Prithvi-100M, random weights",10,0.9212705875529167
+all patches (most common class),50,Prithvi-100M,10,0.9140747598981639
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",10,0.8726850934152899
+all patches (most common class),50,band statistics (24 numbers),11,0.8693138310309997
+all patches (most common class),50,"ResNet18, random weights",11,0.8713201053589353
+all patches (most common class),50,"ResNet18, SSL4EO-S12",11,0.9104587906732168
+all patches (most common class),50,"Prithvi-100M, random weights",11,0.8640236943862755
+all patches (most common class),50,Prithvi-100M,11,0.8817836403161908
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",11,0.8751644015959651
+all patches (most common class),50,band statistics (24 numbers),12,0.8700425173700829
+all patches (most common class),50,"ResNet18, random weights",12,0.8776406607328481
+all patches (most common class),50,"ResNet18, SSL4EO-S12",12,0.9128994659234474
+all patches (most common class),50,"Prithvi-100M, random weights",12,0.8885309248247925
+all patches (most common class),50,Prithvi-100M,12,0.8975674616219352
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",12,0.8844009036775663
+all patches (most common class),50,band statistics (24 numbers),13,0.9182553361585885
+all patches (most common class),50,"ResNet18, random weights",13,0.8961079286189623
+all patches (most common class),50,"ResNet18, SSL4EO-S12",13,0.9124332046011588
+all patches (most common class),50,"Prithvi-100M, random weights",13,0.9108357164174857
+all patches (most common class),50,Prithvi-100M,13,0.9163864901028637
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",13,0.8968669894760989
+all patches (most common class),50,band statistics (24 numbers),14,0.9102874892105827
+all patches (most common class),50,"ResNet18, random weights",14,0.9101122394470013
+all patches (most common class),50,"ResNet18, SSL4EO-S12",14,0.9067840852025921
+all patches (most common class),50,"Prithvi-100M, random weights",14,0.9112108541856139
+all patches (most common class),50,Prithvi-100M,14,0.921226295625296
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",14,0.8566780069316849
+all patches (most common class),50,band statistics (24 numbers),15,0.899012852401052
+all patches (most common class),50,"ResNet18, random weights",15,0.8943821698326245
+all patches (most common class),50,"ResNet18, SSL4EO-S12",15,0.9009708865004198
+all patches (most common class),50,"Prithvi-100M, random weights",15,0.907614763461611
+all patches (most common class),50,Prithvi-100M,15,0.8935835767878881
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",15,0.879716469417771
+all patches (most common class),50,band statistics (24 numbers),16,0.8740159834669323
+all patches (most common class),50,"ResNet18, random weights",16,0.8858587259843101
+all patches (most common class),50,"ResNet18, SSL4EO-S12",16,0.9138584920650428
+all patches (most common class),50,"Prithvi-100M, random weights",16,0.8789359668978384
+all patches (most common class),50,Prithvi-100M,16,0.9070788202479579
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",16,0.8881007742976456
+all patches (most common class),50,band statistics (24 numbers),17,0.8899695430734588
+all patches (most common class),50,"ResNet18, random weights",17,0.8928797535040592
+all patches (most common class),50,"ResNet18, SSL4EO-S12",17,0.9017909212079521
+all patches (most common class),50,"Prithvi-100M, random weights",17,0.9034112596564499
+all patches (most common class),50,Prithvi-100M,17,0.9007816420473592
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",17,0.8746216858518614
+all patches (most common class),50,band statistics (24 numbers),18,0.8950521199260302
+all patches (most common class),50,"ResNet18, random weights",18,0.8854656452257555
+all patches (most common class),50,"ResNet18, SSL4EO-S12",18,0.9098784782520313
+all patches (most common class),50,"Prithvi-100M, random weights",18,0.9254315101266859
+all patches (most common class),50,Prithvi-100M,18,0.9155629567229614
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",18,0.885896322661392
+all patches (most common class),50,band statistics (24 numbers),19,0.9095406350667843
+all patches (most common class),50,"ResNet18, random weights",19,0.8888243988025071
+all patches (most common class),50,"ResNet18, SSL4EO-S12",19,0.9091710087614554
+all patches (most common class),50,"Prithvi-100M, random weights",19,0.908500756573849
+all patches (most common class),50,Prithvi-100M,19,0.9203723877273401
+all patches (most common class),50,"Prithvi-100M, 64 px (no resizing)",19,0.8796290693502692
+all patches (most common class),100,band statistics (24 numbers),0,0.9006400406599123
+all patches (most common class),100,"ResNet18, random weights",0,0.8986447119776635
+all patches (most common class),100,"ResNet18, SSL4EO-S12",0,0.9118882512523369
+all patches (most common class),100,"Prithvi-100M, random weights",0,0.9094707283611312
+all patches (most common class),100,Prithvi-100M,0,0.9184659449945335
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",0,0.9197879021909184
+all patches (most common class),100,band statistics (24 numbers),1,0.9051887573437257
+all patches (most common class),100,"ResNet18, random weights",1,0.8912396840889941
+all patches (most common class),100,"ResNet18, SSL4EO-S12",1,0.9079115112974062
+all patches (most common class),100,"Prithvi-100M, random weights",1,0.9097656882207859
+all patches (most common class),100,Prithvi-100M,1,0.9157578601731982
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",1,0.8813853501890376
+all patches (most common class),100,band statistics (24 numbers),2,0.8916737126626234
+all patches (most common class),100,"ResNet18, random weights",2,0.8895209999273077
+all patches (most common class),100,"ResNet18, SSL4EO-S12",2,0.9058301208952186
+all patches (most common class),100,"Prithvi-100M, random weights",2,0.9142764358788513
+all patches (most common class),100,Prithvi-100M,2,0.904149180944991
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",2,0.9026159404697945
+all patches (most common class),100,band statistics (24 numbers),3,0.9105840122320892
+all patches (most common class),100,"ResNet18, random weights",3,0.8938355057875734
+all patches (most common class),100,"ResNet18, SSL4EO-S12",3,0.9156219950628394
+all patches (most common class),100,"Prithvi-100M, random weights",3,0.9154021512774366
+all patches (most common class),100,Prithvi-100M,3,0.9185144873173021
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",3,0.898442811182687
+all patches (most common class),100,band statistics (24 numbers),4,0.8928242911164626
+all patches (most common class),100,"ResNet18, random weights",4,0.887111148823708
+all patches (most common class),100,"ResNet18, SSL4EO-S12",4,0.9139819256477745
+all patches (most common class),100,"Prithvi-100M, random weights",4,0.9008545977968044
+all patches (most common class),100,Prithvi-100M,4,0.9202775406865212
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",4,0.8909091403426874
+all patches (most common class),100,band statistics (24 numbers),5,0.88424880627301
+all patches (most common class),100,"ResNet18, random weights",5,0.8845096681279525
+all patches (most common class),100,"ResNet18, SSL4EO-S12",5,0.9146874596278325
+all patches (most common class),100,"Prithvi-100M, random weights",5,0.906110186808239
+all patches (most common class),100,Prithvi-100M,5,0.9183532322431996
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",5,0.8949784897337185
+all patches (most common class),100,band statistics (24 numbers),6,0.9149251691237499
+all patches (most common class),100,"ResNet18, random weights",6,0.8893621299923007
+all patches (most common class),100,"ResNet18, SSL4EO-S12",6,0.9103821114371128
+all patches (most common class),100,"Prithvi-100M, random weights",6,0.9159754663538826
+all patches (most common class),100,Prithvi-100M,6,0.9158487589130698
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",6,0.8823731876868343
+all patches (most common class),100,band statistics (24 numbers),7,0.8926868628442519
+all patches (most common class),100,"ResNet18, random weights",7,0.8814463240394333
+all patches (most common class),100,"ResNet18, SSL4EO-S12",7,0.9108148016631789
+all patches (most common class),100,"Prithvi-100M, random weights",7,0.9099979635338156
+all patches (most common class),100,Prithvi-100M,7,0.9096997298160802
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",7,0.8836684938518244
+all patches (most common class),100,band statistics (24 numbers),8,0.8951860495258712
+all patches (most common class),100,"ResNet18, random weights",8,0.8876451565268432
+all patches (most common class),100,"ResNet18, SSL4EO-S12",8,0.9159239522672334
+all patches (most common class),100,"Prithvi-100M, random weights",8,0.9056154864784146
+all patches (most common class),100,Prithvi-100M,8,0.9118095592258033
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",8,0.8981069807878695
+all patches (most common class),100,band statistics (24 numbers),9,0.9036219457723065
+all patches (most common class),100,"ResNet18, random weights",9,0.8936639795106505
+all patches (most common class),100,"ResNet18, SSL4EO-S12",9,0.910464302136016
+all patches (most common class),100,"Prithvi-100M, random weights",9,0.9138158335537391
+all patches (most common class),100,Prithvi-100M,9,0.9013908431046581
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",9,0.8817301907190241
+all patches (most common class),100,band statistics (24 numbers),10,0.9075308620664787
+all patches (most common class),100,"ResNet18, random weights",10,0.8942606717604105
+all patches (most common class),100,"ResNet18, SSL4EO-S12",10,0.9176835069640829
+all patches (most common class),100,"Prithvi-100M, random weights",10,0.909945922538677
+all patches (most common class),100,Prithvi-100M,10,0.9038449861358785
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",10,0.9039129573310137
+all patches (most common class),100,band statistics (24 numbers),11,0.9060335075721352
+all patches (most common class),100,"ResNet18, random weights",11,0.8902569084254193
+all patches (most common class),100,"ResNet18, SSL4EO-S12",11,0.9136958986433772
+all patches (most common class),100,"Prithvi-100M, random weights",11,0.9155555097496442
+all patches (most common class),100,Prithvi-100M,11,0.911732430361122
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",11,0.8818101438132088
+all patches (most common class),100,band statistics (24 numbers),12,0.9109788036868728
+all patches (most common class),100,"ResNet18, random weights",12,0.8903195929720441
+all patches (most common class),100,"ResNet18, SSL4EO-S12",12,0.9236219272251277
+all patches (most common class),100,"Prithvi-100M, random weights",12,0.9102354482154443
+all patches (most common class),100,Prithvi-100M,12,0.9211707559577876
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",12,0.9121596091243886
+all patches (most common class),100,band statistics (24 numbers),13,0.9024214866481354
+all patches (most common class),100,"ResNet18, random weights",13,0.8718346841897041
+all patches (most common class),100,"ResNet18, SSL4EO-S12",13,0.8950291923812937
+all patches (most common class),100,"Prithvi-100M, random weights",13,0.9106053766149736
+all patches (most common class),100,Prithvi-100M,13,0.9048028987441993
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",13,0.8899143055001512
+all patches (most common class),100,band statistics (24 numbers),14,0.9073324599438722
+all patches (most common class),100,"ResNet18, random weights",14,0.8931655556941677
+all patches (most common class),100,"ResNet18, SSL4EO-S12",14,0.9257763506566724
+all patches (most common class),100,"Prithvi-100M, random weights",14,0.9106820558510774
+all patches (most common class),100,Prithvi-100M,14,0.9143694949435298
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",14,0.8922721156086123
+all patches (most common class),100,band statistics (24 numbers),15,0.9022766114026073
+all patches (most common class),100,"ResNet18, random weights",15,0.8971012002996465
+all patches (most common class),100,"ResNet18, SSL4EO-S12",15,0.902837719765715
+all patches (most common class),100,"Prithvi-100M, random weights",15,0.9150608094198199
+all patches (most common class),100,Prithvi-100M,15,0.9105015967188973
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",15,0.9048313377517349
+all patches (most common class),100,band statistics (24 numbers),16,0.9026998418649267
+all patches (most common class),100,"ResNet18, random weights",16,0.8812439736158794
+all patches (most common class),100,"ResNet18, SSL4EO-S12",16,0.9130135170223443
+all patches (most common class),100,"Prithvi-100M, random weights",16,0.901106301982201
+all patches (most common class),100,Prithvi-100M,16,0.9050865406095013
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",16,0.8804025745254626
+all patches (most common class),100,band statistics (24 numbers),17,0.9057944597286546
+all patches (most common class),100,"ResNet18, random weights",17,0.9001114671396646
+all patches (most common class),100,"ResNet18, SSL4EO-S12",17,0.9228091146766236
+all patches (most common class),100,"Prithvi-100M, random weights",17,0.9120042378617513
+all patches (most common class),100,Prithvi-100M,17,0.9219335403015828
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",17,0.8952308683619813
+all patches (most common class),100,band statistics (24 numbers),18,0.9074288701465432
+all patches (most common class),100,"ResNet18, random weights",18,0.8874539765632649
+all patches (most common class),100,"ResNet18, SSL4EO-S12",18,0.9171440650780601
+all patches (most common class),100,"Prithvi-100M, random weights",18,0.902840993623796
+all patches (most common class),100,Prithvi-100M,18,0.9082650598683611
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",18,0.890500129384136
+all patches (most common class),100,band statistics (24 numbers),19,0.896754649073431
+all patches (most common class),100,"ResNet18, random weights",19,0.8936266076478575
+all patches (most common class),100,"ResNet18, SSL4EO-S12",19,0.914580630687964
+all patches (most common class),100,"Prithvi-100M, random weights",19,0.9125240260611186
+all patches (most common class),100,Prithvi-100M,19,0.9221623169422429
+all patches (most common class),100,"Prithvi-100M, 64 px (no resizing)",19,0.9053281984063659

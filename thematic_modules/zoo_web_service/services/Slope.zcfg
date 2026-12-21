@@ -1,0 +1,49 @@
+[Slope]
+ Title = Slope in degrees
+ Abstract = Computes the slope of a DEM in the shared folder. A DEM in latitude and longitude is first reprojected to the EPSG code given. The result is a tiled GeoTIFF in /data/outputs.
+ processVersion = 1.0.0
+ storeSupported = true
+ statusSupported = true
+ serviceProvider = pygile_services
+ serviceType = Python
+ <MetaData>
+   title = PyGILE-Plus
+ </MetaData>
+ <DataInputs>
+  [dem]
+   Title = Input DEM
+   Abstract = Path of the DEM as the ZOO container sees it, inside /data
+   minOccurs = 1
+   maxOccurs = 1
+   <LiteralData>
+    DataType = string
+    <Default />
+   </LiteralData>
+  [epsg]
+   Title = Projected CRS
+   Abstract = EPSG code of a CRS in metres, used if the DEM is in latitude and longitude
+   minOccurs = 0
+   maxOccurs = 1
+   <LiteralData>
+    DataType = string
+    <Default>
+     value = 32645
+    </Default>
+   </LiteralData>
+ </DataInputs>
+ <DataOutputs>
+  [slope]
+   Title = Path of the slope raster
+   Abstract = Path of the new file, inside /data/outputs
+   <LiteralData>
+    DataType = string
+    <Default />
+   </LiteralData>
+  [mean_slope_deg]
+   Title = Mean slope in degrees
+   Abstract = The mean of all cells
+   <LiteralData>
+    DataType = string
+    <Default />
+   </LiteralData>
+ </DataOutputs>
